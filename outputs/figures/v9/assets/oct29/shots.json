@@ -1,0 +1,28 @@
+{
+ "dice_after": 0.9868468370293685,
+ "section_in_series": 24,
+ "slide": 1,
+ "section": 24,
+ "ap_mm": 3.4268153740939598,
+ "face_down": [
+  24,
+  42,
+  43,
+  51,
+  54,
+  56,
+  60,
+  62
+ ],
+ "sections": 64,
+ "slides": 4,
+ "window_px": [
+  2741,
+  1500
+ ],
+ "explorer_px": [
+  2520,
+  1500
+ ],
+ "3d_drawn": true
+}

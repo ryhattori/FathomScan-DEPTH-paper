@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+runs/
+weights/
+*.pt
+*.pth
+*.onnx
+*.npy
+*.npz
+*.nrrd
+
+# Analysis outputs are part of the repository (the Zenodo record of the outputs)
+!outputs/**/*.npy
+!outputs/**/*.npz
+!outputs/analysis/data/

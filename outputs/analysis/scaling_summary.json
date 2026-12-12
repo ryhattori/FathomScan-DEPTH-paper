@@ -1,0 +1,229 @@
+{
+ "runs": [
+  {
+   "tag": "size1_a",
+   "fields": 1,
+   "area_mm2": 8.77223877577043,
+   "scan_s": 1.2565028667449951,
+   "start_to_files_s": 3,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size1_b",
+   "fields": 1,
+   "area_mm2": 8.77223877577043,
+   "scan_s": 1.2662532329559326,
+   "start_to_files_s": 3,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size4_a",
+   "fields": 4,
+   "area_mm2": 32.78449259999999,
+   "scan_s": 3.0874946117401123,
+   "start_to_files_s": 5,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 3
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size4_b",
+   "fields": 4,
+   "area_mm2": 32.78449259999999,
+   "scan_s": 3.531240224838257,
+   "start_to_files_s": 6,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify+escalated": 1,
+    "verify": 2
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size12_a",
+   "fields": 12,
+   "area_mm2": 96.98650416000001,
+   "scan_s": 10.161622524261475,
+   "start_to_files_s": 13,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 9,
+    "verify+escalated": 1,
+    "learn": 1
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size12_b",
+   "fields": 12,
+   "area_mm2": 96.98650416000001,
+   "scan_s": 10.203306198120117,
+   "start_to_files_s": 13,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 9,
+    "verify+escalated": 1,
+    "learn": 1
+   },
+   "trusted": 0
+  },
+  {
+   "tag": "size40_a",
+   "fields": 40,
+   "area_mm2": 320.42175359999993,
+   "scan_s": 24.37413763999939,
+   "start_to_files_s": 28,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 21,
+    "verify+escalated": 2,
+    "trust": 16
+   },
+   "trusted": 16
+  },
+  {
+   "tag": "size40_b",
+   "fields": 40,
+   "area_mm2": 320.42175359999993,
+   "scan_s": 27.257795572280884,
+   "start_to_files_s": 30,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 22,
+    "verify+escalated": 4,
+    "trust": 12,
+    "learn": 1
+   },
+   "trusted": 12
+  },
+  {
+   "tag": "rep1",
+   "fields": 108,
+   "area_mm2": 790.756887651021,
+   "scan_s": 86.32039380073547,
+   "start_to_files_s": 89,
+   "start": "laser",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "learn": 1,
+    "verify": 63,
+    "verify+escalated": 8,
+    "trust": 36
+   },
+   "trusted": 36
+  },
+  {
+   "tag": "rep2",
+   "fields": 108,
+   "area_mm2": 790.756887651021,
+   "scan_s": 71.12721610069275,
+   "start_to_files_s": 74,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 79,
+    "verify+escalated": 4,
+    "trust": 24
+   },
+   "trusted": 24
+  },
+  {
+   "tag": "rep3",
+   "fields": 108,
+   "area_mm2": 790.756887651021,
+   "scan_s": 70.94810819625854,
+   "start_to_files_s": 73,
+   "start": "image",
+   "mode": "Fast",
+   "exposure_385_us": 4000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 73,
+    "verify+escalated": 6,
+    "trust": 28
+   },
+   "trusted": 28
+  },
+  {
+   "tag": "mode_full",
+   "fields": 108,
+   "area_mm2": 790.756887651021,
+   "scan_s": 168.33436846733093,
+   "start_to_files_s": 178,
+   "start": "image",
+   "mode": "Full detail",
+   "exposure_385_us": 64000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 75,
+    "verify+escalated": 5,
+    "trust": 27
+   },
+   "trusted": 27
+  },
+  {
+   "tag": "mode_sensitive",
+   "fields": 108,
+   "area_mm2": 790.756887651021,
+   "scan_s": 117.58431649208069,
+   "start_to_files_s": 125,
+   "start": "image",
+   "mode": "Sensitive",
+   "exposure_385_us": 64000.0,
+   "tiers": {
+    "seeded": 1,
+    "verify": 52,
+    "verify+escalated": 7,
+    "trust": 48
+   },
+   "trusted": 48
+  }
+ ],
+ "fit_fast": {
+  "scan_s": {
+   "fixed_s": 0.4013357255658534,
+   "per_field_s": 0.696619584446127,
+   "rms_resid_s": 4.009647274064974
+  },
+  "start_to_files_s": {
+   "fixed_s": 2.7641516759415055,
+   "per_field_s": 0.6999870583667658,
+   "rms_resid_s": 4.0095958877753874
+  }
+ }
+}

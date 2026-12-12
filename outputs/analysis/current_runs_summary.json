@@ -1,0 +1,353 @@
+{
+ "runs": {
+  "ws_cur1": {
+   "fields": 168,
+   "total_s": 120,
+   "scan_s": 116,
+   "finish_s": 4,
+   "area_mm2": 1272.4500000000003,
+   "trusted": 62,
+   "laser_locks": 5,
+   "field_s": {
+    "n": 167,
+    "mean": 0.6413712572908687,
+    "sd": 0.7368371239729895,
+    "p5": 0.33299992084503177,
+    "p25": 0.35799992084503174,
+    "median": 0.6140000820159912,
+    "p75": 0.7139999866485596,
+    "p95": 0.89250009059906,
+    "max": 9.621000051498413
+   },
+   "scored": 157,
+   "in_dof": 0.9171974522292994,
+   "in_dof_ci": [
+    0.8726114649681529,
+    0.9554140127388535
+   ],
+   "median_abs_um": 2.1525670520422864,
+   "median_ci": [
+    1.8000651050315355,
+    2.6384577388089383
+   ],
+   "tiers": {
+    "learn": {
+     "n": 2,
+     "in_dof": 0.5,
+     "median_um": 21.82012194425988
+    },
+    "trust": {
+     "n": 56,
+     "in_dof": 0.875,
+     "median_um": 3.2210102929766435
+    },
+    "verify": {
+     "n": 99,
+     "in_dof": 0.9494949494949495,
+     "median_um": 1.8055357483208354
+    }
+   }
+  },
+  "ws_cur2": {
+   "fields": 168,
+   "total_s": 146,
+   "scan_s": 127,
+   "finish_s": 19,
+   "area_mm2": 1272.4500000000003,
+   "trusted": 55,
+   "laser_locks": 6,
+   "field_s": {
+    "n": 167,
+    "mean": 0.704880240434658,
+    "sd": 0.8640576833374685,
+    "p5": 0.34390010833740237,
+    "p25": 0.35899996757507324,
+    "median": 0.625,
+    "p75": 0.7349998950958252,
+    "p95": 1.1242000579833973,
+    "max": 10.39299988746643
+   },
+   "scored": 157,
+   "in_dof": 0.8980891719745223,
+   "in_dof_ci": [
+    0.8471337579617835,
+    0.9426751592356688
+   ],
+   "median_abs_um": 2.192446133634803,
+   "median_ci": [
+    1.847186782524659,
+    3.0228799920150777
+   ],
+   "tiers": {
+    "learn": {
+     "n": 5,
+     "in_dof": 0.8,
+     "median_um": 5.96068136609756
+    },
+    "trust": {
+     "n": 50,
+     "in_dof": 0.84,
+     "median_um": 3.429396855970481
+    },
+    "verify": {
+     "n": 102,
+     "in_dof": 0.9313725490196079,
+     "median_um": 1.8844961762060848
+    }
+   }
+  },
+  "cur_size1_a": {
+   "fields": 1,
+   "total_s": 4,
+   "scan_s": 2,
+   "finish_s": 2,
+   "area_mm2": 8.766001845061407,
+   "trusted": 0,
+   "laser_locks": 0,
+   "field_s": null,
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size4_a": {
+   "fields": 4,
+   "total_s": 6,
+   "scan_s": 3,
+   "finish_s": 3,
+   "area_mm2": 32.784492599999965,
+   "trusted": 0,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 3,
+    "mean": 0.6626666386922201,
+    "sd": 0.03194277626870265,
+    "p5": 0.6400999307632447,
+    "p25": 0.6444998979568481,
+    "median": 0.6499998569488525,
+    "p75": 0.6744999885559082,
+    "p95": 0.6941000938415527,
+    "max": 0.6990001201629639
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size12_a": {
+   "fields": 12,
+   "total_s": 11,
+   "scan_s": 8,
+   "finish_s": 3,
+   "area_mm2": 96.98650415999997,
+   "trusted": 1,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 11,
+    "mean": 0.6324545470151034,
+    "sd": 0.1186780244298507,
+    "p5": 0.4624999761581421,
+    "p25": 0.5915000438690186,
+    "median": 0.617999792098999,
+    "p75": 0.7274998426437378,
+    "p95": 0.7640000581741333,
+    "max": 0.7790000438690186
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size40_a": {
+   "fields": 40,
+   "total_s": 27,
+   "scan_s": 24,
+   "finish_s": 3,
+   "area_mm2": 320.4217536,
+   "trusted": 10,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 39,
+    "mean": 0.5843076889331524,
+    "sd": 0.15307859336228558,
+    "p5": 0.3472000598907471,
+    "p25": 0.46399998664855957,
+    "median": 0.625999927520752,
+    "p75": 0.6909999847412109,
+    "p95": 0.7660998821258546,
+    "max": 0.8619999885559082
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size108_a": {
+   "fields": 108,
+   "total_s": 75,
+   "scan_s": 61,
+   "finish_s": 14,
+   "area_mm2": 790.75528494,
+   "trusted": 37,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 107,
+    "mean": 0.5601121488018571,
+    "sd": 0.1629185712489098,
+    "p5": 0.34699995517730714,
+    "p25": 0.35600006580352783,
+    "median": 0.6160001754760742,
+    "p75": 0.6889998912811279,
+    "p95": 0.7676000356674192,
+    "max": 0.8609998226165771
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size1_b": {
+   "fields": 1,
+   "total_s": 4,
+   "scan_s": 2,
+   "finish_s": 2,
+   "area_mm2": 8.766001845061407,
+   "trusted": 0,
+   "laser_locks": 0,
+   "field_s": null,
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size4_b": {
+   "fields": 4,
+   "total_s": 6,
+   "scan_s": 3,
+   "finish_s": 3,
+   "area_mm2": 32.784492599999965,
+   "trusted": 0,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 3,
+    "mean": 0.6593333085378011,
+    "sd": 0.03350122699107456,
+    "p5": 0.639199948310852,
+    "p25": 0.6399999856948853,
+    "median": 0.6410000324249268,
+    "p75": 0.6694999933242798,
+    "p95": 0.6922999620437622,
+    "max": 0.6979999542236328
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size12_b": {
+   "fields": 12,
+   "total_s": 13,
+   "scan_s": 8,
+   "finish_s": 5,
+   "area_mm2": 96.98650415999997,
+   "trusted": 1,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 11,
+    "mean": 0.6351818171414462,
+    "sd": 0.1169767151869144,
+    "p5": 0.4645000696182251,
+    "p25": 0.5980000495910645,
+    "median": 0.6310000419616699,
+    "p75": 0.7329999208450317,
+    "p95": 0.7584998607635498,
+    "max": 0.7619998455047607
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size40_b": {
+   "fields": 40,
+   "total_s": 35,
+   "scan_s": 26,
+   "finish_s": 9,
+   "area_mm2": 320.4217536,
+   "trusted": 5,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 39,
+    "mean": 0.6422307735834366,
+    "sd": 0.13654042484917733,
+    "p5": 0.35889997482299807,
+    "p25": 0.5989999771118164,
+    "median": 0.6510000228881836,
+    "p75": 0.7365000247955322,
+    "p95": 0.8116000890731812,
+    "max": 0.8789999485015869
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  },
+  "cur_size108_b": {
+   "fields": 108,
+   "total_s": 78,
+   "scan_s": 61,
+   "finish_s": 17,
+   "area_mm2": 790.75528494,
+   "trusted": 38,
+   "laser_locks": 0,
+   "field_s": {
+    "n": 107,
+    "mean": 0.5568878516972622,
+    "sd": 0.16228536085329465,
+    "p5": 0.3450000286102295,
+    "p25": 0.3554999828338623,
+    "median": 0.6170001029968262,
+    "p75": 0.6935000419616699,
+    "p95": 0.7536999702453613,
+    "max": 0.8570001125335693
+   },
+   "scored": 0,
+   "in_dof": null,
+   "in_dof_ci": null,
+   "median_abs_um": null,
+   "median_ci": null,
+   "tiers": {}
+  }
+ },
+ "notes": "The released code (85838e1) at its defaults, 2 October 2026 evening: whole slide and time vs area.\n\n    python current_runs_summary.py\n\nRuns (experiments/current_runs.sh, same brain-section slide, focus on the tissue before each):\nws_cur1/2, the whole slide (168 fields); cur_size{1,4,12,40,108}_{a,b}. Times are Start to stitched\nfiles, from each run's own log (\"total ... from Start\"). Focus: each field's capture height against\nthe z-stack ground truth taken right after (truth_ws_cur_385.json, +/-40 um in 2 um, Brenner; fields\nat the stack's edge or with contrast below 1.2 unscored), for every run whose fields lie on the\nwhole-slide grid. Writes current_runs_summary.json next to this script.\n",
+ "fit_total_s": {
+  "intercept_s": 1.9486241502104147,
+  "s_per_field": 0.7531779432394521,
+  "rms_residual_s": 6.579447468303543,
+  "n_scans": 12
+ },
+ "fit_scan_s": {
+  "intercept_s": -1.2735189381677015,
+  "s_per_field": 0.685108449336355,
+  "rms_residual_s": 6.310208858416684,
+  "n_scans": 12
+ }
+}

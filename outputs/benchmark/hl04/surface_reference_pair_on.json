@@ -1,0 +1,58 @@
+{
+ "field": "r09c02",
+ "x_um": 14553.444,
+ "y_um": 49959.567,
+ "z_ref_um": 23862.0,
+ "band_um": [
+  23764.5,
+  24010.0
+ ],
+ "before": {
+  "limits_um": [
+   23764.5,
+   24010.0
+  ],
+  "laser_on": false
+ },
+ "checks": [
+  {
+   "start": 23779.5,
+   "end": 23877.5,
+   "s": 3.57,
+   "error": ""
+  },
+  {
+   "start": 23802.0,
+   "end": 23878.6,
+   "s": 3.5,
+   "error": ""
+  },
+  {
+   "start": 23837.0,
+   "end": 23879.0,
+   "s": 3.04,
+   "error": ""
+  },
+  {
+   "start": 23887.0,
+   "end": 23887.0,
+   "s": 0.1,
+   "error": ""
+  },
+  {
+   "start": 23922.0,
+   "end": 23921.8,
+   "s": 0.1,
+   "error": ""
+  },
+  {
+   "start": 24000.0,
+   "end": 24010.0,
+   "s": 0.36,
+   "error": "MovementFailedException: Movement may have failed because fault was observed: Li"
+  }
+ ],
+ "lock_um": 23879.0,
+ "tissue_um": 24264.5,
+ "offset_um": 385.5
+}

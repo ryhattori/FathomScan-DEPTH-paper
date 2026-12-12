@@ -1,0 +1,109 @@
+{
+ "what": "Whole-brain series (E7), 9 Oct 2026: four slides of 100-um coronal sections (olfactory bulb to dorsal hippocampus), 4x, one run; atlas steps by brain_atlas.py (the window's own functions, FathomScan working copy after 54f6806 with the pieces/direction/series-turn changes)",
+ "scan": {
+  "run": "C:\\FathomScan-tmp\\brain_runs\\brain_final1",
+  "areas_um": "5670,24467,23496,73380;38841,24855,58358,70920;70694,24526,90409,67890;101383,26002,123096,70920",
+  "area_mm2": 3601.2,
+  "fields": 487,
+  "channels": 3,
+  "log_total": [
+   [
+    "3 min 53 s",
+    "3 min 50 s",
+    "3 s"
+   ]
+  ],
+  "start_to_files_s": 233.6,
+  "after_last_field_s": 1.8
+ },
+ "survey_not_counted": {
+  "edge_to_edge_4_coverslips_s": 375.8,
+  "low_Y_strip_s": 74,
+  "note": "the user's drawn areas clipped sections; survey found the tissue boxes"
+ },
+ "atlas_times_s": {
+  "load atlas": 2.0451409999514,
+  "open slides + find sections": 8.642147999955341,
+  "place (orient + DeepSlice, series order)": 43.54858870001044,
+  "faces": 10.457992700044997,
+  "rebuild 3D": 7.666249200003222,
+  "export volume": 3.249074500054121,
+  "measure regions": 53.71591030003037
+ },
+ "start_to_3D_volume_s": 309.9653191000922,
+ "sections_per_slide": [
+  24,
+  15,
+  12,
+  12
+ ],
+ "turns": [
+  1,
+  1,
+  1,
+  1
+ ],
+ "order_check_slides_2_4": {
+  "n": 39,
+  "spearman_unordered_vs_number": 0.9888663967611337,
+  "slope_um_per_section": 98.0,
+  "median_abs_ordered_minus_unordered_um": 30.97556111978065,
+  "p90_um": 175.67162552655176,
+  "note": "follow_direction smoothed (line + running-median offsets, min step 0.5 spacing) since 2026-10-09 evening; median |ordered-unordered| now 111 um (p90 384) - not an accuracy measure"
+ },
+ "slide1_note": "frontal/OB sections in pieces; automatic grouping 37 pieces -> 24 sections (user: ~ rows of OB pairs, 4-piece sets, hemisphere pairs); independent DeepSlice on slide 1 not meaningful (rho -0.13), placed by the series line",
+ "ap_range_um": [
+  837.2794932561653,
+  7596.634316401145
+ ],
+ "face_down_turned": [
+  30,
+  43,
+  49,
+  51,
+  54,
+  57,
+  61
+ ],
+ "outputs": "C:\\FathomScan-tmp\\brain_atlas_auto4 (pictures: figures/brain_e7)",
+ "atlas_runs": {
+  "auto4": {
+   "load atlas": 2.0451409999514,
+   "open slides + find sections": 8.642147999955341,
+   "place (orient + DeepSlice, series order)": 54.32738919998519,
+   "faces": 10.205480100004934,
+   "rebuild 3D": 8.787810000008903,
+   "export volume": 3.2837572999997064,
+   "measure regions": 51.17554119997658,
+   "QC overlays + registration files": 27.19632960006129,
+   "total": 165.66625859995838
+  },
+  "auto5": {
+   "load atlas": 1.9669895999832079,
+   "open slides + find sections": 8.439425299991854,
+   "place (orient + DeepSlice, series order)": 41.72266239998862,
+   "faces": 10.457992700044997,
+   "rebuild 3D": 7.666249200003222,
+   "export volume": 3.2423322000540793,
+   "measure regions": 55.7302883999655,
+   "QC overlays + registration files": 26.740575599949807,
+   "total": 155.96897980000358
+  },
+  "auto6": {
+   "load atlas": 2.629357199999504,
+   "open slides + find sections": 8.870960799977183,
+   "place (orient + DeepSlice, series order)": 43.54858870001044,
+   "faces": 10.703448900021613,
+   "rebuild 3D": 7.363889000029303,
+   "export volume": 3.249074500054121,
+   "measure regions": 53.71591030003037,
+   "QC overlays + registration files": 27.355899600079283,
+   "total": 157.44067599996924
+  }
+ },
+ "atlas_to_volume_s_median_range": [
+  76.36531910009217,
+  73.49565140006598,
+  87.29172559990548
+ ]
+}

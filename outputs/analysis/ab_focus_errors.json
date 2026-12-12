@@ -1,0 +1,3246 @@
+{
+ "release": [
+  {
+   "tag": "ab_rel1",
+   "tier": "seeded",
+   "err": 62.69314718147871
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 19.008198322495446
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.242861500748404
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.47518423735527904
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 18.747957069226686
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.4450585580489133
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 1.3555891725009133
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 10.016581759718974
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 10.945257486404444
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 13.711356267518568
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 32.87653146332377
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 40.19498110773202
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 0.5702555293100886
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 5.343927411373443
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 8.286085766041651
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 13.197275437451026
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 14.094929122715257
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 4.5967085356023745
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 0.6617980063310824
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 22.988015392817033
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 17.175010154165648
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 5.605933182385343
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 9.915017219944275
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 12.188005748928845
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "learn",
+   "err": 6.84703201449156
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 0.7393553318470367
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 5.676944128259493
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 22.970937427144236
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 20.783017160476447
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.62901428056648
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.6131432702750317
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 24.1726206110543
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 21.720739284577576
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 14.723069094066886
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 3.3465912468636816
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 2.3213587755271874
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.9543244313827017
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 5.035141315973306
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 12.239507899983437
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.447572367862449
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 3.9662487122732273
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 6.104426119658456
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.80684080586434
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 10.495941454031708
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 1.9718559787070262
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 5.1013884594794945
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.22930759641894838
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 1.383937229125877
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 22.2551729719562
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 37.40953751504276
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.5114138312783325
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 3.948236759748397
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 26.844171184995503
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 3.406834329900448
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 7.430703263948089
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.53100704728422
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 9.105268345934746
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 7.953095113760355
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 5.159240012108057
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 10.927688473799208
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 7.013964726851555
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.6159542540481198
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 11.07344909493986
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.27308295738112065
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.3679163088345376
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.6769437966795522
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.7949868699033686
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 2.161180537459586
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.8519515707921528
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.557254941919382
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 6.408484152529127
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 10.674295409775368
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.778816097390518
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 1.27150410529066
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 1.9595291117766465
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 0.041410450990952086
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 0.4303860069048824
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 9.0508244249977
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.4204343013916514
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 36.68671957497281
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 6.198555117349315
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 14.602393215085613
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 31.058133856004133
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 23.539658508769207
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 16.713916810695082
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 18.28624727849092
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 10.056447149323503
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 7.847963380801957
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 5.97095168827218
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 2.9136298506127787
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 4.803305960933358
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 0.45194102085588383
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 11.042323674737418
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 8.414418813525117
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 15.844285431736353
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 17.738749316631583
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 1.7978879675538337
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 7.7348319936827465
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 3.1225554828779423
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 0.34139701315871207
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 6.649444072354527
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 5.832725785323419
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify",
+   "err": 1.766281179181533
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 11.820841311888216
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "verify+escalated",
+   "err": 0.26367895896328264
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 6.057459714713332
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 2.186487300146837
+  },
+  {
+   "tag": "ab_rel1",
+   "tier": "trust",
+   "err": 2.6601991441748396
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "seeded",
+   "err": 2.776852818518819
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 18.453198322495155
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 7.0018615007466
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.0901842373532418
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify+escalated",
+   "err": 11.05095706922657
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 3.7750585580506595
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.7365891724984976
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 9.692581759722088
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 9.884742513597303
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 3.629356267520052
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 10.445531463326915
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.35598110773207736
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.3982555293077894
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 4.1059274113722495
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 5.416085766039032
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 3.8407245625494397
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 4.849929122712638
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 0.5002914643991971
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 12.076798006331956
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 5.36001539282006
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.6750101541620097
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify+escalated",
+   "err": 8.353933182384935
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 9.547017219945701
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 0.7379942510706314
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 2.7149679855101567
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.3933553318493068
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify+escalated",
+   "err": 8.066944128262548
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 10.97493742714505
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.9489828395235236
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 10.173985719429766
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 14.69185672972526
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 8.702620611053135
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 10.775739284577867
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 14.93506909406642
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 4.8395912468622555
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 3.8423587755278277
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.417675568620325
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.8568586840265198
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 12.978507899984834
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 14.82042763213758
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 0.058248712273780257
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.5094261196572916
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.1168408058656496
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 7.560941454034037
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 6.761855978704261
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 3.8213884594806586
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.20769240358276875
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 1.247937229123636
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.1328270280428114
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 2.7985375150456093
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 3.002413831276499
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 3.106763240251894
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 25.894171184994775
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 3.690834329900099
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 1.3012967360518815
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 19.373992952714616
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 5.76226834593399
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 15.566904886240081
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.3037599878916808
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 8.216688473799877
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.930964726849197
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 3.1159542540481198
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.6844490949406463
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 9.571917042620044
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 8.736916308833315
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.9270562033198075
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 2.280013130097359
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 4.3738194625366305
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 6.1579515707926475
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 5.200745058082248
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 8.091515847470873
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.8057045902278333
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 10.082183902610268
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 9.543495894711668
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 12.621470888221666
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 0.10841045099004987
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.7273860069035436
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 8.829824424996332
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 14.575565698607534
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 3.5647195749734237
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 1.3575551173526037
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 20.752393215087068
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify+escalated",
+   "err": 30.501133856007073
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 23.89465850876877
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 17.42991681069543
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 18.275247278488678
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 9.560447149324318
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 1.0279633808058861
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 11.134048311727383
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 4.376370149388094
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 13.432305960934173
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 1.178941020858474
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.5823236747346527
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 5.705418813526194
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 15.365285431736993
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 17.122749316633417
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 16.748887967554765
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 8.663831993682834
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify+escalated",
+   "err": 1.5565554828790482
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 5.842397013162554
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 0.41444407235394465
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 11.110725785325485
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "trust",
+   "err": 16.766718820817914
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 2.2288413118876633
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 4.4736789589660475
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 21.144459714716504
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 7.210487300148088
+  },
+  {
+   "tag": "ab_rel2",
+   "tier": "verify",
+   "err": 5.190800855827547
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "seeded",
+   "err": 3.03785281852106
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 18.362198322494805
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 4.352861500745348
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.6261842373533
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 11.789957069227967
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 0.45394144194870023
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.8114108275003673
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 10.36958175971813
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 10.33974251359541
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.1133562675167923
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 9.778531463325635
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.9840188922717061
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.5492555293094483
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 4.606927411372453
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 4.4510857660388865
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.4117245625493524
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 4.970929122711823
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.39329146439922624
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 12.218798006331781
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 5.569015392815345
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 1.7570101541641634
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 6.2279331823847315
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.083017219949397
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.6959942510693509
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 1.8179679855056747
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 1.944355331845145
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 8.6009441282622
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 11.487937427144061
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 1.5039828395274526
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.269985719431133
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 14.798856729728868
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 9.355620611055201
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 11.39373928457644
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 15.46306909406485
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 5.498591246861906
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 4.518358775530942
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.902675568617269
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 2.8548586840261123
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 13.832507899984194
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 15.608427632138046
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.6412487122761377
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 2.1234261196586885
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.8108408058651548
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 6.810941454034037
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 6.430855978705949
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.8223884594808624
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.7866924035843113
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.8769372291244508
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 21.64617297195946
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 36.1025375150457
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.7784138312781579
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 4.039236759745108
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 26.412171184994804
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.304834329897858
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 8.300703263950709
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 4.368007047283754
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.341268345935532
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 8.968095113759773
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 3.7202400121095707
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.452688473800663
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 6.590964726849052
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 3.165954254043754
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 11.579449094937445
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.7430829573822848
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 2.347916308834101
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.6499437966776895
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 2.344986869906279
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 2.6711805374616233
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.398951570794452
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 3.252254941919091
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 6.038484152526507
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.250295409772662
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 3.3398160973920312
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.5074958947116102
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 1.0225291117785673
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.35658954901009565
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.8243860069051152
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 9.161824424998485
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 0.24843430139299016
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 36.49571957497028
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 6.005555117353651
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 14.051393215086136
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 29.884133856005064
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 23.706658508770488
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 17.047916810694005
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 18.71624727848757
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 11.419447149324697
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 8.382963380801812
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 6.101951688269764
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 3.073629850608995
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 4.952305960934609
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.4150589791424864
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 10.789323674736806
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 9.244418813526863
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 16.165285431736265
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 18.05874931663493
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.7068879675534845
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 9.210831993685133
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 4.069555482878059
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 0.3043970131620881
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 5.659444072352926
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "trust",
+   "err": 6.633725785326533
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 1.468281179182668
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 12.875841311888507
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 0.7026789589654072
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify+escalated",
+   "err": 17.89845971471368
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 2.5294873001475935
+  },
+  {
+   "tag": "ab_rel3",
+   "tier": "verify",
+   "err": 5.4168008558262954
+  }
+ ],
+ "pooled": [
+  {
+   "tag": "ab_dev1",
+   "tier": "seeded",
+   "err": 6.631852818518382
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.52980167750502
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.0491384992528765
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 3.1408157626428874
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.920957069225551
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.31194144194887485
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.46341082749859197
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.4374182402825681
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.06325748640301754
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.9993562675190333
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.9415314633261005
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.4430188922706293
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.0827444706919778
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.117927411374694
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.4220857660402544
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.36527543745251
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 6.441929122713191
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.5402914643964323
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.176798006334138
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 11.66201539281974
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 8.926010154165851
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.1980668176147447
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.9869827800539497
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.4509942510703695
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.041967985507654
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.648644668151974
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 10.187055871741904
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 3.21993742714767
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.24798283952623024
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 11.691985719433433
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 12.477856729725318
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.468620611056394
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.267739284576237
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 1.835069094067876
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.364408753139287
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.864641224470688
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 6.604324431380519
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.0401413159743242
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.441507899984572
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.912427632134495
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 9.007751287725114
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 22.117426119657466
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.423840805866348
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.6969414540326397
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.6171440212929156
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.6053884594803094
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.5506924035835254
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.9069372291232867
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.11817297196103027
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.2425375150487525
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 6.6144138312774885
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.4522367597455741
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.598828815007437
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 13.442834329896868
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 24.18070326394809
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 18.069007047281048
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.7917316540660977
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.494095113761432
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.06324001210668939
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.5826884738016815
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.9500352731483872
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.1419542540461407
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.9934490949381143
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.287082957380335
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 15.314083691169799
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 21.494056203318905
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.211986869904649
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.5458194625389297
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.302951570793084
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.130254941916064
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.6495158474717755
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.5097045902257378
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 10.14218390260794
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.0974958947081177
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.1535291117761517
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.012410450988682
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.4626139930987847
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 10.956824425000377
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.3854343013917969
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 3.4217195749733946
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.4145551173533022
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.5073932150844485
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 3.1271338560072763
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 2.584658508771099
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.290916810696217
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.541752721514058
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 6.487552850678185
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 0.251036619196384
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 9.034048311732477
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.3673701493898989
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.971305960931204
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.0009410208585905
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.0753236747368646
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 1.0025811864761636
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 5.2987145682636765
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.4532506833675143
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 3.2688879675515636
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 4.6291680063150125
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.2065554828768654
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 6.109602986838581
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.818444072356215
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 0.4737257853230403
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 5.717718820818845
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 2.0848413118874305
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 3.675321041035204
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "trust",
+   "err": 7.788540285288036
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.6985126998552005
+  },
+  {
+   "tag": "ab_dev1",
+   "tier": "verify",
+   "err": 1.1948008558247238
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "seeded",
+   "err": 1.2191471814803663
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.6378016775051947
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 3.6271384992542153
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.866815762645274
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 3.1549570692259294
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.5589414419482637
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.023410827499901643
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.10258175972194294
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.5722574864012131
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.9923562675212452
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.5635314633254893
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.6259811077288759
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.5192555293106125
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.317927411375422
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 1.879085766042408
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.031275437449949
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 6.482929122714268
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.6272914643996046
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.073798006331344
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 11.629015392820293
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 8.6520101541646
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.174066817613493
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.599982780051505
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.9779942510722321
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.429967985506664
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 8.101644668153313
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 10.53705587174045
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 3.1839374271439738
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.36198283952398924
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 11.624985719434335
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 12.411856729726424
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.515620611055056
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.2437392845749855
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 1.6970690940652275
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 2.570408753137599
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.95364122447063
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 6.892324431380985
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.2611413159720541
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.065507899984368
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.7334276321380457
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 9.2337512877275
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 22.074426119655982
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.8058408058641362
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.24994145403252332
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.6831440212918096
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.180388459481037
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.015692403580033
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.8209372291239561
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.0941729719597788
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.307537515043805
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 6.520413831280166
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.45823675974679645
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.944828815005167
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 13.87583432989777
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 24.547703263950098
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 18.36700704728355
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.6467316540656611
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.44209511376175215
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.1002400121105893
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.7006884738002555
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.8190352731508028
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.0959542540440452
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.222449094941112
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.441082957378967
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 15.574083691168198
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 21.85505620331969
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.782986869900924
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.2678194625368633
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.4329515707941027
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 2.0562549419191782
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.761515847472765
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 2.4997045902273385
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 10.152183902606339
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.11749589470855426
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.1795291117778106
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.118410450988449
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.6236139930952049
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 10.973824425000203
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.13043430139077827
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 3.420719574973191
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.922555117351294
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.391393215082644
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.886133856005472
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.3996585087697895
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.7609168106937432
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.369752721515397
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 6.619552850675973
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 0.4910366191979847
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 9.195048311728897
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.179370149387978
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 2.166305960934551
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.08394102085731
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 2.9793236747391347
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 1.0605811864770658
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 5.13071456826583
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.2622506833686202
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 3.465887967555318
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 4.6291680063150125
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 1.987555482875905
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 5.941602986840735
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.7054440723513835
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.8017257853243791
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 5.9857188208188745
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 1.854841311887867
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 3.465321041036077
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "trust",
+   "err": 7.799540285283001
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 1.2215126998562482
+  },
+  {
+   "tag": "ab_dev2",
+   "tier": "verify",
+   "err": 0.9338008558261208
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "seeded",
+   "err": 1.4451471814791148
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.4118016775064461
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.565138499252498
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.8418157626438187
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.9299570692273846
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.281941441950039
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.0934108274996106
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.3125817597174319
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.1447425135957019
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.7343562675196154
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.5225314633244125
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.42998110772896325
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.467744470690377
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 5.078927411374025
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.9110857660416514
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.995275437453529
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.0209291227110953
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.133291464397189
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 9.658798006330471
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 8.54201539281712
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 7.554010154162825
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.3039331823856628
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 7.753017219947651
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 2.8990057489281753
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 0.6799679855066643
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.1156446681525267
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.9359441282613261
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 8.175937427145982
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.4599828395257646
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 12.413985719431366
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 12.633856729724357
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.2476206110513886
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 8.029739284578682
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 12.200069094065839
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 5.919591246860364
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.9263587755303888
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.3423244313817122
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.4388586840250355
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 8.072507899985794
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 9.683427632138773
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 5.2697512877239205
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.2925738803423883
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.3418408058641944
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 12.691941454035259
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 4.06885597870496
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.3063884594812407
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.4336924035815173
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.7570627708737447
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.07717297195631545
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.189537515045231
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 7.514413831275306
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.7477632402515155
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.8241711849950661
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.215834329897916
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 10.46270326395097
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 7.784007047284831
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 8.652268345933408
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 19.861095113759802
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.9677599878923502
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.7673115262005012
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.8310352731496096
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.882045745955111
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 17.585449094938667
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.3769170426203345
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.9080836911671213
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.41394379667690373
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.3000131300977955
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.073819462537358
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.70795157079192
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.3492549419206625
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.0524841525293596
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.22229540977423312
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.34818390260989
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.7594958947120176
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.8024708882221603
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.4535895490080293
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.891613993098872
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 9.117824425000435
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 14.900565698608261
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.997719574974326
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 2.897555117349839
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.9043932150852925
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.701133856004162
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.021341491228668
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 2.658083189304307
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.89375272151301
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.376552850673761
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.832036619194696
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 14.01904831172942
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 19.49962985060847
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 20.505305960934493
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.8799410208557674
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 2.5693236747356423
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 4.005418813525466
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 10.546285431737488
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 5.276749316635687
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 5.252887967551942
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 3.1788319936858898
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 1.4925554828769236
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 2.636397013160604
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 3.7465559276461136
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "trust",
+   "err": 16.181725785325398
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.5632811791801942
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.1918413118874014
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.3093210410370375
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.6314597147138556
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 0.788512699855346
+  },
+  {
+   "tag": "ab_dev3",
+   "tier": "verify",
+   "err": 1.9838008558253932
+  }
+ ]
+}

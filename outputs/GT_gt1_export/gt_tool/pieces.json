@@ -1,0 +1,930 @@
+{
+ "gt1_s001.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 253.25,
+    "cx": 247.38,
+    "area_mm2": 8.85
+   }
+  ],
+  "owner": "owner/gt1_s001_owner.png",
+  "height": 463,
+  "width": 500
+ },
+ "gt1_s002.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 278.85,
+    "cx": 241.62,
+    "area_mm2": 8.39
+   }
+  ],
+  "owner": "owner/gt1_s002_owner.png",
+  "height": 469,
+  "width": 489
+ },
+ "gt1_s003.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 276.54,
+    "cx": 171.03,
+    "area_mm2": 4.12
+   },
+   {
+    "k": 2,
+    "cy": 291.04,
+    "cx": 379.37,
+    "area_mm2": 3.51
+   },
+   {
+    "k": 3,
+    "cy": 96.09,
+    "cx": 143.74,
+    "area_mm2": 1.65
+   }
+  ],
+  "owner": "owner/gt1_s003_owner.png",
+  "height": 478,
+  "width": 565
+ },
+ "gt1_s004.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 289.18,
+    "cx": 156.23,
+    "area_mm2": 3.92
+   },
+   {
+    "k": 2,
+    "cy": 307.39,
+    "cx": 353.71,
+    "area_mm2": 3.59
+   },
+   {
+    "k": 3,
+    "cy": 110.64,
+    "cx": 398.56,
+    "area_mm2": 2.83
+   },
+   {
+    "k": 4,
+    "cy": 96.66,
+    "cx": 154.78,
+    "area_mm2": 1.07
+   }
+  ],
+  "owner": "owner/gt1_s004_owner.png",
+  "height": 469,
+  "width": 547
+ },
+ "gt1_s005.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 123.71,
+    "cx": 415.83,
+    "area_mm2": 3.64
+   },
+   {
+    "k": 2,
+    "cy": 141.28,
+    "cx": 149.53,
+    "area_mm2": 2.04
+   }
+  ],
+  "owner": "owner/gt1_s005_owner.png",
+  "height": 259,
+  "width": 595
+ },
+ "gt1_s006.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 133.02,
+    "cx": 435.26,
+    "area_mm2": 3.83
+   },
+   {
+    "k": 2,
+    "cy": 132.04,
+    "cx": 163.03,
+    "area_mm2": 2.3
+   }
+  ],
+  "owner": "owner/gt1_s006_owner.png",
+  "height": 287,
+  "width": 597
+ },
+ "gt1_s007.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 147.28,
+    "cx": 168.1,
+    "area_mm2": 4.73
+   },
+   {
+    "k": 2,
+    "cy": 151.59,
+    "cx": 462.32,
+    "area_mm2": 3.28
+   }
+  ],
+  "owner": "owner/gt1_s007_owner.png",
+  "height": 324,
+  "width": 634
+ },
+ "gt1_s008.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 137.31,
+    "cx": 456.1,
+    "area_mm2": 5.03
+   },
+   {
+    "k": 2,
+    "cy": 133.04,
+    "cx": 164.87,
+    "area_mm2": 3.81
+   }
+  ],
+  "owner": "owner/gt1_s008_owner.png",
+  "height": 287,
+  "width": 638
+ },
+ "gt1_s009.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 158.87,
+    "cx": 327.94,
+    "area_mm2": 10.14
+   }
+  ],
+  "owner": "owner/gt1_s009_owner.png",
+  "height": 320,
+  "width": 662
+ },
+ "gt1_s010.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 227.21,
+    "cx": 323.33,
+    "area_mm2": 17.62
+   }
+  ],
+  "owner": "owner/gt1_s010_owner.png",
+  "height": 504,
+  "width": 669
+ },
+ "gt1_s011.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 222.77,
+    "cx": 345.81,
+    "area_mm2": 18.74
+   }
+  ],
+  "owner": "owner/gt1_s011_owner.png",
+  "height": 482,
+  "width": 693
+ },
+ "gt1_s012.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 223.54,
+    "cx": 344.73,
+    "area_mm2": 19.67
+   }
+  ],
+  "owner": "owner/gt1_s012_owner.png",
+  "height": 477,
+  "width": 694
+ },
+ "gt1_s013.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 228.36,
+    "cx": 356.57,
+    "area_mm2": 20.4
+   }
+  ],
+  "owner": "owner/gt1_s013_owner.png",
+  "height": 489,
+  "width": 714
+ },
+ "gt1_s014.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 230.39,
+    "cx": 377.06,
+    "area_mm2": 21.97
+   }
+  ],
+  "owner": "owner/gt1_s014_owner.png",
+  "height": 495,
+  "width": 742
+ },
+ "gt1_s015.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 265.34,
+    "cx": 389.25,
+    "area_mm2": 23.79
+   }
+  ],
+  "owner": "owner/gt1_s015_owner.png",
+  "height": 521,
+  "width": 766
+ },
+ "gt1_s016.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 250.28,
+    "cx": 382.83,
+    "area_mm2": 25.37
+   }
+  ],
+  "owner": "owner/gt1_s016_owner.png",
+  "height": 519,
+  "width": 781
+ },
+ "gt1_s017.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 242.83,
+    "cx": 388.33,
+    "area_mm2": 25.27
+   },
+   {
+    "k": 2,
+    "cy": 522.4,
+    "cx": 596.92,
+    "area_mm2": 1.24
+   }
+  ],
+  "owner": "owner/gt1_s017_owner.png",
+  "height": 539,
+  "width": 777
+ },
+ "gt1_s018.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 253.14,
+    "cx": 413.5,
+    "area_mm2": 26.9
+   }
+  ],
+  "owner": "owner/gt1_s018_owner.png",
+  "height": 528,
+  "width": 816
+ },
+ "gt1_s019.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 284.7,
+    "cx": 418.12,
+    "area_mm2": 27.41
+   }
+  ],
+  "owner": "owner/gt1_s019_owner.png",
+  "height": 573,
+  "width": 829
+ },
+ "gt1_s020.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 266.87,
+    "cx": 405.71,
+    "area_mm2": 29.42
+   }
+  ],
+  "owner": "owner/gt1_s020_owner.png",
+  "height": 549,
+  "width": 844
+ },
+ "gt1_s021.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 271.98,
+    "cx": 428.22,
+    "area_mm2": 30.26
+   }
+  ],
+  "owner": "owner/gt1_s021_owner.png",
+  "height": 560,
+  "width": 855
+ },
+ "gt1_s022.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 282.07,
+    "cx": 430.0,
+    "area_mm2": 31.8
+   }
+  ],
+  "owner": "owner/gt1_s022_owner.png",
+  "height": 575,
+  "width": 872
+ },
+ "gt1_s023.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 287.76,
+    "cx": 431.99,
+    "area_mm2": 32.75
+   }
+  ],
+  "owner": "owner/gt1_s023_owner.png",
+  "height": 590,
+  "width": 868
+ },
+ "gt1_s024.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 280.5,
+    "cx": 447.13,
+    "area_mm2": 33.73
+   }
+  ],
+  "owner": "owner/gt1_s024_owner.png",
+  "height": 586,
+  "width": 881
+ },
+ "gt1_s025.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 324.72,
+    "cx": 429.28,
+    "area_mm2": 35.36
+   }
+  ],
+  "owner": "owner/gt1_s025_owner.png",
+  "height": 634,
+  "width": 892
+ },
+ "gt1_s026.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 299.21,
+    "cx": 465.81,
+    "area_mm2": 35.98
+   }
+  ],
+  "owner": "owner/gt1_s026_owner.png",
+  "height": 613,
+  "width": 918
+ },
+ "gt1_s027.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 305.56,
+    "cx": 439.85,
+    "area_mm2": 37.04
+   }
+  ],
+  "owner": "owner/gt1_s027_owner.png",
+  "height": 627,
+  "width": 900
+ },
+ "gt1_s028.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 530.93,
+    "cx": 513.42,
+    "area_mm2": 37.86
+   },
+   {
+    "k": 2,
+    "cy": 862.79,
+    "cx": 650.01,
+    "area_mm2": 1.4
+   },
+   {
+    "k": 3,
+    "cy": 494.38,
+    "cx": 23.74,
+    "area_mm2": 1.23
+   }
+  ],
+  "owner": "owner/gt1_s028_owner.png",
+  "height": 879,
+  "width": 988
+ },
+ "gt1_s029.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 310.13,
+    "cx": 467.17,
+    "area_mm2": 38.4
+   }
+  ],
+  "owner": "owner/gt1_s029_owner.png",
+  "height": 666,
+  "width": 923
+ },
+ "gt1_s030.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 312.36,
+    "cx": 487.64,
+    "area_mm2": 39.24
+   }
+  ],
+  "owner": "owner/gt1_s030_owner.png",
+  "height": 624,
+  "width": 956
+ },
+ "gt1_s031.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 312.25,
+    "cx": 464.72,
+    "area_mm2": 40.31
+   },
+   {
+    "k": 2,
+    "cy": 672.19,
+    "cx": 392.74,
+    "area_mm2": 1.79
+   }
+  ],
+  "owner": "owner/gt1_s031_owner.png",
+  "height": 690,
+  "width": 946
+ },
+ "gt1_s032.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 307.68,
+    "cx": 462.97,
+    "area_mm2": 41.47
+   }
+  ],
+  "owner": "owner/gt1_s032_owner.png",
+  "height": 642,
+  "width": 945
+ },
+ "gt1_s033.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 325.44,
+    "cx": 484.62,
+    "area_mm2": 41.42
+   }
+  ],
+  "owner": "owner/gt1_s033_owner.png",
+  "height": 643,
+  "width": 958
+ },
+ "gt1_s034.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 318.0,
+    "cx": 476.04,
+    "area_mm2": 42.64
+   }
+  ],
+  "owner": "owner/gt1_s034_owner.png",
+  "height": 637,
+  "width": 965
+ },
+ "gt1_s035.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 351.8,
+    "cx": 481.79,
+    "area_mm2": 42.88
+   }
+  ],
+  "owner": "owner/gt1_s035_owner.png",
+  "height": 697,
+  "width": 986
+ },
+ "gt1_s036.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 312.73,
+    "cx": 486.5,
+    "area_mm2": 43.57
+   }
+  ],
+  "owner": "owner/gt1_s036_owner.png",
+  "height": 714,
+  "width": 986
+ },
+ "gt1_s037.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 314.49,
+    "cx": 483.39,
+    "area_mm2": 44.37
+   }
+  ],
+  "owner": "owner/gt1_s037_owner.png",
+  "height": 635,
+  "width": 980
+ },
+ "gt1_s038.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 319.38,
+    "cx": 495.62,
+    "area_mm2": 44.11
+   }
+  ],
+  "owner": "owner/gt1_s038_owner.png",
+  "height": 627,
+  "width": 1019
+ },
+ "gt1_s039.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 320.18,
+    "cx": 516.67,
+    "area_mm2": 44.77
+   }
+  ],
+  "owner": "owner/gt1_s039_owner.png",
+  "height": 655,
+  "width": 1044
+ },
+ "gt1_s040.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 326.08,
+    "cx": 513.12,
+    "area_mm2": 45.07
+   }
+  ],
+  "owner": "owner/gt1_s040_owner.png",
+  "height": 654,
+  "width": 1042
+ },
+ "gt1_s041.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 330.59,
+    "cx": 523.38,
+    "area_mm2": 45.44
+   }
+  ],
+  "owner": "owner/gt1_s041_owner.png",
+  "height": 658,
+  "width": 1022
+ },
+ "gt1_s042.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 329.94,
+    "cx": 530.74,
+    "area_mm2": 46.56
+   }
+  ],
+  "owner": "owner/gt1_s042_owner.png",
+  "height": 666,
+  "width": 1032
+ },
+ "gt1_s043.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 316.72,
+    "cx": 526.4,
+    "area_mm2": 47.41
+   }
+  ],
+  "owner": "owner/gt1_s043_owner.png",
+  "height": 664,
+  "width": 1056
+ },
+ "gt1_s044.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 333.47,
+    "cx": 525.15,
+    "area_mm2": 47.86
+   }
+  ],
+  "owner": "owner/gt1_s044_owner.png",
+  "height": 656,
+  "width": 1052
+ },
+ "gt1_s045.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 347.09,
+    "cx": 548.65,
+    "area_mm2": 48.63
+   }
+  ],
+  "owner": "owner/gt1_s045_owner.png",
+  "height": 688,
+  "width": 1076
+ },
+ "gt1_s046.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 339.9,
+    "cx": 531.03,
+    "area_mm2": 49.36
+   }
+  ],
+  "owner": "owner/gt1_s046_owner.png",
+  "height": 688,
+  "width": 1068
+ },
+ "gt1_s047.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 345.43,
+    "cx": 528.39,
+    "area_mm2": 49.55
+   }
+  ],
+  "owner": "owner/gt1_s047_owner.png",
+  "height": 680,
+  "width": 1064
+ },
+ "gt1_s048.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 341.26,
+    "cx": 532.34,
+    "area_mm2": 50.03
+   }
+  ],
+  "owner": "owner/gt1_s048_owner.png",
+  "height": 712,
+  "width": 1070
+ },
+ "gt1_s049.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 350.86,
+    "cx": 537.85,
+    "area_mm2": 50.58
+   }
+  ],
+  "owner": "owner/gt1_s049_owner.png",
+  "height": 696,
+  "width": 1076
+ },
+ "gt1_s050.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 350.16,
+    "cx": 549.23,
+    "area_mm2": 50.37
+   }
+  ],
+  "owner": "owner/gt1_s050_owner.png",
+  "height": 683,
+  "width": 1090
+ },
+ "gt1_s051.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 352.54,
+    "cx": 537.56,
+    "area_mm2": 51.13
+   }
+  ],
+  "owner": "owner/gt1_s051_owner.png",
+  "height": 715,
+  "width": 1070
+ },
+ "gt1_s052.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 372.94,
+    "cx": 535.37,
+    "area_mm2": 50.13
+   }
+  ],
+  "owner": "owner/gt1_s052_owner.png",
+  "height": 714,
+  "width": 1072
+ },
+ "gt1_s053.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 349.87,
+    "cx": 542.01,
+    "area_mm2": 49.84
+   }
+  ],
+  "owner": "owner/gt1_s053_owner.png",
+  "height": 687,
+  "width": 1072
+ },
+ "gt1_s054.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 376.47,
+    "cx": 530.98,
+    "area_mm2": 47.95
+   }
+  ],
+  "owner": "owner/gt1_s054_owner.png",
+  "height": 705,
+  "width": 1072
+ },
+ "gt1_s055.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 351.83,
+    "cx": 570.25,
+    "area_mm2": 50.11
+   }
+  ],
+  "owner": "owner/gt1_s055_owner.png",
+  "height": 718,
+  "width": 1119
+ },
+ "gt1_s056.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 403.98,
+    "cx": 504.48,
+    "area_mm2": 46.14
+   }
+  ],
+  "owner": "owner/gt1_s056_owner.png",
+  "height": 768,
+  "width": 1002
+ },
+ "gt1_s057.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 363.59,
+    "cx": 540.92,
+    "area_mm2": 48.65
+   }
+  ],
+  "owner": "owner/gt1_s057_owner.png",
+  "height": 699,
+  "width": 1102
+ },
+ "gt1_s058.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 343.77,
+    "cx": 559.18,
+    "area_mm2": 48.94
+   }
+  ],
+  "owner": "owner/gt1_s058_owner.png",
+  "height": 682,
+  "width": 1130
+ },
+ "gt1_s059.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 341.29,
+    "cx": 929.5,
+    "area_mm2": 16.06
+   },
+   {
+    "k": 2,
+    "cy": 305.3,
+    "cx": 246.86,
+    "area_mm2": 15.87
+   },
+   {
+    "k": 3,
+    "cy": 377.28,
+    "cx": 577.67,
+    "area_mm2": 14.29
+   }
+  ],
+  "owner": "owner/gt1_s059_owner.png",
+  "height": 688,
+  "width": 1178
+ },
+ "gt1_s060.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 330.48,
+    "cx": 648.41,
+    "area_mm2": 45.55
+   },
+   {
+    "k": 2,
+    "cy": 400.14,
+    "cx": 44.95,
+    "area_mm2": 4.06
+   }
+  ],
+  "owner": "owner/gt1_s060_owner.png",
+  "height": 688,
+  "width": 1193
+ },
+ "gt1_s061.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 333.16,
+    "cx": 553.72,
+    "area_mm2": 46.52
+   }
+  ],
+  "owner": "owner/gt1_s061_owner.png",
+  "height": 650,
+  "width": 1093
+ },
+ "gt1_s062.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 332.29,
+    "cx": 562.5,
+    "area_mm2": 46.48
+   }
+  ],
+  "owner": "owner/gt1_s062_owner.png",
+  "height": 684,
+  "width": 1121
+ },
+ "gt1_s063.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 343.97,
+    "cx": 538.24,
+    "area_mm2": 46.93
+   }
+  ],
+  "owner": "owner/gt1_s063_owner.png",
+  "height": 665,
+  "width": 1085
+ },
+ "gt1_s064.png": {
+  "pieces": [
+   {
+    "k": 1,
+    "cy": 344.8,
+    "cx": 547.42,
+    "area_mm2": 46.0
+   }
+  ],
+  "owner": "owner/gt1_s064_owner.png",
+  "height": 667,
+  "width": 1084
+ }
+}

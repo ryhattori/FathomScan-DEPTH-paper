@@ -1,0 +1,11 @@
+rank,selection,series_median_err,percentile_rank,series_id,section_id,section_number,err_depth_0_5_0,err_depth_inplane_only,err_expert1_vs_expert2,ref_ap_um,depth_ap_um,d_ap_um,d_ml_tilt_deg,d_dv_tilt_deg,px_um_depth,px_um_experts,depth_unsure,depth_series_outlier
+1,typical,124.4,,Calb1,0041_71661825,41,126.1,47.4,152.3,12263.2,12422.9,159.7,-0.86,-1.38,4.33,4.44,False,False
+2,typical,229.4,,CamKII,CamKII_317_8_tTA_lacZ_Xgal_s327,327,229.4,217.5,317.5,7774.3,7814.2,39.8,-0.89,-2.18,11.19,11.66,False,False
+3,typical,138.7,,GLT1a,641_2002_2568_NM01_s034_10x_A,34,136.0,92.0,222.8,3710.9,3618.6,-92.3,0.17,-0.64,13.03,13.43,False,False
+4,typical,142.5,,Myelin,641_2002_2565_NM01_s007_10x_M,7,142.5,113.1,171.1,2272.6,2219.6,-53.0,0.97,-1.0,12.36,13.02,False,False
+5,typical,248.2,,PcP2,1261_PcP2_tTA_lacZ_Xgal_NR_s134,134,248.2,153.3,135.8,10622.3,10618.5,-3.8,-1.71,5.91,9.91,10.02,False,False
+6,typical,196.6,,Pitx3,6517_Pitx3_tTA_lacZ_Xgal_s071,71,193.7,135.2,238.2,7013.1,7127.3,114.1,-1.42,1.6,11.38,11.45,False,False
+7,typical,118.4,,bAmyloid,761_3165_4806_tg2576_m287_4G8_s135,135,118.1,62.5,306.2,6717.1,6823.5,106.4,-1.1,0.52,11.83,11.74,False,False
+8,best_p02,118.4,1.91,bAmyloid,761_3165_4806_tg2576_m287_4G8_s059,59,68.6,38.0,204.6,4328.9,4364.1,35.3,-1.13,0.01,9.49,9.6,False,False
+9,best_p05,124.4,5.1,Calb1,0181_71662471,181,82.4,62.1,130.7,8890.3,8841.4,-49.0,-0.86,-1.44,4.33,4.37,False,False
+10,best_p08,138.7,8.92,GLT1a,641_2002_2568_NM01_s109_10x_A,109,92.9,59.2,212.9,7733.1,7812.7,79.6,0.1,-0.65,13.34,13.5,False,False

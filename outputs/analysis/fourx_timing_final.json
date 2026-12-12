@@ -1,0 +1,208 @@
+{
+ "scans": [
+  {
+   "what": "1 field",
+   "fields": 1,
+   "area_mm2": 8.77,
+   "seconds": [
+    2,
+    2
+   ],
+   "finish_s": [
+    1,
+    1
+   ],
+   "fitted": true
+  },
+  {
+   "what": "4 fields",
+   "fields": 4,
+   "area_mm2": 30.08,
+   "seconds": [
+    4,
+    4
+   ],
+   "finish_s": [
+    1,
+    2
+   ],
+   "fitted": true
+  },
+  {
+   "what": "12 fields",
+   "fields": 12,
+   "area_mm2": 86.25,
+   "seconds": [
+    10,
+    11
+   ],
+   "finish_s": [
+    2,
+    4
+   ],
+   "fitted": true
+  },
+  {
+   "what": "30 fields",
+   "fields": 30,
+   "area_mm2": 213.18,
+   "seconds": [
+    22,
+    22
+   ],
+   "finish_s": [
+    6,
+    6
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 11",
+   "fields": 10,
+   "area_mm2": 57.1,
+   "seconds": [
+    8,
+    8,
+    8
+   ],
+   "finish_s": [
+    3,
+    3,
+    3
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 9",
+   "fields": 10,
+   "area_mm2": 60.42,
+   "seconds": [
+    7
+   ],
+   "finish_s": [
+    2
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 5",
+   "fields": 8,
+   "area_mm2": 63.09,
+   "seconds": [
+    6
+   ],
+   "finish_s": [
+    2
+   ],
+   "fitted": true
+  },
+  {
+   "what": "sections 9, 10",
+   "fields": 18,
+   "area_mm2": 138.24,
+   "seconds": [
+    9
+   ],
+   "finish_s": [
+    1
+   ],
+   "fitted": true
+  },
+  {
+   "what": "sections 1, 5, 9",
+   "fields": 35,
+   "area_mm2": 228.98,
+   "seconds": [
+    21
+   ],
+   "finish_s": [
+    6
+   ],
+   "fitted": true
+  },
+  {
+   "what": "sections 5, 6, 9, 10",
+   "fields": 50,
+   "area_mm2": 315.84,
+   "seconds": [
+    38
+   ],
+   "finish_s": [
+    16
+   ],
+   "fitted": true
+  },
+  {
+   "what": "nine sections",
+   "fields": 98,
+   "area_mm2": 710.48,
+   "seconds": [
+    45
+   ],
+   "finish_s": [
+    3
+   ],
+   "fitted": true
+  },
+  {
+   "what": "twelve sections",
+   "fields": 133,
+   "area_mm2": 1021.44,
+   "seconds": [
+    63,
+    63,
+    64,
+    64,
+    63
+   ],
+   "finish_s": [
+    3,
+    3,
+    3,
+    4,
+    3
+   ],
+   "fitted": true
+  },
+  {
+   "what": "edge to edge",
+   "fields": 168,
+   "area_mm2": 1272.45,
+   "seconds": [
+    86,
+    85,
+    90,
+    90,
+    90
+   ],
+   "finish_s": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "fitted": true
+  }
+ ],
+ "note": "4x/0.20, FathomScan with the 4x calibration and flats, laser off; Start to stitched images, 3 channels",
+ "fit_fields": {
+  "intercept_s": 3.2086761749737187,
+  "s_per_field": 0.4861286489587175,
+  "scans": 27,
+  "max_fields": 200,
+  "rms_s": 3.777254332775065
+ },
+ "fit_area": {
+  "intercept_s": 4.1039521896628735,
+  "s_per_mm2": 0.06319000596190225,
+  "rms_s": 4.43809971534477
+ },
+ "slide_9_sections": {
+  "fields": 133,
+  "area_mm2": 1021.44,
+  "seconds": 63,
+  "finish_s": 3,
+  "predicted_from_fit_s": 67.86378648648315
+ }
+}

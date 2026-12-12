@@ -1,0 +1,54 @@
+{
+ "start_um": 23780.0,
+ "offset_um": 377.3,
+ "fields": [
+  {
+   "field": [
+    18,
+    5
+   ],
+   "lock_um": 24009.998,
+   "seconds": 3.0444012000225484,
+   "error": "MovementFailedException: Movement may have failed because fault was observed: Li",
+   "image_um": 24387.298,
+   "truth_um": 24319.77017358042,
+   "dz_um": 67.52782641958038
+  },
+  {
+   "field": [
+    18,
+    4
+   ],
+   "lock_um": 24009.999,
+   "seconds": 4.582056999672204,
+   "error": "MovementFailedException: Movement may have failed because fault was observed: Li",
+   "image_um": 24387.299,
+   "truth_um": 24312.773883023918,
+   "dz_um": 74.52511697608134
+  },
+  {
+   "field": [
+    17,
+    5
+   ],
+   "lock_um": 23934.170000000002,
+   "seconds": 3.620219700038433,
+   "error": "",
+   "image_um": 24311.47,
+   "truth_um": 24316.868341083937,
+   "dz_um": -5.39834108393552
+  },
+  {
+   "field": [
+    9,
+    2
+   ],
+   "lock_um": 23884.393,
+   "seconds": 2.9176026000641286,
+   "error": "",
+   "image_um": 24261.693,
+   "truth_um": 24264.534606294932,
+   "dz_um": -2.841606294932717
+  }
+ ]
+}

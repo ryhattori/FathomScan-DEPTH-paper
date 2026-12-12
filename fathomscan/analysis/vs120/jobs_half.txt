@@ -1,0 +1,16 @@
+scan_S2|G:\12.3.2026\Image_01_01.vsi|10x|1|0
+scan_S3|G:\12.3.2026\Image_02.vsi|10x|1|0
+scan_S4|G:\12.3.2026\Image_03.vsi|10x|1|0
+scan_S5|G:\12.3.2026\Image_04.vsi|10x|1|0
+stack_S2_a|C:\Users\gpurunner\vs120_s2check\Image_Overview.vsi|Z 10x|1|0
+stack_S2_b|G:\12.3.2026\Z Stacks\Image_01.vsi|Z 10x_02|1|0
+stack_S2_c|G:\12.3.2026\Z Stacks\Image_01.vsi|Z 10x_03|1|0
+stack_S3_a|G:\12.3.2026\Z Stacks\Missing Images\Image_01.vsi|Z 10x_01|1|0
+stack_S3_b|G:\12.3.2026\Z Stacks\Missing Images\Image_01.vsi|Z 10x_02|1|0
+stack_S3_c|G:\12.3.2026\Z Stacks\Image_02.vsi|Z 10x_03|1|0
+stack_S4_a|G:\12.3.2026\Z Stacks\Image_03.vsi|Z 10x_01|1|0
+stack_S4_b|G:\12.3.2026\Z Stacks\Missing Images\Image_02.vsi|Z 10x_01|1|0
+stack_S4_c|G:\12.3.2026\Z Stacks\Missing Images\Image_02.vsi|Z 10x_02|1|0
+stack_S5_a|G:\12.3.2026\Z Stacks\Missing Images\Slide Number 5_Image01.vsi|Z 10x|1|0
+stack_S5_b|G:\12.3.2026\Z Stacks\Image_04.vsi|Z 10x_02|1|0
+stack_S5_c|G:\12.3.2026\Z Stacks\Image_04.vsi|Z 10x_03|1|0

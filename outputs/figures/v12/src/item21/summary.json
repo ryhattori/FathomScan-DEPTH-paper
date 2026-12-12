@@ -1,0 +1,81 @@
+{
+ "allen_test": {
+  "n_cells_in_file": 2000000,
+  "n_cells_before_subsampling": 6816248,
+  "n_images": 1635,
+  "spearman_cells": 0.632696422972822,
+  "spearman_per_image_medians": 0.7670325501953773,
+  "median_err_over_b": 1.0019917934986657,
+  "share_err_below_b": 0.498427
+ },
+ "damage": {
+  "n_cells_in_file": 2000000,
+  "n_cells_before_subsampling": 7819263,
+  "n_images": 2198,
+  "spearman_cells": 0.378600987888457,
+  "spearman_per_image_medians": 0.5248535609747635,
+  "median_err_over_b": 0.9628973636912987,
+  "share_err_below_b": 0.5279885
+ },
+ "damage:intact": {
+  "n_cells_in_file": 352178,
+  "spearman_cells": 0.388127118428639,
+  "median_b": 189.08326721191406,
+  "median_err": 182.90189361572266
+ },
+ "damage:midline_split": {
+  "n_cells_in_file": 328676,
+  "spearman_cells": 0.3511902863619322,
+  "median_b": 187.61180114746094,
+  "median_err": 180.79959106445312
+ },
+ "damage:four_piece": {
+  "n_cells_in_file": 329506,
+  "spearman_cells": 0.3625798790272769,
+  "median_b": 189.08326721191406,
+  "median_err": 181.12228393554688
+ },
+ "damage:one_hemisphere": {
+  "n_cells_in_file": 178004,
+  "spearman_cells": 0.3300707424619092,
+  "median_b": 195.0854034423828,
+  "median_err": 188.5605926513672
+ },
+ "damage:fragment": {
+  "n_cells_in_file": 171475,
+  "spearman_cells": 0.4108654033342435,
+  "median_b": 226.30303955078125,
+  "median_err": 224.54722595214844
+ },
+ "damage:tears_holes": {
+  "n_cells_in_file": 334774,
+  "spearman_cells": 0.3531664333548566,
+  "median_b": 186.15179443359375,
+  "median_err": 181.28459930419922
+ },
+ "damage:combined": {
+  "n_cells_in_file": 305387,
+  "spearman_cells": 0.397810232255698,
+  "median_b": 196.61550903320312,
+  "median_err": 186.5784149169922
+ },
+ "per_section_gt": {
+  "n_sections": 315,
+  "n_unmatched": 0,
+  "error_column": "err_depth_0_3_0",
+  "mean_b": {
+   "spearman_vs_item02_error": 0.5598689638010859,
+   "spearman_vs_research_pipeline_error": 0.5330565185842135,
+   "share_of_worst_10pct_in_top_10pct_b": 0.5625,
+   "median_error_top_10pct_b": 379.35,
+   "median_error_rest": 150.9
+  },
+  "median_b": {
+   "spearman_vs_item02_error": 0.5456655142697248,
+   "spearman_vs_research_pipeline_error": 0.5278341807157028,
+   "share_of_worst_10pct_in_top_10pct_b": 0.5625,
+   "median_error_top_10pct_b": 369.65,
+   "median_error_rest": 152.4
+  }
+ }
+}

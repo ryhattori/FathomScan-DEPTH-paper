@@ -1,0 +1,1123 @@
+{
+ "fields": [
+  {
+   "field": [
+    5,
+    3
+   ],
+   "tries": [
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.1806715000420809,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.1767466999590397,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.1795393000356853,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.1809388999827206,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.1855850997380912,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.1894208998419344,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.1806783000938594,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.1755551998503506,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.2066605002619326,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 1.197675900068134,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.1826355000957847,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 1.1497366996482015,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    }
+   ],
+   "control": [
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 0.8999675996601582,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 23764.5,
+     "s": 0.8529576002620161,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 23764.501,
+     "s": 0.8530704998411238,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    }
+   ]
+  },
+  {
+   "field": [
+    6,
+    1
+   ],
+   "tries": [
+    {
+     "ok": true,
+     "z": 23833.25,
+     "s": 2.1683501000516117,
+     "error": "",
+     "wait_s": 0.3
+    },
+    {
+     "ok": true,
+     "z": 23834.124000000003,
+     "s": 2.2933038999326527,
+     "error": "",
+     "wait_s": 0.3
+    },
+    {
+     "ok": true,
+     "z": 23833.266,
+     "s": 2.1772115998901427,
+     "error": "",
+     "wait_s": 0.3
+    },
+    {
+     "ok": true,
+     "z": 23832.996,
+     "s": 2.1534253996796906,
+     "error": "",
+     "wait_s": 0.6
+    },
+    {
+     "ok": true,
+     "z": 23833.193,
+     "s": 2.1793435998260975,
+     "error": "",
+     "wait_s": 0.6
+    },
+    {
+     "ok": true,
+     "z": 23833.976,
+     "s": 2.328031299635768,
+     "error": "",
+     "wait_s": 0.6
+    },
+    {
+     "ok": true,
+     "z": 23833.695,
+     "s": 2.2094988003373146,
+     "error": "",
+     "wait_s": 1.0
+    },
+    {
+     "ok": true,
+     "z": 23833.422,
+     "s": 2.3692092997953296,
+     "error": "",
+     "wait_s": 1.0
+    },
+    {
+     "ok": true,
+     "z": 23833.558,
+     "s": 2.1783405002206564,
+     "error": "",
+     "wait_s": 1.0
+    },
+    {
+     "ok": true,
+     "z": 23780.115,
+     "s": 0.09881210001185536,
+     "error": "",
+     "wait_s": 2.0
+    },
+    {
+     "ok": true,
+     "z": 23833.404,
+     "s": 2.335165999829769,
+     "error": "",
+     "wait_s": 2.0
+    },
+    {
+     "ok": true,
+     "z": 23833.876,
+     "s": 2.182320199906826,
+     "error": "",
+     "wait_s": 2.0
+    }
+   ],
+   "control": [
+    {
+     "ok": true,
+     "z": 23780.076,
+     "s": 0.09889450017362833,
+     "error": ""
+    },
+    {
+     "ok": true,
+     "z": 23780.138,
+     "s": 0.09935270017012954,
+     "error": ""
+    },
+    {
+     "ok": true,
+     "z": 23780.215,
+     "s": 0.09954309975728393,
+     "error": ""
+    }
+   ],
+   "trace_at_lock": [
+    [
+     0.002,
+     -0.01,
+     1
+    ],
+    [
+     0.027,
+     -0.056,
+     1
+    ],
+    [
+     0.05,
+     -0.061,
+     1
+    ],
+    [
+     0.073,
+     -0.051,
+     1
+    ],
+    [
+     0.095,
+     -0.059,
+     1
+    ],
+    [
+     0.119,
+     -0.051,
+     1
+    ],
+    [
+     0.142,
+     -0.056,
+     1
+    ],
+    [
+     0.165,
+     -0.056,
+     1
+    ],
+    [
+     0.187,
+     -0.054,
+     1
+    ],
+    [
+     0.21,
+     -0.051,
+     1
+    ],
+    [
+     0.234,
+     -0.072,
+     1
+    ],
+    [
+     0.257,
+     -0.061,
+     1
+    ],
+    [
+     0.279,
+     -0.07,
+     1
+    ],
+    [
+     0.302,
+     -0.076,
+     1
+    ],
+    [
+     0.325,
+     -0.078,
+     1
+    ],
+    [
+     0.348,
+     -0.077,
+     1
+    ],
+    [
+     0.371,
+     -0.068,
+     1
+    ],
+    [
+     0.394,
+     -0.071,
+     1
+    ],
+    [
+     0.418,
+     -0.085,
+     1
+    ],
+    [
+     0.441,
+     -0.07,
+     1
+    ],
+    [
+     0.464,
+     -0.087,
+     1
+    ],
+    [
+     0.487,
+     -0.092,
+     1
+    ],
+    [
+     0.51,
+     -0.099,
+     1
+    ],
+    [
+     0.533,
+     -0.082,
+     1
+    ],
+    [
+     0.556,
+     -0.083,
+     1
+    ],
+    [
+     0.579,
+     -0.097,
+     1
+    ],
+    [
+     0.602,
+     -0.075,
+     1
+    ],
+    [
+     0.625,
+     -0.069,
+     1
+    ],
+    [
+     0.648,
+     -0.06,
+     1
+    ],
+    [
+     0.671,
+     -0.061,
+     1
+    ],
+    [
+     0.694,
+     -0.031,
+     1
+    ],
+    [
+     0.717,
+     -0.029,
+     1
+    ],
+    [
+     0.74,
+     -0.028,
+     1
+    ],
+    [
+     0.763,
+     -0.023,
+     1
+    ],
+    [
+     0.786,
+     -0.024,
+     1
+    ],
+    [
+     0.809,
+     -0.028,
+     1
+    ],
+    [
+     0.832,
+     -0.03,
+     1
+    ],
+    [
+     0.855,
+     -0.04,
+     1
+    ],
+    [
+     0.878,
+     -0.035,
+     1
+    ],
+    [
+     0.9,
+     -0.03,
+     1
+    ],
+    [
+     0.924,
+     -0.031,
+     1
+    ],
+    [
+     0.946,
+     -0.028,
+     1
+    ],
+    [
+     0.969,
+     -0.042,
+     1
+    ],
+    [
+     0.992,
+     -0.028,
+     1
+    ],
+    [
+     1.014,
+     -0.032,
+     1
+    ],
+    [
+     1.037,
+     -0.038,
+     1
+    ],
+    [
+     1.06,
+     -0.035,
+     1
+    ],
+    [
+     1.083,
+     -0.03,
+     1
+    ],
+    [
+     1.106,
+     -0.041,
+     1
+    ],
+    [
+     1.129,
+     -0.036,
+     1
+    ],
+    [
+     1.152,
+     -0.037,
+     1
+    ],
+    [
+     1.175,
+     -0.036,
+     1
+    ],
+    [
+     1.198,
+     -0.05,
+     1
+    ],
+    [
+     1.221,
+     -0.042,
+     1
+    ],
+    [
+     1.244,
+     -0.053,
+     1
+    ],
+    [
+     1.267,
+     -0.045,
+     1
+    ],
+    [
+     1.29,
+     -0.037,
+     1
+    ],
+    [
+     1.313,
+     -0.045,
+     1
+    ],
+    [
+     1.336,
+     -0.042,
+     1
+    ],
+    [
+     1.359,
+     -0.046,
+     1
+    ],
+    [
+     1.382,
+     -0.047,
+     1
+    ],
+    [
+     1.405,
+     -0.05,
+     1
+    ],
+    [
+     1.428,
+     -0.057,
+     1
+    ],
+    [
+     1.451,
+     -0.053,
+     1
+    ],
+    [
+     1.474,
+     -0.058,
+     1
+    ],
+    [
+     1.497,
+     -0.05,
+     1
+    ],
+    [
+     1.52,
+     -0.044,
+     1
+    ],
+    [
+     1.543,
+     -0.047,
+     1
+    ],
+    [
+     1.566,
+     -0.053,
+     1
+    ],
+    [
+     1.589,
+     -0.037,
+     1
+    ],
+    [
+     1.612,
+     -0.046,
+     1
+    ],
+    [
+     1.635,
+     -0.027,
+     1
+    ],
+    [
+     1.658,
+     -0.032,
+     1
+    ],
+    [
+     1.681,
+     -0.047,
+     1
+    ],
+    [
+     1.703,
+     -0.03,
+     1
+    ],
+    [
+     1.727,
+     -0.04,
+     1
+    ],
+    [
+     1.749,
+     -0.041,
+     1
+    ],
+    [
+     1.773,
+     -0.028,
+     1
+    ],
+    [
+     1.796,
+     -0.03,
+     1
+    ],
+    [
+     1.818,
+     -0.026,
+     1
+    ],
+    [
+     1.841,
+     -0.027,
+     1
+    ],
+    [
+     1.864,
+     -0.02,
+     1
+    ],
+    [
+     1.887,
+     -0.023,
+     1
+    ],
+    [
+     1.91,
+     -0.042,
+     1
+    ],
+    [
+     1.933,
+     -0.026,
+     1
+    ],
+    [
+     1.956,
+     -0.022,
+     1
+    ],
+    [
+     1.979,
+     -0.022,
+     1
+    ],
+    [
+     2.002,
+     -0.012,
+     1
+    ],
+    [
+     2.025,
+     -0.041,
+     1
+    ],
+    [
+     2.048,
+     -0.029,
+     1
+    ],
+    [
+     2.071,
+     -0.028,
+     1
+    ],
+    [
+     2.094,
+     -0.036,
+     1
+    ],
+    [
+     2.117,
+     -0.028,
+     1
+    ],
+    [
+     2.14,
+     -0.038,
+     1
+    ],
+    [
+     2.164,
+     -0.039,
+     1
+    ],
+    [
+     2.187,
+     -0.031,
+     1
+    ],
+    [
+     2.21,
+     -0.043,
+     1
+    ],
+    [
+     2.233,
+     -0.024,
+     1
+    ],
+    [
+     2.256,
+     -0.031,
+     1
+    ],
+    [
+     2.278,
+     -0.041,
+     1
+    ],
+    [
+     2.301,
+     -0.03,
+     1
+    ],
+    [
+     2.324,
+     -0.038,
+     1
+    ],
+    [
+     2.347,
+     -0.03,
+     1
+    ],
+    [
+     2.37,
+     -0.036,
+     1
+    ],
+    [
+     2.393,
+     -0.044,
+     1
+    ],
+    [
+     2.416,
+     -0.034,
+     1
+    ],
+    [
+     2.439,
+     -0.041,
+     1
+    ],
+    [
+     2.462,
+     -0.033,
+     1
+    ],
+    [
+     2.485,
+     -0.039,
+     1
+    ]
+   ]
+  },
+  {
+   "field": [
+    13,
+    3
+   ],
+   "tries": [
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 5.029889999888837,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 5.059813600033522,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 5.020888700149953,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.955027699936181,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 5.025939899962395,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.920342499855906,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.950016200076789,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.967155999969691,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.972041099797934,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.838342000264674,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.7721957000903785,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.995,
+     "s": 4.879183799959719,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    }
+   ],
+   "control": [
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 5.021716300398111,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 5.300028699915856,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 5.160594299901277,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    }
+   ]
+  },
+  {
+   "field": [
+    14,
+    4
+   ],
+   "tries": [
+    {
+     "ok": false,
+     "z": 24010.0,
+     "s": 4.821282499935478,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.836151199880987,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.7738222000189126,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.7290528998710215,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.727326499763876,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.749175099655986,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.996,
+     "s": 4.454458800144494,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.455605899915099,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.464534299913794,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.661452599801123,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.41465439973399,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.360704999882728,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    }
+   ],
+   "control": [
+    {
+     "ok": false,
+     "z": 24009.999,
+     "s": 4.852988599799573,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.824523800052702,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.815638599917293,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    }
+   ]
+  },
+  {
+   "field": [
+    9,
+    2
+   ],
+   "tries": [
+    {
+     "ok": false,
+     "z": 24010.0,
+     "s": 4.919958900194615,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.992000000002,
+     "s": 4.940026900265366,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.994,
+     "s": 4.945917199831456,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.3
+    },
+    {
+     "ok": false,
+     "z": 24009.994,
+     "s": 4.85615269979462,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.994,
+     "s": 4.846033600158989,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.992000000002,
+     "s": 4.792327800299972,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 0.6
+    },
+    {
+     "ok": false,
+     "z": 24009.994,
+     "s": 4.787218899931759,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24010.0,
+     "s": 4.777201099786907,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.998,
+     "s": 4.725171799771488,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 1.0
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 4.7473185998387635,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.996,
+     "s": 4.531547399703413,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    },
+    {
+     "ok": false,
+     "z": 24009.992000000002,
+     "s": 4.655370099935681,
+     "error": "MovementFailedException: Movement may have failed because fa",
+     "wait_s": 2.0
+    }
+   ],
+   "control": [
+    {
+     "ok": false,
+     "z": 24009.995,
+     "s": 5.0585234998725355,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.995,
+     "s": 5.119551800191402,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    },
+    {
+     "ok": false,
+     "z": 24009.997000000003,
+     "s": 5.102337900083512,
+     "error": "MovementFailedException: Movement may have failed because fa"
+    }
+   ]
+  }
+ ],
+ "waits": [
+  0.3,
+  0.6,
+  1.0,
+  2.0
+ ],
+ "repeats": 3,
+ "start_um": 23780.0,
+ "band_um": [
+  23764.5,
+  24010.0
+ ]
+}

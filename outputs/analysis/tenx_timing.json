@@ -1,0 +1,77 @@
+{
+ "scans": [
+  {
+   "what": "1 field",
+   "fields": 1,
+   "area_mm2": 1.41,
+   "seconds": [
+    4,
+    4
+   ]
+  },
+  {
+   "what": "4 fields",
+   "fields": 4,
+   "area_mm2": 5.37,
+   "seconds": [
+    6,
+    6
+   ]
+  },
+  {
+   "what": "12 fields",
+   "fields": 12,
+   "area_mm2": 15.77,
+   "seconds": [
+    11,
+    12
+   ]
+  },
+  {
+   "what": "30 fields",
+   "fields": 30,
+   "area_mm2": 38.97,
+   "seconds": [
+    26,
+    26
+   ]
+  },
+  {
+   "what": "section 8",
+   "fields": 55,
+   "area_mm2": 57.85,
+   "seconds": [
+    49,
+    47,
+    47
+   ]
+  },
+  {
+   "what": "section 5",
+   "fields": 50,
+   "area_mm2": 63.09,
+   "seconds": [
+    40
+   ]
+  },
+  {
+   "what": "section 9",
+   "fields": 55,
+   "area_mm2": 60.42,
+   "seconds": [
+    45
+   ]
+  }
+ ],
+ "fit_fields": {
+  "intercept_s": 2.6005183178230644,
+  "s_per_field": 0.7944869831546708,
+  "rms_s": 1.1732217013216157
+ },
+ "fit_area": {
+  "intercept_s": 1.5614220624740587,
+  "s_per_mm2": 0.7205463298924953,
+  "rms_s": 3.355683649768378
+ },
+ "note": "10x, FathomScan 815f269 (f04bd00 timing code), Start to stitched images, 3 channels; logs in scratchpad obj10x/logs/runlogs and Z: runs"
+}

@@ -1,0 +1,549 @@
+{
+ "truth": "C:\\Users\\USER\\Documents\\ZaberScope\\speed_2026-10-02\\truth_speed3_385.json",
+ "runs": [
+  {
+   "tag": "r2_new_02",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.934000015258789,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.13,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.030000000000000027,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9230769230769231,
+   "in_dof_ci": [
+    0.8782051282051282,
+    0.9615384615384616
+   ],
+   "median_abs_um": 2.5080929967862176
+  },
+  {
+   "tag": "r2_new_03",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 95,
+   "scan_s": 92,
+   "finish_s": 3,
+   "first_field_s": 2.947000026702881,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.19,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.55
+   },
+   "throughput_mm2_s": 13.830978260869566,
+   "scored": 156,
+   "in_dof": 0.9230769230769231,
+   "in_dof_ci": [
+    0.8782051282051282,
+    0.9615384615384616
+   ],
+   "median_abs_um": 2.4568980168842245
+  },
+  {
+   "tag": "r2_new_04",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 94,
+   "scan_s": 91,
+   "finish_s": 3,
+   "first_field_s": 2.924999952316284,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.18,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.54
+   },
+   "throughput_mm2_s": 13.982967032967034,
+   "scored": 156,
+   "in_dof": 0.9230769230769231,
+   "in_dof_ci": [
+    0.8782051282051282,
+    0.9615384615384616
+   ],
+   "median_abs_um": 2.5033506934705656
+  },
+  {
+   "tag": "r2_new_06",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 95,
+   "scan_s": 92,
+   "finish_s": 3,
+   "first_field_s": 2.940000057220459,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.19,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.55
+   },
+   "throughput_mm2_s": 13.830978260869566,
+   "scored": 156,
+   "in_dof": 0.9294871794871795,
+   "in_dof_ci": [
+    0.8846153846153846,
+    0.967948717948718
+   ],
+   "median_abs_um": 2.137028736926368
+  },
+  {
+   "tag": "r2_new_07",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.934000015258789,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9102564102564102,
+   "in_dof_ci": [
+    0.8653846153846154,
+    0.9487179487179487
+   ],
+   "median_abs_um": 2.286846537286692
+  },
+  {
+   "tag": "r2_new_08",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.930999994277954,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9358974358974359,
+   "in_dof_ci": [
+    0.8974358974358975,
+    0.9743589743589743
+   ],
+   "median_abs_um": 2.0310698413031787
+  },
+  {
+   "tag": "r2_new_10",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.925999879837036,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9294871794871795,
+   "in_dof_ci": [
+    0.8846153846153846,
+    0.967948717948718
+   ],
+   "median_abs_um": 2.210014979251355
+  },
+  {
+   "tag": "r2_new_11",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.930000066757202,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9166666666666666,
+   "in_dof_ci": [
+    0.8717948717948718,
+    0.9551282051282052
+   ],
+   "median_abs_um": 2.286438735880438
+  },
+  {
+   "tag": "r2_new_12",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 92,
+   "scan_s": 89,
+   "finish_s": 3,
+   "first_field_s": 2.937000036239624,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.17,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.020000000000000018,
+    "wall": 0.53
+   },
+   "throughput_mm2_s": 14.297191011235956,
+   "scored": 156,
+   "in_dof": 0.9166666666666666,
+   "in_dof_ci": [
+    0.8717948717948718,
+    0.9551282051282052
+   ],
+   "median_abs_um": 2.315748694803915
+  },
+  {
+   "tag": "r2_new_13",
+   "arm": "new",
+   "fields": 168,
+   "total_s": 96,
+   "scan_s": 93,
+   "finish_s": 3,
+   "first_field_s": 2.9260001182556152,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.2,
+    "capture": 0.19,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.010000000000000009,
+    "wall": 0.55
+   },
+   "throughput_mm2_s": 13.68225806451613,
+   "scored": 156,
+   "in_dof": 0.9294871794871795,
+   "in_dof_ci": [
+    0.8846153846153846,
+    0.967948717948718
+   ],
+   "median_abs_um": 1.9627627044174005
+  },
+  {
+   "tag": "r2_prev_01",
+   "arm": "old",
+   "fields": 168,
+   "total_s": 101,
+   "scan_s": 98,
+   "finish_s": 3,
+   "first_field_s": 2.6519999504089355,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.23,
+    "capture": 0.19,
+    "move": 0.13,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.019999999999999907,
+    "wall": 0.58
+   },
+   "throughput_mm2_s": 12.984183673469389,
+   "scored": 156,
+   "in_dof": 0.9230769230769231,
+   "in_dof_ci": [
+    0.8782051282051282,
+    0.9615384615384616
+   ],
+   "median_abs_um": 2.6673342246831453
+  },
+  {
+   "tag": "r2_prev_05",
+   "arm": "old",
+   "fields": 168,
+   "total_s": 101,
+   "scan_s": 98,
+   "finish_s": 3,
+   "first_field_s": 2.937000036239624,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.23,
+    "capture": 0.18,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.019999999999999907,
+    "wall": 0.58
+   },
+   "throughput_mm2_s": 12.984183673469389,
+   "scored": 156,
+   "in_dof": 0.9294871794871795,
+   "in_dof_ci": [
+    0.8910256410256411,
+    0.967948717948718
+   ],
+   "median_abs_um": 1.9652517567428731
+  },
+  {
+   "tag": "r2_prev_09",
+   "arm": "old",
+   "fields": 168,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "first_field_s": 2.941999912261963,
+   "laser_periods": 0,
+   "laser_s": 0.0,
+   "phases": {
+    "focus": 0.24,
+    "capture": 0.18,
+    "move": 0.14,
+    "laser": 0.0,
+    "settle": 0.01,
+    "other": 0.019999999999999907,
+    "wall": 0.59
+   },
+   "throughput_mm2_s": 12.853030303030303,
+   "scored": 156,
+   "in_dof": 0.9294871794871795,
+   "in_dof_ci": [
+    0.8846153846153846,
+    0.967948717948718
+   ],
+   "median_abs_um": 2.3899582343183283
+  }
+ ],
+ "arms": {
+  "old": {
+   "total_s": {
+    "median": 101.0,
+    "mean": 101.33333333333333,
+    "sd": 0.5773502691896257,
+    "min": 101.0,
+    "max": 102.0
+   },
+   "scan_s": {
+    "median": 98.0,
+    "mean": 98.33333333333333,
+    "sd": 0.5773502691896257,
+    "min": 98.0,
+    "max": 99.0
+   },
+   "finish_s": {
+    "median": 3.0,
+    "mean": 3.0,
+    "sd": 0.0,
+    "min": 3.0,
+    "max": 3.0
+   },
+   "first_field_s": {
+    "median": 2.937000036239624,
+    "mean": 2.8436666329701743,
+    "sd": 0.16600704079370443,
+    "min": 2.6519999504089355,
+    "max": 2.941999912261963
+   },
+   "laser_s": {
+    "median": 0.0,
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "laser_periods": {
+    "median": 0.0,
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "throughput_mm2_s": {
+    "median": 12.984183673469389,
+    "mean": 12.940465883323027,
+    "sd": 0.07572143372813246,
+    "min": 12.853030303030303,
+    "max": 12.984183673469389
+   },
+   "in_dof": {
+    "median": 0.9294871794871795,
+    "mean": 0.9273504273504273,
+    "sd": 0.0037009632640360494,
+    "min": 0.9230769230769231,
+    "max": 0.9294871794871795
+   },
+   "median_abs_um": {
+    "median": 2.3899582343183283,
+    "mean": 2.3408480719147824,
+    "sd": 0.35360826345795826,
+    "min": 1.9652517567428731,
+    "max": 2.6673342246831453
+   },
+   "n": 3,
+   "pooled_in_dof": 0.9273504273504274,
+   "pooled_median_um": 2.3946502219150716
+  },
+  "new": {
+   "total_s": {
+    "median": 92.0,
+    "mean": 93.2,
+    "sd": 1.6193277068654823,
+    "min": 92.0,
+    "max": 96.0
+   },
+   "scan_s": {
+    "median": 89.0,
+    "mean": 90.2,
+    "sd": 1.6193277068654823,
+    "min": 89.0,
+    "max": 93.0
+   },
+   "finish_s": {
+    "median": 3.0,
+    "mean": 3.0,
+    "sd": 0.0,
+    "min": 3.0,
+    "max": 3.0
+   },
+   "first_field_s": {
+    "median": 2.9325000047683716,
+    "mean": 2.933000016212463,
+    "sd": 0.006976168255368235,
+    "min": 2.924999952316284,
+    "max": 2.947000026702881
+   },
+   "laser_s": {
+    "median": 0.0,
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "laser_periods": {
+    "median": 0.0,
+    "mean": 0.0,
+    "sd": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "throughput_mm2_s": {
+    "median": 14.297191011235956,
+    "mean": 14.1110327686638,
+    "sd": 0.2505635829515222,
+    "min": 13.68225806451613,
+    "max": 14.297191011235956
+   },
+   "in_dof": {
+    "median": 0.9230769230769231,
+    "mean": 0.9237179487179488,
+    "sd": 0.007674480767550432,
+    "min": 0.9102564102564102,
+    "max": 0.9358974358974359
+   },
+   "median_abs_um": {
+    "median": 2.286642636583565,
+    "mean": 2.2698251937010356,
+    "sd": 0.18899744307095817,
+    "min": 1.9627627044174005,
+    "max": 2.5080929967862176
+   },
+   "n": 10,
+   "pooled_in_dof": 0.9237179487179488,
+   "pooled_median_um": 2.3234627939546044
+  }
+ },
+ "tests": {
+  "total_s": {
+   "diff_mean": -8.133333333333326,
+   "welch_p": 9.976396684264554e-08,
+   "mannwhitney_p": 0.009712666576310309
+  },
+  "scan_s": {
+   "diff_mean": -8.133333333333326,
+   "welch_p": 9.976396684264554e-08,
+   "mannwhitney_p": 0.009712666576310309
+  },
+  "first_field_s": {
+   "diff_mean": 0.0893333832422889,
+   "welch_p": 0.449709850062931,
+   "mannwhitney_p": 0.865405618749041
+  },
+  "laser_s": {
+   "diff_mean": 0.0,
+   "welch_p": NaN,
+   "mannwhitney_p": 1.0
+  },
+  "in_dof": {
+   "diff_mean": -0.0036324786324785086,
+   "welch_p": 0.295256573349504,
+   "mannwhitney_p": 0.47963210124988054
+  },
+  "median_abs_um": {
+   "diff_mean": -0.07102287821374675,
+   "welch_p": 0.7659279724821489,
+   "mannwhitney_p": 0.6923076923076923
+  },
+  "in_dof_tost": {
+   "diff": -0.0036324786324785086,
+   "ci90": [
+    -0.009680446619765706,
+    0.00241548935480869
+   ],
+   "margin": 0.05,
+   "p": 4.1624231639225684e-07,
+   "equivalent": true
+  }
+ }
+}

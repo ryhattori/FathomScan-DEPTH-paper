@@ -1,0 +1,168 @@
+{
+ "points": [
+  {
+   "hour": 11.7503,
+   "lock_um": 23885.6,
+   "source": "reference"
+  },
+  {
+   "hour": 11.7503,
+   "lock_um": 23886.0,
+   "source": "reference"
+  },
+  {
+   "hour": 11.7503,
+   "lock_um": 23886.6,
+   "source": "reference"
+  },
+  {
+   "hour": 11.7742,
+   "lock_um": 23884.538,
+   "source": "check"
+  },
+  {
+   "hour": 11.7856,
+   "lock_um": 23884.393,
+   "source": "check"
+  },
+  {
+   "hour": 11.9556,
+   "lock_um": 23884.102000000003,
+   "source": "survey"
+  },
+  {
+   "hour": 12.1814,
+   "lock_um": 23883.834,
+   "source": "Micro-Manager, laser on"
+  },
+  {
+   "hour": 15.0419,
+   "lock_um": 23885.6,
+   "source": "reference"
+  },
+  {
+   "hour": 15.0419,
+   "lock_um": 23885.6,
+   "source": "reference"
+  },
+  {
+   "hour": 15.0419,
+   "lock_um": 23885.8,
+   "source": "reference"
+  },
+  {
+   "hour": 15.1106,
+   "lock_um": 23883.895,
+   "source": "Micro-Manager, laser off"
+  },
+  {
+   "hour": 15.2969,
+   "lock_um": null,
+   "source": "check"
+  },
+  {
+   "hour": 15.2969,
+   "lock_um": null,
+   "source": "check"
+  },
+  {
+   "hour": 15.2969,
+   "lock_um": null,
+   "source": "check"
+  },
+  {
+   "hour": 15.515,
+   "lock_um": 23859.4,
+   "source": "reference"
+  },
+  {
+   "hour": 15.515,
+   "lock_um": 23859.8,
+   "source": "reference"
+  },
+  {
+   "hour": 15.515,
+   "lock_um": 23859.8,
+   "source": "reference"
+  },
+  {
+   "hour": 15.6011,
+   "lock_um": 23874.863,
+   "source": "check"
+  },
+  {
+   "hour": 15.6011,
+   "lock_um": 23874.992000000002,
+   "source": "check"
+  },
+  {
+   "hour": 15.6153,
+   "lock_um": 23877.5,
+   "source": "reference"
+  },
+  {
+   "hour": 15.6153,
+   "lock_um": 23878.6,
+   "source": "reference"
+  },
+  {
+   "hour": 15.6153,
+   "lock_um": 23879.0,
+   "source": "reference"
+  },
+  {
+   "hour": 15.6681,
+   "lock_um": 23883.712,
+   "source": "Micro-Manager, laser on"
+  },
+  {
+   "hour": 15.7331,
+   "lock_um": 23891.280000000002,
+   "source": "check"
+  },
+  {
+   "hour": 15.7331,
+   "lock_um": 23891.957,
+   "source": "check"
+  },
+  {
+   "hour": 15.7381,
+   "lock_um": 23890.6,
+   "source": "reference"
+  },
+  {
+   "hour": 15.7381,
+   "lock_um": 23892.7,
+   "source": "reference"
+  },
+  {
+   "hour": 15.7381,
+   "lock_um": 23893.4,
+   "source": "reference"
+  },
+  {
+   "hour": 15.7983,
+   "lock_um": 23892.199,
+   "source": "Micro-Manager, laser off"
+  },
+  {
+   "hour": 15.8667,
+   "lock_um": 23895.287,
+   "source": "check"
+  },
+  {
+   "hour": 15.8667,
+   "lock_um": 23896.369000000002,
+   "source": "check"
+  }
+ ],
+ "morning_range_um": [
+  23883.834,
+  23886.6
+ ],
+ "afternoon_range_um": [
+  23859.4,
+  23896.369000000002
+ ],
+ "afternoon_faults": 3
+}

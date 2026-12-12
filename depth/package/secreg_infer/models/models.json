@@ -1,0 +1,25 @@
+{
+ "stage_a.onnx": {
+  "ckpt": "<root>\\runs\\rim_sideaux\\step_10000.pt",
+  "backbone": "convnext_tiny",
+  "max_diff_um": 0.01025390625,
+  "n_regions": 0,
+  "MB": 38.981778,
+  "int8_matmul": true,
+  "int8_median_diff_um": 10.008460998535156,
+  "side_aux": "side head trained on the frozen curve_d3t_rim (runs/rim_sideaux step_10000): output 'side_aux', coordinates unchanged"
+ },
+ "regions": {
+  "MB": 1.89918,
+  "n": 34
+ },
+ "masks": {
+  "MB": 0.439024,
+  "source": "Allen CCFv3 2017 annotation, 25 um (olfactory = MOB AOB onl AON TT DP lotg aco)"
+ },
+ "tissue_head": {
+  "ckpt": "<root>\\runs\\tissue_head_c16d2\\tissue_head.pt",
+  "max_diff_logit": 1.0609626770019531e-05
+ },
+ "network_version": "0.3.0"
+}

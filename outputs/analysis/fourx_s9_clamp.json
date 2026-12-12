@@ -1,0 +1,45 @@
+{
+ "base": "D:\\FathomScan-data\\obj4x_final",
+ "dof_um": 10.0,
+ "runs": {
+  "s9_clampon": {
+   "n": 9,
+   "median_abs_um": 0.9557106820939225,
+   "signed_median_um": 0.4196395804247004,
+   "in_dof": 1.0,
+   "within1p5": 0.5555555555555556,
+   "within3": 0.7777777777777778,
+   "within5": 0.7777777777777778,
+   "sharpness_median": 0.999874202558617,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  },
+  "s9_clampoff": {
+   "n": 9,
+   "median_abs_um": 0.8827106820936024,
+   "signed_median_um": -0.4009768797805009,
+   "in_dof": 1.0,
+   "within1p5": 0.5555555555555556,
+   "within3": 0.7777777777777778,
+   "within5": 0.7777777777777778,
+   "sharpness_median": 0.9996737892870015,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  }
+ },
+ "pooled_all": {
+  "n": 18,
+  "median_abs_um": 0.9192106820937624,
+  "signed_median_um": -0.12443817914027022,
+  "in_dof": 1.0,
+  "within1p5": 0.5555555555555556,
+  "within3": 0.7777777777777778,
+  "within5": 0.7777777777777778,
+  "sharpness_median": 0.9997393350030099,
+  "sharp95": 1.0,
+  "sharp90": 1.0,
+  "plateau95_median_um": 14.0
+ }
+}

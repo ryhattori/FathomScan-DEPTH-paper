@@ -1,0 +1,272 @@
+[
+ {
+  "section": "s004",
+  "damaged": true,
+  "pixels": 117387,
+  "expert_vs_expert": 297.0336177131544,
+  "depth_vs_experts": [
+   213.4977278082913,
+   314.88888752145687
+  ]
+ },
+ {
+  "section": "s005",
+  "damaged": true,
+  "pixels": 55288,
+  "expert_vs_expert": 162.7409663594539,
+  "depth_vs_experts": [
+   114.34739102637398,
+   179.33729985018837
+  ]
+ },
+ {
+  "section": "s007",
+  "damaged": true,
+  "pixels": 79889,
+  "expert_vs_expert": 453.6054704842084,
+  "depth_vs_experts": [
+   250.2384925497663,
+   505.91152056534463
+  ]
+ },
+ {
+  "section": "s008",
+  "damaged": true,
+  "pixels": 85763,
+  "expert_vs_expert": 767.410419189867,
+  "depth_vs_experts": [
+   140.9854208083469,
+   701.3296689639166
+  ]
+ },
+ {
+  "section": "s011",
+  "damaged": true,
+  "pixels": 185980,
+  "expert_vs_expert": 255.13079243825018,
+  "depth_vs_experts": [
+   237.09384123437823,
+   300.1764533544652
+  ]
+ },
+ {
+  "section": "s013",
+  "damaged": true,
+  "pixels": 199335,
+  "expert_vs_expert": 696.9682084882742,
+  "depth_vs_experts": [
+   197.31676915723247,
+   708.1896930594619
+  ]
+ },
+ {
+  "section": "s019",
+  "damaged": false,
+  "pixels": 266563,
+  "expert_vs_expert": 510.66105562939623,
+  "depth_vs_experts": [
+   249.6346950254083,
+   345.41257141088767
+  ]
+ },
+ {
+  "section": "s021",
+  "damaged": false,
+  "pixels": 296669,
+  "expert_vs_expert": 248.15157021391485,
+  "depth_vs_experts": [
+   201.7070803707099,
+   335.2644901381574
+  ]
+ },
+ {
+  "section": "s025",
+  "damaged": false,
+  "pixels": 340059,
+  "expert_vs_expert": 455.862825712291,
+  "depth_vs_experts": [
+   191.86824883036414,
+   382.75101496883684
+  ]
+ },
+ {
+  "section": "s027",
+  "damaged": false,
+  "pixels": 349669,
+  "expert_vs_expert": 313.20882044984546,
+  "depth_vs_experts": [
+   225.81749964871335,
+   369.04469810659197
+  ]
+ },
+ {
+  "section": "s031",
+  "damaged": false,
+  "pixels": 397221,
+  "expert_vs_expert": 434.16530165913855,
+  "depth_vs_experts": [
+   299.6276514882743,
+   363.6066341042265
+  ]
+ },
+ {
+  "section": "s034",
+  "damaged": false,
+  "pixels": 396192,
+  "expert_vs_expert": 160.52276769124745,
+  "depth_vs_experts": [
+   146.91679809943093,
+   162.1733661376366
+  ]
+ },
+ {
+  "section": "s035",
+  "damaged": false,
+  "pixels": 395838,
+  "expert_vs_expert": 211.3019973437166,
+  "depth_vs_experts": [
+   222.97094029383783,
+   253.59265005815416
+  ]
+ },
+ {
+  "section": "s037",
+  "damaged": true,
+  "pixels": 399853,
+  "expert_vs_expert": 287.72464366725285,
+  "depth_vs_experts": [
+   132.69504975803358,
+   284.0136286907874
+  ]
+ },
+ {
+  "section": "s039",
+  "damaged": false,
+  "pixels": 423364,
+  "expert_vs_expert": 421.2960536884324,
+  "depth_vs_experts": [
+   255.71612421989823,
+   368.10073673966303
+  ]
+ },
+ {
+  "section": "s041",
+  "damaged": false,
+  "pixels": 419186,
+  "expert_vs_expert": 246.54751820920754,
+  "depth_vs_experts": [
+   168.84340297838207,
+   299.19221395448415
+  ]
+ },
+ {
+  "section": "s043",
+  "damaged": false,
+  "pixels": 458224,
+  "expert_vs_expert": 399.0264045790676,
+  "depth_vs_experts": [
+   124.98675845165221,
+   391.98382977984136
+  ]
+ },
+ {
+  "section": "s045",
+  "damaged": false,
+  "pixels": 462255,
+  "expert_vs_expert": 233.93416927588362,
+  "depth_vs_experts": [
+   222.65020058269528,
+   282.60042790669587
+  ]
+ },
+ {
+  "section": "s047",
+  "damaged": false,
+  "pixels": 470605,
+  "expert_vs_expert": 420.9736568966616,
+  "depth_vs_experts": [
+   180.29444370064786,
+   244.04427411616243
+  ]
+ },
+ {
+  "section": "s049",
+  "damaged": false,
+  "pixels": 477765,
+  "expert_vs_expert": 175.23851368420532,
+  "depth_vs_experts": [
+   215.96283860987958,
+   287.44254660167604
+  ]
+ },
+ {
+  "section": "s051",
+  "damaged": true,
+  "pixels": 483640,
+  "expert_vs_expert": 299.81909494580583,
+  "depth_vs_experts": [
+   231.67972054768506,
+   256.47950659970763
+  ]
+ },
+ {
+  "section": "s053",
+  "damaged": true,
+  "pixels": 468345,
+  "expert_vs_expert": 254.60903263979515,
+  "depth_vs_experts": [
+   172.75455407892758,
+   254.9339941912805
+  ]
+ },
+ {
+  "section": "s055",
+  "damaged": true,
+  "pixels": 474982,
+  "expert_vs_expert": 147.21183627264708,
+  "depth_vs_experts": [
+   167.17796681838368,
+   200.9412335459443
+  ]
+ },
+ {
+  "section": "s057",
+  "damaged": true,
+  "pixels": 468236,
+  "expert_vs_expert": 420.01945033199695,
+  "depth_vs_experts": [
+   283.46545738943627,
+   382.3082916672862
+  ]
+ },
+ {
+  "section": "s059",
+  "damaged": true,
+  "pixels": 456752,
+  "expert_vs_expert": 786.4724590018088,
+  "depth_vs_experts": [
+   326.73468911029744,
+   412.35481878502816
+  ]
+ },
+ {
+  "section": "s061",
+  "damaged": false,
+  "pixels": 446790,
+  "expert_vs_expert": 547.7638995087397,
+  "depth_vs_experts": [
+   260.9303344466365,
+   397.9369311144576
+  ]
+ },
+ {
+  "section": "s063",
+  "damaged": false,
+  "pixels": 455365,
+  "expert_vs_expert": 492.5888683967183,
+  "depth_vs_experts": [
+   283.7554954568891,
+   298.98207497088396
+  ]
+ }
+]

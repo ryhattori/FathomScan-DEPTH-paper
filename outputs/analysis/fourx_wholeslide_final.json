@@ -1,0 +1,84 @@
+{
+ "base": "D:\\FathomScan-data\\obj4x_final",
+ "dof_um": 10.0,
+ "runs": {
+  "wsfull_1": {
+   "n": 128,
+   "median_abs_um": 3.464484159829226,
+   "signed_median_um": 3.233999311685693,
+   "in_dof": 0.9453125,
+   "within1p5": 0.1484375,
+   "within3": 0.4140625,
+   "within5": 0.796875,
+   "sharpness_median": 0.9915021858929892,
+   "sharp95": 0.9296875,
+   "sharp90": 0.9921875,
+   "plateau95_median_um": 16.0
+  },
+  "wsfull_2": {
+   "n": 128,
+   "median_abs_um": 2.6673107609694853,
+   "signed_median_um": 2.3392487582023023,
+   "in_dof": 0.9609375,
+   "within1p5": 0.2265625,
+   "within3": 0.578125,
+   "within5": 0.8046875,
+   "sharpness_median": 0.9947476328787045,
+   "sharp95": 0.9453125,
+   "sharp90": 1.0,
+   "plateau95_median_um": 16.0
+  },
+  "wsfull_3": {
+   "n": 128,
+   "median_abs_um": 2.274764524954662,
+   "signed_median_um": 1.6164418416501576,
+   "in_dof": 0.96875,
+   "within1p5": 0.34375,
+   "within3": 0.6328125,
+   "within5": 0.8203125,
+   "sharpness_median": 0.9965914081426879,
+   "sharp95": 0.9453125,
+   "sharp90": 1.0,
+   "plateau95_median_um": 16.0
+  },
+  "wsfull_4": {
+   "n": 128,
+   "median_abs_um": 1.7835087941930396,
+   "signed_median_um": 1.1486285635273816,
+   "in_dof": 0.953125,
+   "within1p5": 0.421875,
+   "within3": 0.6640625,
+   "within5": 0.84375,
+   "sharpness_median": 0.9972770169605119,
+   "sharp95": 0.953125,
+   "sharp90": 0.9921875,
+   "plateau95_median_um": 16.0
+  },
+  "wsfull_5": {
+   "n": 128,
+   "median_abs_um": 2.124631598022461,
+   "signed_median_um": 1.1861235528122052,
+   "in_dof": 0.9609375,
+   "within1p5": 0.3671875,
+   "within3": 0.6640625,
+   "within5": 0.828125,
+   "sharpness_median": 0.9969736082038023,
+   "sharp95": 0.9453125,
+   "sharp90": 1.0,
+   "plateau95_median_um": 16.0
+  }
+ },
+ "pooled_all": {
+  "n": 640,
+  "median_abs_um": 2.5545264126449183,
+  "signed_median_um": 1.9272525054511789,
+  "in_dof": 0.9578125,
+  "within1p5": 0.3015625,
+  "within3": 0.590625,
+  "within5": 0.81875,
+  "sharpness_median": 0.9954349106811373,
+  "sharp95": 0.94375,
+  "sharp90": 0.996875,
+  "plateau95_median_um": 16.0
+ }
+}

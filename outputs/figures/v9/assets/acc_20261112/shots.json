@@ -1,0 +1,34 @@
+{
+ "section_in_series": 33,
+ "slide": 1,
+ "ap_mm": 4.88,
+ "sections": 65,
+ "slides": 4,
+ "face_down": [
+  28,
+  30,
+  37,
+  44,
+  49,
+  51,
+  52,
+  54,
+  55,
+  58,
+  59
+ ],
+ "window_px": [
+  2741,
+  1500
+ ],
+ "explorer_px": [
+  2520,
+  1500
+ ],
+ "3d_drawn": true,
+ "picked": [
+  "A24b (Cg1)",
+  "A24b2 (Cg1)",
+  "A24a2 (Cg2)"
+ ]
+}

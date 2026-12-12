@@ -1,0 +1,102 @@
+{
+ "runs": {
+  "s5_rep1": {
+   "n": 50,
+   "in_dof": 0.6,
+   "within5": 0.92,
+   "median_um": 1.56356385239269,
+   "signed_median_um": 1.4536833641377598
+  }
+ },
+ "dof_um": 1.9,
+ "pooled": {
+  "fields": 50,
+  "in_dof": 0.6,
+  "in_dof_ci95": [
+   0.46,
+   0.74
+  ],
+  "within5": 0.92,
+  "median_um": 1.56356385239269,
+  "per_run_in_dof_sd": NaN
+ },
+ "worst_fields": [
+  {
+   "field": "r00c04",
+   "errs_um": [
+    -29.4
+   ],
+   "modes": [
+    "verify"
+   ],
+   "truth_metric_spread_um": [
+    1.8
+   ]
+  },
+  {
+   "field": "r01c00",
+   "errs_um": [
+    7.5
+   ],
+   "modes": [
+    "verify"
+   ],
+   "truth_metric_spread_um": [
+    1.2
+   ]
+  },
+  {
+   "field": "r02c01",
+   "errs_um": [
+    -7.4
+   ],
+   "modes": [
+    "verify"
+   ],
+   "truth_metric_spread_um": [
+    7.1
+   ]
+  },
+  {
+   "field": "r01c01",
+   "errs_um": [
+    6.9
+   ],
+   "modes": [
+    "verify"
+   ],
+   "truth_metric_spread_um": [
+    0.2
+   ]
+  },
+  {
+   "field": "r06c03",
+   "errs_um": [
+    4.3
+   ],
+   "modes": [
+    "verify"
+   ],
+   "truth_metric_spread_um": [
+    0.3
+   ]
+  }
+ ],
+ "truth_repeatability": {
+  "sd_um_per_field_median": NaN,
+  "drift_between_runs_um": [
+   0.0
+  ]
+ },
+ "consistency": {
+  "in_dof_all_runs": 0.6,
+  "out_all_runs": 0.4
+ },
+ "sharpness_reached": {
+  "brenner_median": 0.9977897612475132,
+  "brenner_ge_0.95": 0.94,
+  "brenner_ge_0.90": 0.96,
+  "own_score_ge_0.95": 0.94,
+  "worst": 0.49099221465179066
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "base": "D:\\FathomScan-data\\obj4x_final",
+ "dof_um": 10.0,
+ "runs": {
+  "s11_final1": {
+   "n": 10,
+   "median_abs_um": 1.2075237562203256,
+   "signed_median_um": -0.12476869334204821,
+   "in_dof": 1.0,
+   "within1p5": 0.6,
+   "within3": 0.7,
+   "within5": 0.8,
+   "sharpness_median": 0.9986049577997171,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  },
+  "s11_final2": {
+   "n": 10,
+   "median_abs_um": 1.336483616641999,
+   "signed_median_um": -0.8298932952257019,
+   "in_dof": 1.0,
+   "within1p5": 0.6,
+   "within3": 0.7,
+   "within5": 0.8,
+   "sharpness_median": 0.9981599312427747,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  },
+  "s11_final3": {
+   "n": 10,
+   "median_abs_um": 1.4778932952249306,
+   "signed_median_um": -0.3744102023974847,
+   "in_dof": 1.0,
+   "within1p5": 0.5,
+   "within3": 0.7,
+   "within5": 0.8,
+   "sharpness_median": 0.9983472727099285,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  },
+  "s9_clampoff": {
+   "n": 9,
+   "median_abs_um": 0.8827106820936024,
+   "signed_median_um": -0.4009768797805009,
+   "in_dof": 1.0,
+   "within1p5": 0.5555555555555556,
+   "within3": 0.7777777777777778,
+   "within5": 0.7777777777777778,
+   "sharpness_median": 0.9996737892870015,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 14.0
+  },
+  "s5_clampoff": {
+   "n": 7,
+   "median_abs_um": 0.6905984997611085,
+   "signed_median_um": 0.07405830393327051,
+   "in_dof": 1.0,
+   "within1p5": 0.8571428571428571,
+   "within3": 0.8571428571428571,
+   "within5": 0.8571428571428571,
+   "sharpness_median": 0.9993848489588937,
+   "sharp95": 1.0,
+   "sharp90": 1.0,
+   "plateau95_median_um": 16.0
+  }
+ },
+ "pooled_s11": {
+  "fields": 10,
+  "runs": 3,
+  "in_dof": 1.0,
+  "in_dof_ci95": [
+   1.0,
+   1.0
+  ],
+  "median_abs_um": 1.336483616641999,
+  "sharp95": 1.0,
+  "sharp95_ci95": [
+   1.0,
+   1.0
+  ],
+  "run_to_run_sd_um_median": 0.3509948112156517
+ },
+ "pooled_all": {
+  "n": 46,
+  "median_abs_um": 1.2178555722057354,
+  "signed_median_um": -0.40066864967775473,
+  "in_dof": 1.0,
+  "within1p5": 0.6086956521739131,
+  "within3": 0.7391304347826086,
+  "within5": 0.8043478260869565,
+  "sharpness_median": 0.9989319249703185,
+  "sharp95": 1.0,
+  "sharp90": 1.0,
+  "plateau95_median_um": 14.0
+ }
+}

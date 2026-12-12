@@ -1,0 +1,8961 @@
+{
+ "gt1_dec02": {
+  "folder": "C:/FathomScan-tmp/gt_dec02_runs/gt_1/scans/scan_20261202_202019",
+  "sections": 70,
+  "damaged": 8,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     8.84,
+     0.07,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     8.38,
+     0.94,
+     0.55,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 9.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     4.12,
+     3.51,
+     1.65,
+     0.42,
+     0.35
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 10.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     3.92,
+     3.59,
+     2.82,
+     1.07
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 11.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     3.64,
+     2.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     3.83,
+     2.3
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     4.72,
+     3.28,
+     0.26
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     5.02,
+     3.81
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     10.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 10.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     17.6
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     18.72
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     19.65
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     20.38
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     21.95
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     23.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 23.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     25.35
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     25.24
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     26.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     27.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     29.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     30.23
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     31.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 31.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     32.72
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     33.7
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     35.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     35.94
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     37.0
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     37.82,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     38.36,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     39.2,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     40.28
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     41.43
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     41.38
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     42.6
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     42.84
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     4.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     43.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     44.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 14,
+    "pieces_mm2": [
+     44.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 15,
+    "pieces_mm2": [
+     44.73
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 16,
+    "pieces_mm2": [
+     45.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     45.4
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     46.51
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     47.37
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 47.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     47.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 47.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     48.59,
+     0.03,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 48.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     49.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 49.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     49.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 49.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     49.98
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 50.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     50.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 50.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     50.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 50.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     51.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 51.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 13,
+    "pieces_mm2": [
+     50.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 50.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     49.8
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 49.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     47.9,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 47.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     50.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 50.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     46.1,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     48.61
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 48.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     48.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 48.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     15.85,
+     14.28,
+     13.9
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 44.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     45.54,
+     9.25
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 54.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     46.48
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 11,
+    "pieces_mm2": [
+     46.44
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 12,
+    "pieces_mm2": [
+     46.89
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 13,
+    "pieces_mm2": [
+     45.96
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.0
+   }
+  ]
+ },
+ "lab_oct09": {
+  "folder": "E:/Ryoma/FathomScan-data/brain_runs_tmp/brain_final1/scans/scan_20261009_183740",
+  "sections": 63,
+  "damaged": 18,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 1,
+    "pieces_mm2": [
+     5.86
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.9
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 2,
+    "pieces_mm2": [
+     3.93,
+     3.78,
+     0.06
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.8
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 3,
+    "pieces_mm2": [
+     2.38,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.4
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 4,
+    "pieces_mm2": [
+     3.48
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.5
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 5,
+    "pieces_mm2": [
+     3.16,
+     0.2
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.4
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 6,
+    "pieces_mm2": [
+     3.13,
+     2.93,
+     1.22,
+     0.48,
+     0.38,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.2
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 7,
+    "pieces_mm2": [
+     2.67
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.7
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 8,
+    "pieces_mm2": [
+     2.77,
+     2.54,
+     0.91
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.2
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 9,
+    "pieces_mm2": [
+     2.51,
+     0.22,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.8
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 10,
+    "pieces_mm2": [
+     2.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.0
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 11,
+    "pieces_mm2": [
+     5.92,
+     2.27,
+     1.09
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 9.3
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 12,
+    "pieces_mm2": [
+     3.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.1
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 13,
+    "pieces_mm2": [
+     3.56,
+     2.18,
+     0.07
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.8
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 14,
+    "pieces_mm2": [
+     5.97,
+     4.02,
+     1.36,
+     0.07
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 11.4
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 15,
+    "pieces_mm2": [
+     4.3,
+     4.26,
+     2.22,
+     1.39
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 12.2
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 16,
+    "pieces_mm2": [
+     4.97,
+     4.34,
+     2.37,
+     1.07,
+     0.74,
+     0.03
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 13.5
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 17,
+    "pieces_mm2": [
+     5.56,
+     5.27,
+     2.4,
+     1.4,
+     0.03
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 14.7
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 18,
+    "pieces_mm2": [
+     2.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.3
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 19,
+    "pieces_mm2": [
+     9.06,
+     7.38,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 16.5
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 20,
+    "pieces_mm2": [
+     9.38,
+     7.66
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 17.0
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 21,
+    "pieces_mm2": [
+     9.95,
+     8.3,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 18.3
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 22,
+    "pieces_mm2": [
+     10.23,
+     8.75
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 19.0
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 23,
+    "pieces_mm2": [
+     10.52,
+     9.69,
+     0.06
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 20.3
+   },
+   {
+    "slide": 1,
+    "slot": "area1",
+    "section": 24,
+    "pieces_mm2": [
+     11.2,
+     10.63
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 21.8
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 1,
+    "pieces_mm2": [
+     11.25,
+     10.69,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 22.0
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 2,
+    "pieces_mm2": [
+     11.8,
+     10.6
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 22.4
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 3,
+    "pieces_mm2": [
+     12.49,
+     11.26
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 23.8
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 4,
+    "pieces_mm2": [
+     24.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.5
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 5,
+    "pieces_mm2": [
+     26.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.0
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 6,
+    "pieces_mm2": [
+     27.45
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.4
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 7,
+    "pieces_mm2": [
+     27.94
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.9
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 8,
+    "pieces_mm2": [
+     28.66
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.7
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 9,
+    "pieces_mm2": [
+     29.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.1
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 10,
+    "pieces_mm2": [
+     30.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.3
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 11,
+    "pieces_mm2": [
+     31.46
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 31.5
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 12,
+    "pieces_mm2": [
+     32.95
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.0
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 13,
+    "pieces_mm2": [
+     33.73,
+     0.18
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.9
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 14,
+    "pieces_mm2": [
+     33.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.9
+   },
+   {
+    "slide": 2,
+    "slot": "area2",
+    "section": 15,
+    "pieces_mm2": [
+     34.58,
+     0.3
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.9
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 1,
+    "pieces_mm2": [
+     32.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.3
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 2,
+    "pieces_mm2": [
+     34.26,
+     0.08,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.4
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 3,
+    "pieces_mm2": [
+     35.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.1
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 4,
+    "pieces_mm2": [
+     35.73
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.7
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 5,
+    "pieces_mm2": [
+     34.12
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.1
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 6,
+    "pieces_mm2": [
+     35.95
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.0
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 7,
+    "pieces_mm2": [
+     33.87,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.9
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 8,
+    "pieces_mm2": [
+     34.73
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.7
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 9,
+    "pieces_mm2": [
+     37.56,
+     1.36
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.9
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 10,
+    "pieces_mm2": [
+     39.37
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.4
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 11,
+    "pieces_mm2": [
+     40.0,
+     0.11,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.1
+   },
+   {
+    "slide": 3,
+    "slot": "area3",
+    "section": 12,
+    "pieces_mm2": [
+     39.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.8
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 1,
+    "pieces_mm2": [
+     38.36
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.4
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 2,
+    "pieces_mm2": [
+     42.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.8
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 3,
+    "pieces_mm2": [
+     42.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.6
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 4,
+    "pieces_mm2": [
+     40.14
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.1
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 5,
+    "pieces_mm2": [
+     42.92
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.9
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 6,
+    "pieces_mm2": [
+     42.38
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.4
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 7,
+    "pieces_mm2": [
+     42.97
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.0
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 8,
+    "pieces_mm2": [
+     41.96,
+     0.15,
+     0.07,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.2
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 9,
+    "pieces_mm2": [
+     44.36
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.4
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 10,
+    "pieces_mm2": [
+     46.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.8
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 11,
+    "pieces_mm2": [
+     46.38,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.4
+   },
+   {
+    "slide": 4,
+    "slot": "area4",
+    "section": 12,
+    "pieces_mm2": [
+     44.47,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.5
+   }
+  ]
+ },
+ "depth_oct12": {
+  "folder": "E:/Ryoma/FathomScan-data/depth_wholebrain/depth_brain_fast/scans/scan_20261012_210845",
+  "sections": 47,
+  "damaged": 3,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     11.7,
+     11.13,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 22.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     12.25,
+     10.98,
+     0.43
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 23.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     13.47,
+     11.84,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 25.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     25.74
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     26.37
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     27.89
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     28.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     28.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     29.6
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     29.74
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     33.56
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     34.41
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     34.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     33.85
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     34.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     32.71
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     35.35,
+     0.08,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     36.36
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     36.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     34.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     35.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     34.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     34.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     38.27,
+     1.45
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     40.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     40.64,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     40.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     37.66,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     43.44
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     43.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     40.27
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     42.46,
+     0.39,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     42.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     42.28
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     41.2,
+     0.15,
+     0.07,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     44.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     46.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     46.51,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     44.5,
+     0.02,
+     0.02,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     43.18
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     42.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     43.27
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     43.02,
+     0.24
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     41.18
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     40.47,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     38.62
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     38.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.2
+   }
+  ]
+ },
+ "scan_oct19": {
+  "folder": "E:/Ryoma/FathomScan-data/from_C_ZaberScope/scan_20261019_162453",
+  "sections": 89,
+  "damaged": 18,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     1.17
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     0.97,
+     0.68
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     1.73,
+     1.42
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     1.5,
+     1.07,
+     0.08
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     1.73,
+     1.36
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     1.74,
+     1.7
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     1.92,
+     0.18,
+     0.02
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     2.44
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     2.19,
+     2.17
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     2.57,
+     2.54
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     2.64,
+     2.55
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     3.13,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     2.79
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     3.15,
+     2.94
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     3.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     4.0,
+     3.3
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     3.9,
+     3.61
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     4.03,
+     3.77
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     3.86,
+     3.46
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     3.26,
+     3.14
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     1.93,
+     1.89,
+     0.07
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     1.66,
+     1.31
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     10.62,
+     2.87,
+     0.15
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 13.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     2.96,
+     2.88
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     2.39,
+     2.33
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     2.6,
+     2.45
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     15.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     18.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     19.41
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     22.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     21.87
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     26.17,
+     24.75,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 51.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     28.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     29.79
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 36,
+    "pieces_mm2": [
+     30.42
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 37,
+    "pieces_mm2": [
+     30.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 38,
+    "pieces_mm2": [
+     27.27,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 39,
+    "pieces_mm2": [
+     29.56
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 40,
+    "pieces_mm2": [
+     29.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     30.89,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     33.92,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     37.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     35.94
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     35.39,
+     0.04,
+     0.04,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     37.18,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     39.18,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     43.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     43.69
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     39.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     37.72,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     40.21,
+     0.08,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     41.15,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 14,
+    "pieces_mm2": [
+     45.07,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 15,
+    "pieces_mm2": [
+     43.31,
+     0.08,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     40.01,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     39.67,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     38.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     38.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     37.98
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     38.03,
+     0.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     41.65
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     42.75
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     38.62,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     39.81,
+     0.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     40.39,
+     0.05,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     38.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     6.75
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     26.79
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     20.84,
+     6.25,
+     2.87
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 30.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     6.07,
+     5.13
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 11.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     29.3
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     4.85
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     26.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     3.87,
+     2.72
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     23.29,
+     1.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     3.23
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 11,
+    "pieces_mm2": [
+     29.87
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 12,
+    "pieces_mm2": [
+     2.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 13,
+    "pieces_mm2": [
+     26.41
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 14,
+    "pieces_mm2": [
+     30.41,
+     9.6,
+     0.63
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 40.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 15,
+    "pieces_mm2": [
+     9.42,
+     0.24,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 9.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 16,
+    "pieces_mm2": [
+     6.94,
+     0.18
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 17,
+    "pieces_mm2": [
+     9.45
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 9.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 18,
+    "pieces_mm2": [
+     8.91
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 19,
+    "pieces_mm2": [
+     10.0
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 10.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 20,
+    "pieces_mm2": [
+     16.71,
+     0.42,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 21,
+    "pieces_mm2": [
+     14.89,
+     0.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 22,
+    "pieces_mm2": [
+     15.75
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.8
+   }
+  ]
+ },
+ "runE_oct22": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261105/oct22_runs/oct22_E/scans/scan_20261022_204113",
+  "sections": 67,
+  "damaged": 12,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     1.45,
+     0.02
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     1.41,
+     1.1,
+     0.54
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     2.52
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     2.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     2.94,
+     1.76,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     4.08,
+     1.9,
+     1.89,
+     0.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     4.35,
+     4.05,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     4.45,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     4.51,
+     4.03,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     4.05,
+     4.0,
+     3.76
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 11.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     4.16
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     4.23,
+     4.1
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     4.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     3.86,
+     3.31
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     3.17
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     2.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     4.32,
+     4.25
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     11.31
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 11.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     12.92
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     13.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     16.25
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     18.49
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     19.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     20.98,
+     0.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     22.46
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     25.86,
+     0.04,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     26.51,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     27.41
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     29.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     30.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     32.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     33.97,
+     2.06,
+     0.06
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 36.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     36.0,
+     0.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     36.06,
+     0.05,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     37.23,
+     0.05,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     37.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     40.43,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     38.38,
+     0.09,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     40.73,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     39.12,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     41.43
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     44.51
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     47.16,
+     0.1,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 47.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     46.78,
+     0.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     46.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     46.67
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     41.24
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     42.76,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     40.55
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     39.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     38.19,
+     0.05,
+     0.05,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     25.47,
+     11.84,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 37.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     38.47
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     37.58,
+     0.18
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     66.87,
+     10.35,
+     9.13,
+     0.05,
+     0.03
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 86.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     20.23,
+     8.12
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     29.57,
+     4.53,
+     0.16,
+     0.08
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 34.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     11.26,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 11.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     25.57,
+     1.25,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     14.35
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 14.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     30.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     24.78
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     15.66,
+     7.88
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 23.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     16.56
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     7.47
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     17.78,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     16.42
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.4
+   }
+  ]
+ },
+ "wb_oct27": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261105/round4_runs/r4_wb1/scans/scan_20261027_112743",
+  "sections": 69,
+  "damaged": 9,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     1.53
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     1.36,
+     1.13
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     2.54,
+     1.52,
+     1.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     2.7
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     3.07,
+     1.78
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     4.06,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     1.94,
+     1.86,
+     0.04
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     4.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     4.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     4.49
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     3.97,
+     3.68
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     4.04,
+     3.9
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     4.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     4.15,
+     4.01
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     4.16
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     3.8,
+     3.24
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     3.08,
+     2.8
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     4.91,
+     4.41,
+     4.41,
+     4.17
+    ],
+    "big": 4,
+    "damaged": true,
+    "tissue_mm2": 17.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     11.11,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 11.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     12.66
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     13.42
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     15.84
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     18.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     18.68
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     20.46,
+     0.14
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     22.86
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     25.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     25.93
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     27.0
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     28.77,
+     0.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     30.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     32.68
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     34.47,
+     0.06,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     36.26,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     35.76,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     36.95,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     37.2
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     40.24,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     39.07,
+     0.14,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     39.95,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     38.6
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     40.8
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     43.76,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     46.72
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     46.27,
+     0.17,
+     0.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     45.55
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     46.93
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     42.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     43.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     41.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     40.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     37.29,
+     0.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     11.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 11.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     24.99
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     37.58
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     36.76,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     27.98,
+     10.37,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 38.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     46.54,
+     27.97,
+     10.38,
+     8.19,
+     0.06,
+     0.03
+    ],
+    "big": 4,
+    "damaged": true,
+    "tissue_mm2": 93.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     39.11,
+     0.2,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     12.0
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     26.46,
+     1.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     15.0,
+     0.07,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     28.86
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     25.69
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     16.36,
+     8.42
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 24.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     16.62
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     7.44
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     17.83
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     16.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.5
+   }
+  ]
+ },
+ "brain_oct29": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261208/example_pick/scan_20261029_124218",
+  "sections": 64,
+  "damaged": 19,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     2.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     2.61
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     2.91
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     3.66
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     2.39,
+     2.24
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     2.64,
+     2.56
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     5.52,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     5.5,
+     0.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     5.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     3.52,
+     2.22
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     6.98,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     3.52,
+     3.17
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     6.33
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     5.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     2.93,
+     2.36
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     2.91,
+     2.51,
+     1.81
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     3.99,
+     2.36,
+     2.31
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 8.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     5.09,
+     2.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     5.74,
+     5.43,
+     0.04,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 11.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     6.07,
+     2.0
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     13.21
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     14.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 14.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     17.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     18.75
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     20.43,
+     0.14,
+     0.03,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     21.82,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     24.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     22.87
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     25.0,
+     0.05,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     26.35,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     27.21,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     27.52,
+     0.02,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     28.35,
+     0.06,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     28.78
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     27.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     28.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     29.97,
+     0.04,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     32.21
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     31.86
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 31.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     31.4
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 31.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     36.53,
+     0.06,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     40.45
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     39.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     37.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     36.77,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     40.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     40.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     37.46,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     37.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     39.95
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     30.99,
+     5.76
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 36.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     35.78,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     38.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     35.82,
+     5.92
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 41.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     40.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     28.45,
+     4.83,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 33.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     28.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     24.54,
+     9.39,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 34.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     24.34,
+     8.19
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 32.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     21.2,
+     7.48
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     14.64,
+     6.79,
+     6.63
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 28.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     15.51,
+     5.97,
+     0.03,
+     0.02,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 21.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     16.22,
+     5.07
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 21.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     18.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.1
+   }
+  ]
+ },
+ "brain_nov12": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261208/example_pick/scan_20261112_170521",
+  "sections": 65,
+  "damaged": 11,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     0.54,
+     0.52
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     1.48
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     1.16,
+     1.0
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     1.35,
+     1.32
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     1.89,
+     1.71
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     2.29,
+     2.06
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     2.5,
+     2.48
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     5.84
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     3.4,
+     3.34
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     3.61,
+     3.27,
+     0.1
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     4.01,
+     3.65
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     8.12
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     4.18,
+     3.89
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     4.11,
+     4.02,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     3.9,
+     3.86
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     7.69,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     4.05,
+     3.68
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     4.9,
+     4.68
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 9.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     10.79,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 10.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     12.53,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     13.94,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 14.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     15.57
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     17.19,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     18.91,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     22.36
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     24.23,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     25.51
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     27.35,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     27.85,
+     0.07,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     30.05,
+     0.12,
+     0.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     30.62,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     30.64,
+     0.14
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     34.21
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     32.43
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     34.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     36.67
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     40.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     39.14,
+     0.14
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     39.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     40.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     41.52,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     42.36,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     42.66,
+     0.04,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     43.43
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     41.89,
+     0.11,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     44.25,
+     0.06,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     44.52
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     46.57
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 14,
+    "pieces_mm2": [
+     46.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 15,
+    "pieces_mm2": [
+     46.83,
+     0.05,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     46.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     44.78,
+     1.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     42.64,
+     0.91
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     42.27,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     42.43,
+     0.83,
+     0.04,
+     0.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     45.69
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     44.15,
+     0.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     45.21,
+     0.04,
+     0.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     44.39,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     43.23
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     42.08,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     42.77,
+     0.06,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     47.76,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 47.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     30.6,
+     9.5
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 40.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     28.45,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.5
+   }
+  ]
+ },
+ "fig6_nov13": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261208/fig6_runs/nov13_2/scans/scan_20261113_092055",
+  "sections": 65,
+  "damaged": 14,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     0.55,
+     0.52
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     0.75,
+     0.68
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     1.11,
+     1.01
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     1.37,
+     1.27
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 2.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     1.84,
+     1.68
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     2.24,
+     2.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     2.47,
+     2.47
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     5.73
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     3.25,
+     3.24
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     3.48,
+     3.24
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     4.0,
+     3.54
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     4.09,
+     3.9
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     4.08,
+     3.84
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     4.11,
+     3.91
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     3.77,
+     3.73
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     3.88,
+     3.6
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     7.91
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     4.86,
+     4.64
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 9.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     11.12
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 11.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     12.39,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     14.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 14.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     15.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 15.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     17.2,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     19.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     22.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     23.96
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     25.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     27.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     27.93,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     29.77,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     30.49
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     30.55,
+     0.12
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     33.58,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     31.63,
+     0.05,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 31.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     33.81
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     35.54,
+     0.05,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     39.25,
+     0.03,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     38.41,
+     0.03,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     38.59
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     39.28
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     41.09
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     41.69,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     42.1,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     42.81
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     41.68
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     42.94,
+     0.03,
+     0.02,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     43.06,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     45.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 14,
+    "pieces_mm2": [
+     45.74,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 15,
+    "pieces_mm2": [
+     46.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 46.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     45.47,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     44.13,
+     0.04,
+     0.03,
+     0.03,
+     0.02,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.3
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     41.58,
+     0.89,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.5
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     41.71
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     41.85,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 41.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     45.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 45.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     43.62,
+     0.8
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.4
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     44.62,
+     0.1
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     43.75
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     42.71
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     32.0,
+     9.71,
+     0.05
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 41.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     42.4,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 42.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     40.54,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     29.93,
+     6.55
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 36.5
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     28.21,
+     5.0
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 33.2
+   }
+  ]
+ },
+ "brain_nov25": {
+  "folder": "E:/Ryoma/FathomScan-data/FathomScan-tmp_from_C_20261208/example_pick/scan_20261125_201833",
+  "sections": 80,
+  "damaged": 21,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     0.35
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     0.86
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     1.06
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     1.74
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     2.08,
+     0.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 2.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     1.99,
+     1.15
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 3.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     6.02,
+     1.62
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     2.78,
+     2.43
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     6.21,
+     2.57
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     5.7,
+     2.66
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 8.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     6.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     3.52,
+     3.14
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 6.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     5.99
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     6.24
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     5.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 5.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     4.2,
+     2.58,
+     0.42,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     4.33,
+     3.35,
+     0.06
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.7
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     2.06,
+     1.93,
+     0.08,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 4.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     5.91,
+     5.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 10.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     6.32,
+     5.62
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 11.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [
+     7.22,
+     6.79
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 14.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     8.62,
+     7.22,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 15.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     17.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     20.43
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     20.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     20.81
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 20.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     23.35
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 23.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     24.88
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 24.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     27.85
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 27.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     29.62
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     30.16
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     28.82
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.8
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     33.48
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     34.14,
+     0.12
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     36.85
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 36,
+    "pieces_mm2": [
+     37.33,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     29.5,
+     0.6,
+     0.02,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     35.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     32.44,
+     0.07,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.6
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     38.39
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     32.9
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 32.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     34.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     36.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     36.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     36.34,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     36.96
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     39.19,
+     0.06
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     37.46,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     36.65,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     35.83
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     37.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     36.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     34.6,
+     0.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     36.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     22.48,
+     11.65
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 34.1
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     22.13,
+     10.54,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 32.7
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     19.52,
+     10.38
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 29.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     34.25
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     15.06,
+     9.28,
+     6.37,
+     0.05
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 30.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     14.25,
+     7.92,
+     6.77
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 28.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     20.64,
+     7.07,
+     0.41
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.1
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     25.7,
+     3.03,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     25.14,
+     2.99,
+     0.12
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     21.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     16.0
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 16.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     18.83,
+     0.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     12.96
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     17.4
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     18.49,
+     0.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     18.71
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     18.88,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.9
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 11,
+    "pieces_mm2": [
+     26.27
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 12,
+    "pieces_mm2": [
+     25.6,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 13,
+    "pieces_mm2": [
+     28.22
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 14,
+    "pieces_mm2": [
+     28.19
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 28.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 15,
+    "pieces_mm2": [
+     29.25
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 16,
+    "pieces_mm2": [
+     19.64,
+     7.99,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 27.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 17,
+    "pieces_mm2": [
+     16.86,
+     7.76
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 24.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 18,
+    "pieces_mm2": [
+     13.43,
+     7.31,
+     0.04
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 20.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 19,
+    "pieces_mm2": [
+     12.58
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 12.6
+   }
+  ]
+ },
+ "bench_nov30": {
+  "folder": "E:/Ryoma/FathomScan-data/bench_nov26_runs/fast_3b/scans/scan_20261130_213843",
+  "sections": 80,
+  "damaged": 15,
+  "rows": [
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 1,
+    "pieces_mm2": [
+     0.37
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 2,
+    "pieces_mm2": [
+     0.88
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 3,
+    "pieces_mm2": [
+     1.19
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 4,
+    "pieces_mm2": [
+     1.84,
+     0.06
+    ],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 1.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 5,
+    "pieces_mm2": [
+     2.2,
+     0.8,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 6,
+    "pieces_mm2": [
+     2.08,
+     1.2
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 3.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 7,
+    "pieces_mm2": [
+     5.78,
+     1.72
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 7.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 8,
+    "pieces_mm2": [
+     8.53
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 9,
+    "pieces_mm2": [
+     8.87
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.9
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 10,
+    "pieces_mm2": [
+     8.42
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 8.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 11,
+    "pieces_mm2": [
+     5.95
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 12,
+    "pieces_mm2": [
+     3.79,
+     3.35
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 13,
+    "pieces_mm2": [
+     6.32
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 14,
+    "pieces_mm2": [
+     6.26
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.3
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 15,
+    "pieces_mm2": [
+     6.54
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.5
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 16,
+    "pieces_mm2": [
+     4.38,
+     2.76,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 7.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 17,
+    "pieces_mm2": [
+     3.46,
+     2.18
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 5.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 18,
+    "pieces_mm2": [
+     2.12,
+     2.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 4.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 19,
+    "pieces_mm2": [
+     6.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 20,
+    "pieces_mm2": [
+     6.31,
+     0.14
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 6.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 21,
+    "pieces_mm2": [],
+    "big": 0,
+    "damaged": false,
+    "tissue_mm2": 0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 22,
+    "pieces_mm2": [
+     9.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 9.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 23,
+    "pieces_mm2": [
+     18.38,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 24,
+    "pieces_mm2": [
+     21.42
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 25,
+    "pieces_mm2": [
+     21.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 26,
+    "pieces_mm2": [
+     21.16
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 21.2
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 27,
+    "pieces_mm2": [
+     23.6
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 23.6
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 28,
+    "pieces_mm2": [
+     24.97
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 25.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 29,
+    "pieces_mm2": [
+     29.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 30,
+    "pieces_mm2": [
+     30.45
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 31,
+    "pieces_mm2": [
+     30.44
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 30.4
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 32,
+    "pieces_mm2": [
+     29.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 33,
+    "pieces_mm2": [
+     36.01
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 34,
+    "pieces_mm2": [
+     44.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 44.0
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 35,
+    "pieces_mm2": [
+     39.13
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 39.1
+   },
+   {
+    "slide": 1,
+    "slot": "slot1",
+    "section": 36,
+    "pieces_mm2": [
+     40.3
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 1,
+    "pieces_mm2": [
+     33.69,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 33.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 2,
+    "pieces_mm2": [
+     36.71,
+     0.08
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 3,
+    "pieces_mm2": [
+     38.31,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.4
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 4,
+    "pieces_mm2": [
+     43.77
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 43.8
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 5,
+    "pieces_mm2": [
+     34.1,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 34.1
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 6,
+    "pieces_mm2": [
+     34.73,
+     0.27
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 7,
+    "pieces_mm2": [
+     37.5
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.5
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 8,
+    "pieces_mm2": [
+     36.85
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.9
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 9,
+    "pieces_mm2": [
+     37.03,
+     0.15
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.2
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 10,
+    "pieces_mm2": [
+     37.99
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.0
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 11,
+    "pieces_mm2": [
+     40.3
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 40.3
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 12,
+    "pieces_mm2": [
+     38.63,
+     0.07
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.7
+   },
+   {
+    "slide": 2,
+    "slot": "slot2",
+    "section": 13,
+    "pieces_mm2": [
+     37.84,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 1,
+    "pieces_mm2": [
+     37.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 2,
+    "pieces_mm2": [
+     37.93,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 38.0
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 3,
+    "pieces_mm2": [
+     36.83,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 36.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 4,
+    "pieces_mm2": [
+     35.9,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 5,
+    "pieces_mm2": [
+     37.17
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 37.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 6,
+    "pieces_mm2": [
+     23.15,
+     12.55,
+     0.05
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 35.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 7,
+    "pieces_mm2": [
+     22.7,
+     11.06,
+     0.03
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 33.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 8,
+    "pieces_mm2": [
+     21.15,
+     10.73
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 31.9
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 9,
+    "pieces_mm2": [
+     35.17
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 35.2
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 10,
+    "pieces_mm2": [
+     15.21,
+     9.88,
+     6.75
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 31.8
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 11,
+    "pieces_mm2": [
+     14.83,
+     8.48,
+     7.25
+    ],
+    "big": 3,
+    "damaged": true,
+    "tissue_mm2": 30.6
+   },
+   {
+    "slide": 3,
+    "slot": "slot3",
+    "section": 12,
+    "pieces_mm2": [
+     21.7,
+     7.53,
+     0.57
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 29.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 1,
+    "pieces_mm2": [
+     29.75,
+     3.29
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 33.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 2,
+    "pieces_mm2": [
+     30.06,
+     3.27,
+     0.14,
+     0.1,
+     0.04,
+     0.02
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 33.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 3,
+    "pieces_mm2": [
+     22.69,
+     0.03
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 22.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 4,
+    "pieces_mm2": [
+     17.16
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 5,
+    "pieces_mm2": [
+     17.94,
+     0.05,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 6,
+    "pieces_mm2": [
+     13.74,
+     0.02
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 7,
+    "pieces_mm2": [
+     17.8
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 17.8
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 8,
+    "pieces_mm2": [
+     18.58,
+     0.12,
+     0.04
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 18.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 9,
+    "pieces_mm2": [
+     19.63
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 10,
+    "pieces_mm2": [
+     19.66
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 19.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 11,
+    "pieces_mm2": [
+     26.72
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 12,
+    "pieces_mm2": [
+     26.38
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 26.4
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 13,
+    "pieces_mm2": [
+     29.21
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.2
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 14,
+    "pieces_mm2": [
+     29.45,
+     0.06,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.6
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 15,
+    "pieces_mm2": [
+     28.97
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 29.0
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 16,
+    "pieces_mm2": [
+     20.11,
+     8.58
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 28.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 17,
+    "pieces_mm2": [
+     17.91,
+     8.35
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 26.3
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 18,
+    "pieces_mm2": [
+     14.56,
+     8.1
+    ],
+    "big": 2,
+    "damaged": true,
+    "tissue_mm2": 22.7
+   },
+   {
+    "slide": 4,
+    "slot": "slot4",
+    "section": 19,
+    "pieces_mm2": [
+     13.34,
+     0.05
+    ],
+    "big": 1,
+    "damaged": false,
+    "tissue_mm2": 13.4
+   }
+  ]
+ }
+}

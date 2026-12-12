@@ -1,0 +1,24 @@
+{
+ "fathomscan_atlas_series": 1,
+ "slides": [
+  {
+   "folder": "C:\\FathomScan-tmp\\replay_gt1piv3\\slot1",
+   "relative": "."
+  },
+  {
+   "folder": "C:\\FathomScan-tmp\\replay_gt1piv3\\slot2",
+   "relative": "..\\slot2"
+  },
+  {
+   "folder": "C:\\FathomScan-tmp\\replay_gt1piv3\\slot3",
+   "relative": "..\\slot3"
+  },
+  {
+   "folder": "C:\\FathomScan-tmp\\replay_gt1piv3\\slot4",
+   "relative": "..\\slot4"
+  }
+ ],
+ "plane": "coronal",
+ "atlas": "kim_ccfbulb_mouse_25um",
+ "spacing_um": 150.0
+}

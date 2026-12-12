@@ -1,0 +1,1892 @@
+{
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s003": {
+"own_ap": 2887.485,
+"series_ap": 2842.41,
+"outlier": false,
+"nr": 3
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s007": {
+"own_ap": 2883.014,
+"series_ap": 2909.713,
+"outlier": false,
+"nr": 7
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s011": {
+"own_ap": 2931.161,
+"series_ap": 2985.131,
+"outlier": false,
+"nr": 11
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s015": {
+"own_ap": 3055.084,
+"series_ap": 3065.41,
+"outlier": false,
+"nr": 15
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s019": {
+"own_ap": 3183.197,
+"series_ap": 3148.383,
+"outlier": false,
+"nr": 19
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s023": {
+"own_ap": 3265.902,
+"series_ap": 3233.874,
+"outlier": false,
+"nr": 23
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s027": {
+"own_ap": 3302.197,
+"series_ap": 3323.655,
+"outlier": false,
+"nr": 27
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s031": {
+"own_ap": 3285.947,
+"series_ap": 3420.409,
+"outlier": false,
+"nr": 31
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s035": {
+"own_ap": 3526.38,
+"series_ap": 3526.284,
+"outlier": false,
+"nr": 35
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s039": {
+"own_ap": 3652.692,
+"series_ap": 3641.917,
+"outlier": false,
+"nr": 39
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s043": {
+"own_ap": 3703.318,
+"series_ap": 3766.516,
+"outlier": false,
+"nr": 43
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s047": {
+"own_ap": 3888.465,
+"series_ap": 3898.708,
+"outlier": false,
+"nr": 47
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s051": {
+"own_ap": 4048.387,
+"series_ap": 4037.241,
+"outlier": false,
+"nr": 51
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s055": {
+"own_ap": 4155.439,
+"series_ap": 4180.916,
+"outlier": false,
+"nr": 55
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s059": {
+"own_ap": 4286.436,
+"series_ap": 4327.924,
+"outlier": false,
+"nr": 59
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s063": {
+"own_ap": 4480.796,
+"series_ap": 4475.533,
+"outlier": false,
+"nr": 63
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s067": {
+"own_ap": 4728.827,
+"series_ap": 4656.182,
+"outlier": false,
+"nr": 67
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s071": {
+"own_ap": 4837.243,
+"series_ap": 4794.661,
+"outlier": false,
+"nr": 71
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s075": {
+"own_ap": 4933.529,
+"series_ap": 4926.869,
+"outlier": false,
+"nr": 75
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s079": {
+"own_ap": 5051.27,
+"series_ap": 5053.936,
+"outlier": false,
+"nr": 79
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s083": {
+"own_ap": 5155.427,
+"series_ap": 5177.905,
+"outlier": false,
+"nr": 83
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s087": {
+"own_ap": 5297.363,
+"series_ap": 5300.125,
+"outlier": false,
+"nr": 87
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s091": {
+"own_ap": 5447.025,
+"series_ap": 5420.625,
+"outlier": false,
+"nr": 91
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s095": {
+"own_ap": 5572.304,
+"series_ap": 5538.866,
+"outlier": false,
+"nr": 95
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s099": {
+"own_ap": 5639.994,
+"series_ap": 5654.894,
+"outlier": false,
+"nr": 99
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s103": {
+"own_ap": 5798.852,
+"series_ap": 5769.958,
+"outlier": false,
+"nr": 103
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s107": {
+"own_ap": 5838.062,
+"series_ap": 5886.238,
+"outlier": false,
+"nr": 107
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s111": {
+"own_ap": 5990.07,
+"series_ap": 6005.997,
+"outlier": false,
+"nr": 111
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s115": {
+"own_ap": 6104.612,
+"series_ap": 6130.702,
+"outlier": false,
+"nr": 115
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s119": {
+"own_ap": 6252.268,
+"series_ap": 6260.575,
+"outlier": false,
+"nr": 119
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s123": {
+"own_ap": 6370.975,
+"series_ap": 6394.614,
+"outlier": false,
+"nr": 123
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s127": {
+"own_ap": 6544.74,
+"series_ap": 6530.944,
+"outlier": false,
+"nr": 127
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s131": {
+"own_ap": 6666.608,
+"series_ap": 6667.313,
+"outlier": false,
+"nr": 131
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s135": {
+"own_ap": 6824.065,
+"series_ap": 6801.667,
+"outlier": false,
+"nr": 135
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s139": {
+"own_ap": 6955.918,
+"series_ap": 6932.68,
+"outlier": false,
+"nr": 139
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s143": {
+"own_ap": 7083.028,
+"series_ap": 7060.043,
+"outlier": false,
+"nr": 143
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s147": {
+"own_ap": 7172.347,
+"series_ap": 7184.249,
+"outlier": false,
+"nr": 147
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s151": {
+"own_ap": 7295.065,
+"series_ap": 7305.971,
+"outlier": false,
+"nr": 151
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s155": {
+"own_ap": 7439.044,
+"series_ap": 7425.494,
+"outlier": false,
+"nr": 155
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s159": {
+"own_ap": 7555.816,
+"series_ap": 7542.678,
+"outlier": false,
+"nr": 159
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s163": {
+"own_ap": 7705.046,
+"series_ap": 7657.46,
+"outlier": false,
+"nr": 163
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s167": {
+"own_ap": 7728.083,
+"series_ap": 7770.372,
+"outlier": false,
+"nr": 167
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s171": {
+"own_ap": 7894.092,
+"series_ap": 7882.594,
+"outlier": false,
+"nr": 171
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s175": {
+"own_ap": 7990.106,
+"series_ap": 7995.57,
+"outlier": false,
+"nr": 175
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s179": {
+"own_ap": 8094.639,
+"series_ap": 8110.504,
+"outlier": false,
+"nr": 179
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s183": {
+"own_ap": 8214.961,
+"series_ap": 8227.994,
+"outlier": false,
+"nr": 183
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s187": {
+"own_ap": 8339.543,
+"series_ap": 8347.77,
+"outlier": false,
+"nr": 187
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s191": {
+"own_ap": 8460.156,
+"series_ap": 8468.579,
+"outlier": false,
+"nr": 191
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s195": {
+"own_ap": 8600.335,
+"series_ap": 8588.39,
+"outlier": false,
+"nr": 195
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s199": {
+"own_ap": 8734.777,
+"series_ap": 8705.099,
+"outlier": false,
+"nr": 199
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s203": {
+"own_ap": 8864.946,
+"series_ap": 8817.58,
+"outlier": false,
+"nr": 203
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s207": {
+"own_ap": 8929.992,
+"series_ap": 8926.468,
+"outlier": false,
+"nr": 207
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s211": {
+"own_ap": 9017.243,
+"series_ap": 9034.099,
+"outlier": false,
+"nr": 211
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s215": {
+"own_ap": 9104.473,
+"series_ap": 9143.571,
+"outlier": false,
+"nr": 215
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s219": {
+"own_ap": 9241.481,
+"series_ap": 9257.567,
+"outlier": false,
+"nr": 219
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s223": {
+"own_ap": 9343.822,
+"series_ap": 9377.685,
+"outlier": false,
+"nr": 223
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s227": {
+"own_ap": 9513.949,
+"series_ap": 9504.445,
+"outlier": false,
+"nr": 227
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s231": {
+"own_ap": 9591.603,
+"series_ap": 9637.682,
+"outlier": false,
+"nr": 231
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s235": {
+"own_ap": 9792.666,
+"series_ap": 9776.922,
+"outlier": false,
+"nr": 235
+},
+"bAmyloid/761_3165_4806_tg2576_m287_4G8_s239": {
+"own_ap": 9932.802,
+"series_ap": 9921.569,
+"outlier": false,
+"nr": 239
+},
+"Calb1/0033_71661823": {
+"own_ap": 12615.011,
+"series_ap": 12620.327,
+"outlier": false,
+"nr": 33
+},
+"Calb1/0041_71661825": {
+"own_ap": 12431.376,
+"series_ap": 12414.365,
+"outlier": false,
+"nr": 41
+},
+"Calb1/0045_71662429": {
+"own_ap": 12305.843,
+"series_ap": 12310.558,
+"outlier": false,
+"nr": 45
+},
+"Calb1/0049_71661827": {
+"own_ap": 12191.469,
+"series_ap": 12207.575,
+"outlier": false,
+"nr": 49
+},
+"Calb1/0057_71661829": {
+"own_ap": 12011.332,
+"series_ap": 12006.761,
+"outlier": false,
+"nr": 57
+},
+"Calb1/0061_71662433": {
+"own_ap": 11886.556,
+"series_ap": 11909.643,
+"outlier": false,
+"nr": 61
+},
+"Calb1/0065_71661833": {
+"own_ap": 11813.025,
+"series_ap": 11814.19,
+"outlier": false,
+"nr": 65
+},
+"Calb1/0073_71661835": {
+"own_ap": 11648.895,
+"series_ap": 11622.522,
+"outlier": false,
+"nr": 73
+},
+"Calb1/0081_71661837": {
+"own_ap": 11426.309,
+"series_ap": 11424.253,
+"outlier": false,
+"nr": 81
+},
+"Calb1/0085_71662441": {
+"own_ap": 11324.867,
+"series_ap": 11322.157,
+"outlier": false,
+"nr": 85
+},
+"Calb1/0093_71662443": {
+"own_ap": 11107.496,
+"series_ap": 11114.249,
+"outlier": false,
+"nr": 93
+},
+"Calb1/0097_71661843": {
+"own_ap": 11016.175,
+"series_ap": 11009.153,
+"outlier": false,
+"nr": 97
+},
+"Calb1/0105_71661845": {
+"own_ap": 10808.871,
+"series_ap": 10796.639,
+"outlier": false,
+"nr": 105
+},
+"Calb1/0113_71661847": {
+"own_ap": 10561.318,
+"series_ap": 10585.369,
+"outlier": false,
+"nr": 113
+},
+"Calb1/0121_71661849": {
+"own_ap": 10384.698,
+"series_ap": 10382.729,
+"outlier": false,
+"nr": 121
+},
+"Calb1/0133_71662457": {
+"own_ap": 10084.662,
+"series_ap": 10090.538,
+"outlier": false,
+"nr": 133
+},
+"Calb1/0141_71662459": {
+"own_ap": 9896.18,
+"series_ap": 9899.956,
+"outlier": false,
+"nr": 141
+},
+"Calb1/0149_71662461": {
+"own_ap": 9726.223,
+"series_ap": 9706.547,
+"outlier": false,
+"nr": 149
+},
+"Calb1/0157_71662463": {
+"own_ap": 9509.912,
+"series_ap": 9502.783,
+"outlier": false,
+"nr": 157
+},
+"Calb1/0165_71662467": {
+"own_ap": 9284.617,
+"series_ap": 9292.33,
+"outlier": false,
+"nr": 165
+},
+"Calb1/0173_71662469": {
+"own_ap": 9078.619,
+"series_ap": 9083.518,
+"outlier": false,
+"nr": 173
+},
+"Calb1/0181_71662471": {
+"own_ap": 8878.498,
+"series_ap": 8878.353,
+"outlier": false,
+"nr": 181
+},
+"Calb1/0189_71662473": {
+"own_ap": 8679.294,
+"series_ap": 8671.693,
+"outlier": false,
+"nr": 189
+},
+"Calb1/0197_71662477": {
+"own_ap": 8474.154,
+"series_ap": 8458.714,
+"outlier": false,
+"nr": 197
+},
+"Calb1/0205_71662479": {
+"own_ap": 8235.177,
+"series_ap": 8240.792,
+"outlier": false,
+"nr": 205
+},
+"Calb1/0209_71661877": {
+"own_ap": 8119.252,
+"series_ap": 8134.146,
+"outlier": false,
+"nr": 209
+},
+"Calb1/0213_71662481": {
+"own_ap": 8014.08,
+"series_ap": 8032.272,
+"outlier": false,
+"nr": 213
+},
+"Calb1/0221_71662483": {
+"own_ap": 7837.784,
+"series_ap": 7840.271,
+"outlier": false,
+"nr": 221
+},
+"Calb1/0229_71662487": {
+"own_ap": 7660.142,
+"series_ap": 7652.874,
+"outlier": false,
+"nr": 229
+},
+"Calb1/0237_71662489": {
+"own_ap": 7462.842,
+"series_ap": 7463.35,
+"outlier": false,
+"nr": 237
+},
+"Calb1/0245_71662491": {
+"own_ap": 7280.237,
+"series_ap": 7268.348,
+"outlier": false,
+"nr": 245
+},
+"Calb1/0253_71662493": {
+"own_ap": 7063.436,
+"series_ap": 7068.598,
+"outlier": false,
+"nr": 253
+},
+"Calb1/0265_71661895": {
+"own_ap": 6761.876,
+"series_ap": 6769.663,
+"outlier": false,
+"nr": 265
+},
+"Calb1/0269_71662499": {
+"own_ap": 6675.914,
+"series_ap": 6672.275,
+"outlier": false,
+"nr": 269
+},
+"Calb1/0277_71662501": {
+"own_ap": 6467.34,
+"series_ap": 6482.632,
+"outlier": false,
+"nr": 277
+},
+"Calb1/0285_71662503": {
+"own_ap": 6305.664,
+"series_ap": 6294.732,
+"outlier": false,
+"nr": 285
+},
+"Calb1/0289_71661903": {
+"own_ap": 6215.592,
+"series_ap": 6198.602,
+"outlier": false,
+"nr": 289
+},
+"Calb1/0297_71661905": {
+"own_ap": 5989.299,
+"series_ap": 6000.072,
+"outlier": false,
+"nr": 297
+},
+"Calb1/0305_71661907": {
+"own_ap": 5804.403,
+"series_ap": 5798.245,
+"outlier": false,
+"nr": 305
+},
+"Calb1/0317_71662513": {
+"own_ap": 5494.521,
+"series_ap": 5492.646,
+"outlier": false,
+"nr": 317
+},
+"Calb1/0325_71662517": {
+"own_ap": 5298.199,
+"series_ap": 5285.66,
+"outlier": false,
+"nr": 325
+},
+"Calb1/0329_71661915": {
+"own_ap": 5163.722,
+"series_ap": 5181.278,
+"outlier": false,
+"nr": 329
+},
+"Calb1/0337_71661917": {
+"own_ap": 4983.383,
+"series_ap": 4971.358,
+"outlier": false,
+"nr": 337
+},
+"Calb1/0345_71661919": {
+"own_ap": 4765.271,
+"series_ap": 4758.388,
+"outlier": false,
+"nr": 345
+},
+"Calb1/0349_71662523": {
+"own_ap": 4647.575,
+"series_ap": 4650.624,
+"outlier": false,
+"nr": 349
+},
+"Calb1/0357_71662527": {
+"own_ap": 4429.524,
+"series_ap": 4434.973,
+"outlier": false,
+"nr": 357
+},
+"Calb1/0361_71661925": {
+"own_ap": 4320.616,
+"series_ap": 4327.637,
+"outlier": false,
+"nr": 361
+},
+"Calb1/0369_71661927": {
+"own_ap": 4129.316,
+"series_ap": 4110.453,
+"outlier": false,
+"nr": 369
+},
+"Calb1/0373_71662531": {
+"own_ap": 4015.177,
+"series_ap": 3998.962,
+"outlier": false,
+"nr": 373
+},
+"Calb1/0381_71662533": {
+"own_ap": 3772.701,
+"series_ap": 3778.153,
+"outlier": false,
+"nr": 381
+},
+"Calb1/0385_71661933": {
+"own_ap": 3613.855,
+"series_ap": 3677.128,
+"outlier": false,
+"nr": 385
+},
+"Calb1/0397_71662539": {
+"own_ap": 3414.505,
+"series_ap": 3407.837,
+"outlier": false,
+"nr": 397
+},
+"Calb1/0405_71662541": {
+"own_ap": 3243.588,
+"series_ap": 3237.355,
+"outlier": false,
+"nr": 405
+},
+"Calb1/0409_71661939": {
+"own_ap": 3149.191,
+"series_ap": 3149.33,
+"outlier": false,
+"nr": 409
+},
+"Calb1/0425_71661945": {
+"own_ap": 2797.736,
+"series_ap": 2778.891,
+"outlier": false,
+"nr": 425
+},
+"Calb1/0433_71661947": {
+"own_ap": 2576.806,
+"series_ap": 2578.643,
+"outlier": false,
+"nr": 433
+},
+"Calb1/0445_71662553": {
+"own_ap": 2262.184,
+"series_ap": 2266.277,
+"outlier": false,
+"nr": 445
+},
+"Calb1/0465_71661957": {
+"own_ap": 1764.019,
+"series_ap": 1763.958,
+"outlier": false,
+"nr": 465
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s123": {
+"own_ap": 2146.385,
+"series_ap": 2135.081,
+"outlier": false,
+"nr": 123
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s134": {
+"own_ap": 2194.132,
+"series_ap": 2240.351,
+"outlier": false,
+"nr": 134
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s143": {
+"own_ap": 2364.146,
+"series_ap": 2367.797,
+"outlier": false,
+"nr": 143
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s146": {
+"own_ap": 2416.317,
+"series_ap": 2420.189,
+"outlier": false,
+"nr": 146
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s158": {
+"own_ap": 2619.211,
+"series_ap": 2678.942,
+"outlier": false,
+"nr": 158
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s170": {
+"own_ap": 3013.587,
+"series_ap": 2998.542,
+"outlier": false,
+"nr": 170
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s181": {
+"own_ap": 3376.909,
+"series_ap": 3355.068,
+"outlier": false,
+"nr": 181
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s184": {
+"own_ap": 3418.318,
+"series_ap": 3433.24,
+"outlier": false,
+"nr": 184
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s194": {
+"own_ap": 3723.918,
+"series_ap": 3709.168,
+"outlier": false,
+"nr": 194
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s197": {
+"own_ap": 3805.295,
+"series_ap": 3805.148,
+"outlier": false,
+"nr": 197
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s205": {
+"own_ap": 4101.701,
+"series_ap": 4079.574,
+"outlier": false,
+"nr": 205
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s209": {
+"own_ap": 4220.816,
+"series_ap": 4261.104,
+"outlier": false,
+"nr": 209
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s213": {
+"own_ap": 4464.7,
+"series_ap": 4456.748,
+"outlier": false,
+"nr": 213
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s218": {
+"own_ap": 4678.053,
+"series_ap": 4704.571,
+"outlier": false,
+"nr": 218
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s230": {
+"own_ap": 5190.063,
+"series_ap": 5184.785,
+"outlier": false,
+"nr": 230
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s235": {
+"own_ap": 5482.242,
+"series_ap": 5436.138,
+"outlier": false,
+"nr": 235
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s242": {
+"own_ap": 5633.305,
+"series_ap": 5642.15,
+"outlier": false,
+"nr": 242
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s254": {
+"own_ap": 5896.286,
+"series_ap": 5904.587,
+"outlier": false,
+"nr": 254
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s266": {
+"own_ap": 6178.305,
+"series_ap": 6180.517,
+"outlier": false,
+"nr": 266
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s277": {
+"own_ap": 6451.5,
+"series_ap": 6434.39,
+"outlier": false,
+"nr": 277
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s285": {
+"own_ap": 6603.452,
+"series_ap": 6615.969,
+"outlier": false,
+"nr": 285
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s290": {
+"own_ap": 6715.311,
+"series_ap": 6737.186,
+"outlier": false,
+"nr": 290
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s302": {
+"own_ap": 7086.715,
+"series_ap": 7074.991,
+"outlier": false,
+"nr": 302
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s314": {
+"own_ap": 7409.675,
+"series_ap": 7408.581,
+"outlier": false,
+"nr": 314
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s318": {
+"own_ap": 7563.195,
+"series_ap": 7530.814,
+"outlier": false,
+"nr": 318
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s322": {
+"own_ap": 7590.643,
+"series_ap": 7626.285,
+"outlier": false,
+"nr": 322
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s325": {
+"own_ap": 7748.796,
+"series_ap": 7745.579,
+"outlier": false,
+"nr": 325
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s327": {
+"own_ap": 7800.778,
+"series_ap": 7794.216,
+"outlier": false,
+"nr": 327
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s359": {
+"own_ap": 8821.047,
+"series_ap": 8818.726,
+"outlier": false,
+"nr": 359
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s369": {
+"own_ap": 9022.765,
+"series_ap": 9022.276,
+"outlier": false,
+"nr": 369
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s375": {
+"own_ap": 9147.607,
+"series_ap": 9134.541,
+"outlier": false,
+"nr": 375
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s393": {
+"own_ap": 9425.182,
+"series_ap": 9472.867,
+"outlier": false,
+"nr": 393
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s399": {
+"own_ap": 9601.985,
+"series_ap": 9639.877,
+"outlier": false,
+"nr": 399
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s413": {
+"own_ap": 10228.755,
+"series_ap": 10161.755,
+"outlier": false,
+"nr": 413
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s420": {
+"own_ap": 10374.605,
+"series_ap": 10372.256,
+"outlier": false,
+"nr": 420
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s429": {
+"own_ap": 10599.947,
+"series_ap": 10594.812,
+"outlier": false,
+"nr": 429
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s440": {
+"own_ap": 10853.764,
+"series_ap": 10851.046,
+"outlier": false,
+"nr": 440
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s452": {
+"own_ap": 11125.037,
+"series_ap": 11119.617,
+"outlier": false,
+"nr": 452
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s465": {
+"own_ap": 11420.431,
+"series_ap": 11370.259,
+"outlier": false,
+"nr": 465
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s476": {
+"own_ap": 11484.138,
+"series_ap": 11551.961,
+"outlier": false,
+"nr": 476
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s488": {
+"own_ap": 11811.253,
+"series_ap": 11824.736,
+"outlier": false,
+"nr": 488
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s500": {
+"own_ap": 12159.007,
+"series_ap": 12156.227,
+"outlier": false,
+"nr": 500
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s513": {
+"own_ap": 12527.646,
+"series_ap": 12509.734,
+"outlier": false,
+"nr": 513
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s524": {
+"own_ap": 12793.847,
+"series_ap": 12749.78,
+"outlier": false,
+"nr": 524
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s537": {
+"own_ap": 12980.657,
+"series_ap": 12870.875,
+"outlier": false,
+"nr": 537
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s549": {
+"own_ap": 12751.523,
+"series_ap": 12767.493,
+"outlier": false,
+"nr": 549
+},
+"CamKII/CamKII_317_8_tTA_lacZ_Xgal_s573": {
+"own_ap": 2697.439,
+"series_ap": 12300.561,
+"outlier": true,
+"nr": 573
+},
+"GLT1a/641_2002_2567_NM01_s104_10x_A": {
+"own_ap": 7535.413,
+"series_ap": 7535.413,
+"outlier": false,
+"nr": 104
+},
+"GLT1a/641_2002_2568_NM01_s004_10x_A": {
+"own_ap": 2041.726,
+"series_ap": 2034.895,
+"outlier": false,
+"nr": 4
+},
+"GLT1a/641_2002_2568_NM01_s014_10x_A": {
+"own_ap": 2528.99,
+"series_ap": 2554.231,
+"outlier": false,
+"nr": 14
+},
+"GLT1a/641_2002_2568_NM01_s024_10x_A": {
+"own_ap": 3109.527,
+"series_ap": 3094.91,
+"outlier": false,
+"nr": 24
+},
+"GLT1a/641_2002_2568_NM01_s034_10x_A": {
+"own_ap": 3589.247,
+"series_ap": 3653.11,
+"outlier": false,
+"nr": 34
+},
+"GLT1a/641_2002_2568_NM01_s039_10x_A": {
+"own_ap": 3949.512,
+"series_ap": 3943.129,
+"outlier": false,
+"nr": 39
+},
+"GLT1a/641_2002_2568_NM01_s044_10x_A": {
+"own_ap": 4274.203,
+"series_ap": 4236.393,
+"outlier": false,
+"nr": 44
+},
+"GLT1a/641_2002_2568_NM01_s049_10x_A": {
+"own_ap": 4532.84,
+"series_ap": 4524.937,
+"outlier": false,
+"nr": 49
+},
+"GLT1a/641_2002_2568_NM01_s054_10x_A": {
+"own_ap": 4829.99,
+"series_ap": 4806.127,
+"outlier": false,
+"nr": 54
+},
+"GLT1a/641_2002_2568_NM01_s059_10x_A": {
+"own_ap": 5094.304,
+"series_ap": 5082.648,
+"outlier": false,
+"nr": 59
+},
+"GLT1a/641_2002_2568_NM01_s064_10x_A": {
+"own_ap": 5315.497,
+"series_ap": 5359.162,
+"outlier": false,
+"nr": 64
+},
+"GLT1a/641_2002_2568_NM01_s069_10x_A": {
+"own_ap": 5632.542,
+"series_ap": 5639.399,
+"outlier": false,
+"nr": 69
+},
+"GLT1a/641_2002_2568_NM01_s074_10x_A": {
+"own_ap": 5914.002,
+"series_ap": 5924.127,
+"outlier": false,
+"nr": 74
+},
+"GLT1a/641_2002_2568_NM01_s079_10x_A": {
+"own_ap": 6219.792,
+"series_ap": 6210.984,
+"outlier": false,
+"nr": 79
+},
+"GLT1a/641_2002_2568_NM01_s084_10x_A": {
+"own_ap": 6511.21,
+"series_ap": 6495.79,
+"outlier": false,
+"nr": 84
+},
+"GLT1a/641_2002_2568_NM01_s089_10x_A": {
+"own_ap": 6790.895,
+"series_ap": 6773.852,
+"outlier": false,
+"nr": 89
+},
+"GLT1a/641_2002_2568_NM01_s094_10x_A": {
+"own_ap": 7076.024,
+"series_ap": 7042.136,
+"outlier": false,
+"nr": 94
+},
+"GLT1a/641_2002_2568_NM01_s099_10x_A": {
+"own_ap": 7299.545,
+"series_ap": 7302.555,
+"outlier": false,
+"nr": 99
+},
+"GLT1a/641_2002_2568_NM01_s109_10x_A": {
+"own_ap": 7800.267,
+"series_ap": 7814.54,
+"outlier": false,
+"nr": 109
+},
+"GLT1a/641_2002_2568_NM01_s114_10x_A": {
+"own_ap": 8090.666,
+"series_ap": 8069.114,
+"outlier": false,
+"nr": 114
+},
+"GLT1a/641_2002_2568_NM01_s119_10x_A": {
+"own_ap": 8325.879,
+"series_ap": 8324.129,
+"outlier": false,
+"nr": 119
+},
+"GLT1a/641_2002_2568_NM01_s124_10x_A": {
+"own_ap": 8551.539,
+"series_ap": 8581.766,
+"outlier": false,
+"nr": 124
+},
+"GLT1a/641_2002_2568_NM01_s129_10x_A": {
+"own_ap": 8828.23,
+"series_ap": 8843.676,
+"outlier": false,
+"nr": 129
+},
+"GLT1a/641_2002_2568_NM01_s134_10x_A": {
+"own_ap": 9112.878,
+"series_ap": 9108.65,
+"outlier": false,
+"nr": 134
+},
+"GLT1a/641_2002_2568_NM01_s139_10x_A": {
+"own_ap": 9393.62,
+"series_ap": 9372.573,
+"outlier": false,
+"nr": 139
+},
+"GLT1a/641_2002_2568_NM01_s144_10x_A": {
+"own_ap": 9643.145,
+"series_ap": 9632.507,
+"outlier": false,
+"nr": 144
+},
+"GLT1a/641_2002_2568_NM01_s154_10x_A": {
+"own_ap": 10151.088,
+"series_ap": 10146.687,
+"outlier": false,
+"nr": 154
+},
+"GLT1a/641_2002_2568_NM01_s159_10x_A": {
+"own_ap": 10390.682,
+"series_ap": 10407.208,
+"outlier": false,
+"nr": 159
+},
+"GLT1a/641_2002_2568_NM01_s164_10x_A": {
+"own_ap": 10604.854,
+"series_ap": 10677.621,
+"outlier": false,
+"nr": 164
+},
+"GLT1a/641_2002_2568_NM01_s169_10x_A": {
+"own_ap": 10946.838,
+"series_ap": 10958.897,
+"outlier": false,
+"nr": 169
+},
+"GLT1a/641_2002_2568_NM01_s174_10x_A": {
+"own_ap": 11296.844,
+"series_ap": 11243.289,
+"outlier": false,
+"nr": 174
+},
+"GLT1a/641_2002_2568_NM01_s179_10x_A": {
+"own_ap": 11577.019,
+"series_ap": 11523.51,
+"outlier": false,
+"nr": 179
+},
+"GLT1a/641_2002_2568_NM01_s184_10x_A": {
+"own_ap": 11756.448,
+"series_ap": 11798.178,
+"outlier": false,
+"nr": 184
+},
+"GLT1a/641_2002_2568_NM01_s189_10x_A": {
+"own_ap": 12053.291,
+"series_ap": 12071.012,
+"outlier": false,
+"nr": 189
+},
+"GLT1a/641_2002_2568_NM01_s194_10x_A": {
+"own_ap": 12355.669,
+"series_ap": 12346.648,
+"outlier": false,
+"nr": 194
+},
+"GLT1a/641_2002_2568_NM01_s199_10x_A": {
+"own_ap": 12741.143,
+"series_ap": 12739.71,
+"outlier": false,
+"nr": 199
+},
+"Myelin/641_2002_2565_NM01_s002_10x_M": {
+"own_ap": 1981.488,
+"series_ap": 1977.247,
+"outlier": false,
+"nr": 2
+},
+"Myelin/641_2002_2565_NM01_s007_10x_M": {
+"own_ap": 2195.645,
+"series_ap": 2223.923,
+"outlier": false,
+"nr": 7
+},
+"Myelin/641_2002_2565_NM01_s012_10x_M": {
+"own_ap": 2522.283,
+"series_ap": 2468.532,
+"outlier": false,
+"nr": 12
+},
+"Myelin/641_2002_2565_NM01_s017_10x_M": {
+"own_ap": 2692.733,
+"series_ap": 2713.869,
+"outlier": false,
+"nr": 17
+},
+"Myelin/641_2002_2565_NM01_s022_10x_M": {
+"own_ap": 2922.951,
+"series_ap": 2964.816,
+"outlier": false,
+"nr": 22
+},
+"Myelin/641_2002_2565_NM01_s027_10x_M": {
+"own_ap": 3219.507,
+"series_ap": 3226.373,
+"outlier": false,
+"nr": 27
+},
+"Myelin/641_2002_2565_NM01_s032_10x_M": {
+"own_ap": 3427.931,
+"series_ap": 3500.99,
+"outlier": false,
+"nr": 32
+},
+"Myelin/641_2002_2565_NM01_s037_10x_M": {
+"own_ap": 3800.983,
+"series_ap": 3786.683,
+"outlier": false,
+"nr": 37
+},
+"Myelin/641_2002_2565_NM01_s042_10x_M": {
+"own_ap": 4133.663,
+"series_ap": 4136.887,
+"outlier": false,
+"nr": 42
+},
+"Myelin/641_2002_2565_NM01_s047_10x_M": {
+"own_ap": 4453.86,
+"series_ap": 4428.431,
+"outlier": false,
+"nr": 47
+},
+"Myelin/641_2002_2565_NM01_s052_10x_M": {
+"own_ap": 4719.871,
+"series_ap": 4715.02,
+"outlier": false,
+"nr": 52
+},
+"Myelin/641_2002_2565_NM01_s057_10x_M": {
+"own_ap": 5018.993,
+"series_ap": 4994.414,
+"outlier": false,
+"nr": 57
+},
+"Myelin/641_2002_2565_NM01_s062_10x_M": {
+"own_ap": 5297.204,
+"series_ap": 5267.175,
+"outlier": false,
+"nr": 62
+},
+"Myelin/641_2002_2565_NM01_s067_10x_M": {
+"own_ap": 5500.805,
+"series_ap": 5536.058,
+"outlier": false,
+"nr": 67
+},
+"Myelin/641_2002_2565_NM01_s072_10x_M": {
+"own_ap": 5813.951,
+"series_ap": 5804.275,
+"outlier": false,
+"nr": 72
+},
+"Myelin/641_2002_2565_NM01_s077_10x_M": {
+"own_ap": 6063.431,
+"series_ap": 6073.755,
+"outlier": false,
+"nr": 77
+},
+"Myelin/641_2002_2565_NM01_s082_10x_M": {
+"own_ap": 6341.63,
+"series_ap": 6344.401,
+"outlier": false,
+"nr": 82
+},
+"Myelin/641_2002_2565_NM01_s087_10x_M": {
+"own_ap": 6622.415,
+"series_ap": 6614.495,
+"outlier": false,
+"nr": 87
+},
+"Myelin/641_2002_2565_NM01_s092_10x_M": {
+"own_ap": 6897.537,
+"series_ap": 6881.702,
+"outlier": false,
+"nr": 92
+},
+"Myelin/641_2002_2565_NM01_s097_10x_M": {
+"own_ap": 7155.241,
+"series_ap": 7144.352,
+"outlier": false,
+"nr": 97
+},
+"Myelin/641_2002_2565_NM01_s102_10x_M": {
+"own_ap": 7423.724,
+"series_ap": 7402.692,
+"outlier": false,
+"nr": 102
+},
+"Myelin/641_2002_2565_NM01_s107_10x_M": {
+"own_ap": 7643.064,
+"series_ap": 7659.405,
+"outlier": false,
+"nr": 107
+},
+"Myelin/641_2002_2565_NM01_s112_10x_M": {
+"own_ap": 7909.116,
+"series_ap": 7918.575,
+"outlier": false,
+"nr": 112
+},
+"Myelin/641_2002_2565_NM01_s117_10x_M": {
+"own_ap": 8135.19,
+"series_ap": 8183.174,
+"outlier": false,
+"nr": 117
+},
+"Myelin/641_2002_2565_NM01_s122_10x_M": {
+"own_ap": 8461.621,
+"series_ap": 8452.862,
+"outlier": false,
+"nr": 122
+},
+"Myelin/641_2002_2565_NM01_s127_10x_M": {
+"own_ap": 8745.23,
+"series_ap": 8724.359,
+"outlier": false,
+"nr": 127
+},
+"Myelin/641_2002_2565_NM01_s132_10x_M": {
+"own_ap": 9008.017,
+"series_ap": 8994.338,
+"outlier": false,
+"nr": 132
+},
+"Myelin/641_2002_2565_NM01_s137_10x_M": {
+"own_ap": 9267.129,
+"series_ap": 9261.787,
+"outlier": false,
+"nr": 137
+},
+"Myelin/641_2002_2565_NM01_s142_10x_M": {
+"own_ap": 9494.67,
+"series_ap": 9527.322,
+"outlier": false,
+"nr": 142
+},
+"Myelin/641_2002_2565_NM01_s147_10x_M": {
+"own_ap": 9804.99,
+"series_ap": 9791.034,
+"outlier": false,
+"nr": 147
+},
+"Myelin/641_2002_2565_NM01_s152_10x_M": {
+"own_ap": 10104.159,
+"series_ap": 10052.641,
+"outlier": false,
+"nr": 152
+},
+"Myelin/641_2002_2565_NM01_s157_10x_M": {
+"own_ap": 10303.206,
+"series_ap": 10313.929,
+"outlier": false,
+"nr": 157
+},
+"Myelin/641_2002_2565_NM01_s162_10x_M": {
+"own_ap": 10502.688,
+"series_ap": 10578.811,
+"outlier": false,
+"nr": 162
+},
+"Myelin/641_2002_2565_NM01_s167_10x_M": {
+"own_ap": 10836.093,
+"series_ap": 10849.153,
+"outlier": false,
+"nr": 167
+},
+"Myelin/641_2002_2565_NM01_s172_10x_M": {
+"own_ap": 11160.625,
+"series_ap": 11121.641,
+"outlier": false,
+"nr": 172
+},
+"Myelin/641_2002_2565_NM01_s177_10x_M": {
+"own_ap": 11438.87,
+"series_ap": 11390.805,
+"outlier": false,
+"nr": 177
+},
+"Myelin/641_2002_2565_NM01_s182_10x_M": {
+"own_ap": 11668.468,
+"series_ap": 11655.238,
+"outlier": false,
+"nr": 182
+},
+"Myelin/641_2002_2565_NM01_s187_10x_M": {
+"own_ap": 11850.174,
+"series_ap": 11919.647,
+"outlier": false,
+"nr": 187
+},
+"Myelin/641_2002_2565_NM01_s192_10x_M": {
+"own_ap": 12161.905,
+"series_ap": 12190.464,
+"outlier": false,
+"nr": 192
+},
+"Myelin/641_2002_2565_NM01_s197_10x_M": {
+"own_ap": 12561.354,
+"series_ap": 12527.485,
+"outlier": false,
+"nr": 197
+},
+"Myelin/641_2002_2565_NM01_s202_10x_M": {
+"own_ap": 12805.538,
+"series_ap": 12815.158,
+"outlier": false,
+"nr": 202
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s001": {
+"own_ap": 1017.498,
+"series_ap": 1086.024,
+"outlier": false,
+"nr": 1
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s004": {
+"own_ap": 1448.319,
+"series_ap": 1446.896,
+"outlier": false,
+"nr": 4
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s007": {
+"own_ap": 1714.384,
+"series_ap": 1781.838,
+"outlier": false,
+"nr": 7
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s010": {
+"own_ap": 2375.835,
+"series_ap": 2091.529,
+"outlier": false,
+"nr": 10
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s013": {
+"own_ap": 2579.499,
+"series_ap": 2381.03,
+"outlier": false,
+"nr": 13
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s016": {
+"own_ap": 2880.932,
+"series_ap": 2656.536,
+"outlier": false,
+"nr": 16
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s025": {
+"own_ap": 3363.5,
+"series_ap": 3436.343,
+"outlier": false,
+"nr": 25
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s028": {
+"own_ap": 3714.811,
+"series_ap": 3686.681,
+"outlier": false,
+"nr": 28
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s031": {
+"own_ap": 3884.805,
+"series_ap": 3935.673,
+"outlier": false,
+"nr": 31
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s034": {
+"own_ap": 4188.798,
+"series_ap": 4185.486,
+"outlier": false,
+"nr": 34
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s037": {
+"own_ap": 4441.674,
+"series_ap": 4436.475,
+"outlier": false,
+"nr": 37
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s040": {
+"own_ap": 4630.559,
+"series_ap": 4687.359,
+"outlier": false,
+"nr": 40
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s043": {
+"own_ap": 5055.934,
+"series_ap": 4936.408,
+"outlier": false,
+"nr": 43
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s046": {
+"own_ap": 5231.913,
+"series_ap": 5182.202,
+"outlier": false,
+"nr": 46
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s049": {
+"own_ap": 5423.354,
+"series_ap": 5423.827,
+"outlier": false,
+"nr": 49
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s052": {
+"own_ap": 5601.409,
+"series_ap": 5660.911,
+"outlier": false,
+"nr": 52
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s055": {
+"own_ap": 5900.066,
+"series_ap": 5893.663,
+"outlier": false,
+"nr": 55
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s098": {
+"own_ap": 7915.548,
+"series_ap": 7942.484,
+"outlier": false,
+"nr": 98
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s101": {
+"own_ap": 8144.768,
+"series_ap": 8192.347,
+"outlier": false,
+"nr": 101
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s104": {
+"own_ap": 8540.536,
+"series_ap": 8435.569,
+"outlier": false,
+"nr": 104
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s107": {
+"own_ap": 8664.743,
+"series_ap": 8670.821,
+"outlier": false,
+"nr": 107
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s110": {
+"own_ap": 8929.281,
+"series_ap": 8897.181,
+"outlier": false,
+"nr": 110
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s113": {
+"own_ap": 9134.693,
+"series_ap": 9115.192,
+"outlier": false,
+"nr": 113
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s116": {
+"own_ap": 9365.291,
+"series_ap": 9326.811,
+"outlier": false,
+"nr": 116
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s128": {
+"own_ap": 10197.863,
+"series_ap": 10139.842,
+"outlier": false,
+"nr": 128
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s131": {
+"own_ap": 10434.607,
+"series_ap": 10335.349,
+"outlier": false,
+"nr": 131
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s134": {
+"own_ap": 10512.8,
+"series_ap": 10526.34,
+"outlier": false,
+"nr": 134
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s137": {
+"own_ap": 10658.631,
+"series_ap": 10714.228,
+"outlier": false,
+"nr": 137
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s140": {
+"own_ap": 10852.105,
+"series_ap": 10901.892,
+"outlier": false,
+"nr": 140
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s143": {
+"own_ap": 11046.992,
+"series_ap": 11091.213,
+"outlier": false,
+"nr": 143
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s146": {
+"own_ap": 11269.637,
+"series_ap": 11282.383,
+"outlier": false,
+"nr": 146
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s149": {
+"own_ap": 11561.223,
+"series_ap": 11474.793,
+"outlier": false,
+"nr": 149
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s152": {
+"own_ap": 11690.297,
+"series_ap": 11667.898,
+"outlier": false,
+"nr": 152
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s155": {
+"own_ap": 11820.856,
+"series_ap": 11861.636,
+"outlier": false,
+"nr": 155
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s158": {
+"own_ap": 12051.838,
+"series_ap": 12056.558,
+"outlier": false,
+"nr": 158
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s161": {
+"own_ap": 12268.79,
+"series_ap": 12253.765,
+"outlier": false,
+"nr": 161
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s164": {
+"own_ap": 12329.751,
+"series_ap": 12454.709,
+"outlier": false,
+"nr": 164
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s167": {
+"own_ap": 12651.225,
+"series_ap": 12660.872,
+"outlier": false,
+"nr": 167
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s170": {
+"own_ap": 12893.546,
+"series_ap": 12873.437,
+"outlier": false,
+"nr": 170
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s173": {
+"own_ap": 13203.802,
+"series_ap": 13167.808,
+"outlier": false,
+"nr": 173
+},
+"PcP2/1261_PcP2_tTA_lacZ_Xgal_NR_s176": {
+"own_ap": 2514.287,
+"series_ap": 13396.622,
+"outlier": true,
+"nr": 176
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s002": {
+"own_ap": 865.907,
+"series_ap": 776.355,
+"outlier": false,
+"nr": 2
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s005": {
+"own_ap": 998.134,
+"series_ap": 1043.362,
+"outlier": false,
+"nr": 5
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s008": {
+"own_ap": 1243.716,
+"series_ap": 1328.558,
+"outlier": false,
+"nr": 8
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s026": {
+"own_ap": 3177.308,
+"series_ap": 3116.896,
+"outlier": false,
+"nr": 26
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s029": {
+"own_ap": 3311.138,
+"series_ap": 3420.241,
+"outlier": false,
+"nr": 29
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s032": {
+"own_ap": 3760.397,
+"series_ap": 3727.52,
+"outlier": false,
+"nr": 32
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s035": {
+"own_ap": 4113.552,
+"series_ap": 4141.931,
+"outlier": false,
+"nr": 35
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s038": {
+"own_ap": 4591.059,
+"series_ap": 4557.72,
+"outlier": false,
+"nr": 38
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s041": {
+"own_ap": 4964.632,
+"series_ap": 4970.987,
+"outlier": false,
+"nr": 41
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s044": {
+"own_ap": 5254.542,
+"series_ap": 5276.891,
+"outlier": false,
+"nr": 44
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s047": {
+"own_ap": 5662.694,
+"series_ap": 5577.027,
+"outlier": false,
+"nr": 47
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s050": {
+"own_ap": 5984.637,
+"series_ap": 5868.978,
+"outlier": false,
+"nr": 50
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s053": {
+"own_ap": 6204.919,
+"series_ap": 6150.357,
+"outlier": false,
+"nr": 53
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s056": {
+"own_ap": 6410.549,
+"series_ap": 6419.228,
+"outlier": false,
+"nr": 56
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s059": {
+"own_ap": 6581.92,
+"series_ap": 6674.408,
+"outlier": false,
+"nr": 59
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s068": {
+"own_ap": 6936.55,
+"series_ap": 6847.844,
+"outlier": false,
+"nr": 68
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s071": {
+"own_ap": 7073.383,
+"series_ap": 7138.448,
+"outlier": false,
+"nr": 71
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s074": {
+"own_ap": 7407.515,
+"series_ap": 7436.503,
+"outlier": false,
+"nr": 74
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s077": {
+"own_ap": 7733.871,
+"series_ap": 7741.134,
+"outlier": false,
+"nr": 77
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s080": {
+"own_ap": 8027.09,
+"series_ap": 8051.368,
+"outlier": false,
+"nr": 80
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s083": {
+"own_ap": 8333.246,
+"series_ap": 8366.099,
+"outlier": false,
+"nr": 83
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s086": {
+"own_ap": 8649.429,
+"series_ap": 8684.122,
+"outlier": false,
+"nr": 86
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s089": {
+"own_ap": 9008.619,
+"series_ap": 9004.22,
+"outlier": false,
+"nr": 89
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s092": {
+"own_ap": 9431.598,
+"series_ap": 9432.305,
+"outlier": false,
+"nr": 92
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s095": {
+"own_ap": 9827.044,
+"series_ap": 9753.023,
+"outlier": false,
+"nr": 95
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s098": {
+"own_ap": 10013.855,
+"series_ap": 10072.429,
+"outlier": false,
+"nr": 98
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s101": {
+"own_ap": 10416.453,
+"series_ap": 10389.727,
+"outlier": false,
+"nr": 101
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s104": {
+"own_ap": 10760.496,
+"series_ap": 10704.316,
+"outlier": false,
+"nr": 104
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s107": {
+"own_ap": 11035.527,
+"series_ap": 11015.888,
+"outlier": false,
+"nr": 107
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s110": {
+"own_ap": 11319.661,
+"series_ap": 11324.484,
+"outlier": false,
+"nr": 110
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s113": {
+"own_ap": 11586.966,
+"series_ap": 11630.503,
+"outlier": false,
+"nr": 113
+},
+"Pitx3/6517_Pitx3_tTA_lacZ_Xgal_s116": {
+"own_ap": 11950.546,
+"series_ap": 11934.662,
+"outlier": false,
+"nr": 116
+}
+}

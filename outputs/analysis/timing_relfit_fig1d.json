@@ -1,0 +1,20 @@
+{
+ "4x": {
+  "start_s": 1.7184318753289665,
+  "s_per_field": 0.5188904900894069,
+  "scans": 27,
+  "method": "least squares on relative error (weights 1/time), time = start + cost x fields"
+ },
+ "10x": {
+  "start_s": 2.3882882652071675,
+  "s_per_field": 0.6363358000924308,
+  "scans": 18,
+  "method": "least squares on relative error (weights 1/time), time = start + cost x fields"
+ },
+ "20x": {
+  "start_s": 3.720049956406252,
+  "s_per_field": 0.6711378596582533,
+  "scans": 15,
+  "method": "least squares on relative error (weights 1/time), time = start + cost x fields"
+ }
+}

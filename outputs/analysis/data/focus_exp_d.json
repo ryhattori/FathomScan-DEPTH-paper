@@ -1,0 +1,562 @@
+[
+ {
+  "field": [
+   0,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24275.371983342873,
+  "best": 24289.63835160874,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.5323106450135233,
+  "frames": 4,
+  "seconds": 0.3767283000051975,
+  "detail": "lazy sweep: peak 1.53x, moved +14.3 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   0,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24278.395210131923,
+  "best": 24278.395,
+  "moved": false,
+  "edge": true,
+  "contrast": 1.515672399817218,
+  "frames": 3,
+  "seconds": 0.33082490041852,
+  "detail": "sharpness still rising at the edge of the lazy sweep - peak outside it"
+ },
+ {
+  "field": [
+   0,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24289.684489304127,
+  "best": 24290.769956847165,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.4808329129781006,
+  "frames": 4,
+  "seconds": 0.3544593998230994,
+  "detail": "lazy sweep: peak 1.48x, moved +1.1 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   0,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24285.30224072129,
+  "best": 24288.32609189267,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.3163456557540385,
+  "frames": 3,
+  "seconds": 0.261113699991256,
+  "detail": "lazy sweep: peak 1.32x, moved +3.0 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   0,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24283.659,
+  "best": 24287.59721638469,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.7792292773039504,
+  "frames": 5,
+  "seconds": 0.36648349976167083,
+  "detail": "peak 1.78x above baseline, moved +3.9 um"
+ },
+ {
+  "field": [
+   4,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24237.578572844806,
+  "best": 24242.867046279094,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.3183449928307176,
+  "frames": 3,
+  "seconds": 0.26251589972525835,
+  "detail": "lazy sweep: peak 1.32x, moved +5.3 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   4,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24244.35853880473,
+  "best": 24244.359,
+  "moved": false,
+  "edge": true,
+  "contrast": 1.4130110036882992,
+  "frames": 3,
+  "seconds": 0.32637269981205463,
+  "detail": "sharpness still rising at the edge of the lazy sweep - peak outside it"
+ },
+ {
+  "field": [
+   4,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24245.277025962816,
+  "best": 24238.713623922875,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2650765691418602,
+  "frames": 3,
+  "seconds": 0.25881380029022694,
+  "detail": "lazy sweep: peak 1.27x, moved -6.6 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   4,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24238.89077829274,
+  "best": 24243.20252545817,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2822735572259403,
+  "frames": 3,
+  "seconds": 0.26321620028465986,
+  "detail": "lazy sweep: peak 1.28x, moved +4.3 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   4,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24245.696,
+  "best": 24245.725365032657,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.0546359994045833,
+  "frames": 5,
+  "seconds": 0.3659341000020504,
+  "detail": "peak 2.05x above baseline, moved +0.0 um"
+ },
+ {
+  "field": [
+   9,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24265.416543028183,
+  "best": 24249.11716337509,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.407310955398117,
+  "frames": 4,
+  "seconds": 0.36350930016487837,
+  "detail": "lazy sweep: peak 1.41x, moved -16.3 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   9,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24252.998440398427,
+  "best": 24255.515436744816,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2946061807861862,
+  "frames": 3,
+  "seconds": 0.2607654999010265,
+  "detail": "lazy sweep: peak 1.29x, moved +2.5 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   9,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24258.549563809913,
+  "best": 24256.51262410776,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2748754358942915,
+  "frames": 3,
+  "seconds": 0.2658351003192365,
+  "detail": "lazy sweep: peak 1.27x, moved -2.0 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   9,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24261.059803652424,
+  "best": 24258.450395849064,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.246908497410552,
+  "frames": 3,
+  "seconds": 0.2625359003432095,
+  "detail": "lazy sweep: peak 1.25x, moved -2.6 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   9,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24260.725,
+  "best": 24261.325978888737,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.1983882985430494,
+  "frames": 5,
+  "seconds": 0.3654310000129044,
+  "detail": "peak 2.20x above baseline, moved +0.6 um"
+ },
+ {
+  "field": [
+   10,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24293.872560408283,
+  "best": 24296.687978697275,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2073240988496576,
+  "frames": 3,
+  "seconds": 0.2518331999890506,
+  "detail": "lazy sweep: peak 1.21x, moved +2.8 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   10,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24296.99597142876,
+  "best": 24294.779859629107,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2635371110318372,
+  "frames": 3,
+  "seconds": 0.26143829990178347,
+  "detail": "lazy sweep: peak 1.26x, moved -2.2 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   10,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24300.01675574584,
+  "best": 24294.773189525702,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.278568665218289,
+  "frames": 3,
+  "seconds": 0.2516356003470719,
+  "detail": "lazy sweep: peak 1.28x, moved -5.2 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   10,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24304.38534509672,
+  "best": 24296.297369759814,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.53526384363161,
+  "frames": 4,
+  "seconds": 0.36601389991119504,
+  "detail": "lazy sweep: peak 1.54x, moved -8.1 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   10,
+   4
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24295.26,
+  "best": 24297.35914366012,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.5192863177690894,
+  "frames": 5,
+  "seconds": 0.3644014997407794,
+  "detail": "peak 2.52x above baseline, moved +2.1 um"
+ },
+ {
+  "field": [
+   12,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24265.062023274975,
+  "best": 24265.062,
+  "moved": false,
+  "edge": true,
+  "contrast": 1.324890545029186,
+  "frames": 3,
+  "seconds": 0.3297566999681294,
+  "detail": "sharpness still rising at the edge of the lazy sweep - peak outside it"
+ },
+ {
+  "field": [
+   12,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24272.3489441416,
+  "best": 24272.829982649175,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2562905287784265,
+  "frames": 3,
+  "seconds": 0.26106199994683266,
+  "detail": "lazy sweep: peak 1.26x, moved +0.5 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   12,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24273.302319933402,
+  "best": 24272.795020712718,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2432981350913441,
+  "frames": 3,
+  "seconds": 0.26024849992245436,
+  "detail": "lazy sweep: peak 1.24x, moved -0.5 um, 3 frame(s), 0 extension(s)"
+ },
+ {
+  "field": [
+   12,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24265.23241498025,
+  "best": 24265.232,
+  "moved": false,
+  "edge": true,
+  "contrast": 1.2996373036679607,
+  "frames": 3,
+  "seconds": 0.32454629987478256,
+  "detail": "sharpness still rising at the edge of the lazy sweep - peak outside it"
+ },
+ {
+  "field": [
+   12,
+   0
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24269.378,
+  "best": 24272.17043907644,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.427738450569591,
+  "frames": 5,
+  "seconds": 0.36283320002257824,
+  "detail": "peak 2.43x above baseline, moved +2.8 um"
+ },
+ {
+  "field": [
+   13,
+   2
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24291.831801670178,
+  "best": 24304.151841119372,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.6329326519291394,
+  "frames": 4,
+  "seconds": 0.3525792001746595,
+  "detail": "lazy sweep: peak 1.63x, moved +12.3 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   13,
+   2
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24311.271205495326,
+  "best": 24302.321197930207,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.3786813934059754,
+  "frames": 4,
+  "seconds": 0.3639786997810006,
+  "detail": "lazy sweep: peak 1.38x, moved -8.9 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   13,
+   2
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24297.770024460337,
+  "best": 24305.890597804795,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.4482952411292247,
+  "frames": 4,
+  "seconds": 0.3510964000597596,
+  "detail": "lazy sweep: peak 1.45x, moved +8.1 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   13,
+   2
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24298.081720040685,
+  "best": 24298.082,
+  "moved": false,
+  "edge": true,
+  "contrast": 1.24297490441486,
+  "frames": 3,
+  "seconds": 0.3317181998863816,
+  "detail": "sharpness still rising at the edge of the lazy sweep - peak outside it"
+ },
+ {
+  "field": [
+   13,
+   2
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24301.802,
+  "best": 24305.395779275714,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.212180488585375,
+  "frames": 5,
+  "seconds": 0.3631028002128005,
+  "detail": "peak 2.21x above baseline, moved +3.6 um"
+ },
+ {
+  "field": [
+   15,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24290.941221408902,
+  "best": 24277.439628186014,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.5380061504173497,
+  "frames": 4,
+  "seconds": 0.3631321000866592,
+  "detail": "lazy sweep: peak 1.54x, moved -13.5 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   15,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24284.810258797817,
+  "best": 24279.374282959165,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.3551552142158445,
+  "frames": 4,
+  "seconds": 0.3636539001017809,
+  "detail": "lazy sweep: peak 1.36x, moved -5.4 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   15,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24282.533193303636,
+  "best": 24281.326269180452,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.4797674097286937,
+  "frames": 4,
+  "seconds": 0.3531248001381755,
+  "detail": "lazy sweep: peak 1.48x, moved -1.2 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   15,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "lazy",
+  "start": 24288.572540192978,
+  "best": 24277.91338437779,
+  "moved": true,
+  "edge": false,
+  "contrast": 1.2795272027839555,
+  "frames": 4,
+  "seconds": 0.3534005000256002,
+  "detail": "lazy sweep: peak 1.28x, moved -10.7 um, 4 frame(s), 1 extension(s)"
+ },
+ {
+  "field": [
+   15,
+   1
+  ],
+  "exp_us": 15000.0,
+  "kind": "full",
+  "start": 24283.107,
+  "best": 24284.24374231665,
+  "moved": true,
+  "edge": false,
+  "contrast": 2.2949136000023667,
+  "frames": 5,
+  "seconds": 0.3652014001272619,
+  "detail": "peak 2.29x above baseline, moved +1.1 um"
+ }
+]

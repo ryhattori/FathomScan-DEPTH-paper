@@ -1,0 +1,42 @@
+{
+ "sat": 3.0,
+ "um": 10.0,
+ "sections": [
+  {
+   "ap_mm": 4.03,
+   "slide": 1,
+   "section": 28,
+   "um_per_px": 10.135412436724424,
+   "shape": [
+    515,
+    752
+   ],
+   "mirrored": true,
+   "flipped_to_atlas_view": true
+  },
+  {
+   "ap_mm": 4.88,
+   "slide": 1,
+   "section": 33,
+   "um_per_px": 10.135412436724424,
+   "shape": [
+    628,
+    845
+   ],
+   "mirrored": false,
+   "flipped_to_atlas_view": false
+  },
+  {
+   "ap_mm": 7.38,
+   "slide": 2,
+   "section": 48,
+   "um_per_px": 10.135412436724424,
+   "shape": [
+    624,
+    990
+   ],
+   "mirrored": false,
+   "flipped_to_atlas_view": false
+  }
+ ]
+}

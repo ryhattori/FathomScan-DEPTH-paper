@@ -1,0 +1,11 @@
+rank,series_id,section_id,err_ds_ensemble_ai,err_deepslice_ensemble,recomputed,boundary_px_changed_vs_item27,experts_identical
+1,Calb1,0041_71661825,113.3,113.3,113.3,0,True
+2,CamKII,CamKII_317_8_tTA_lacZ_Xgal_s327,257.0,253.3,257.0,59157,True
+3,GLT1a,641_2002_2568_NM01_s034_10x_A,307.9,307.9,307.9,0,True
+4,Myelin,641_2002_2565_NM01_s007_10x_M,69.4,69.4,69.4,0,True
+5,PcP2,1261_PcP2_tTA_lacZ_Xgal_NR_s134,388.4,388.4,388.4,0,True
+6,Pitx3,6517_Pitx3_tTA_lacZ_Xgal_s071,188.6,188.6,188.6,0,True
+7,bAmyloid,761_3165_4806_tg2576_m287_4G8_s135,123.6,123.6,123.6,0,True
+8,bAmyloid,761_3165_4806_tg2576_m287_4G8_s059,515.5,515.7,515.5,588,True
+9,Calb1,0181_71662471,133.6,133.6,133.6,0,True
+10,GLT1a,641_2002_2568_NM01_s109_10x_A,174.7,174.7,174.7,0,True

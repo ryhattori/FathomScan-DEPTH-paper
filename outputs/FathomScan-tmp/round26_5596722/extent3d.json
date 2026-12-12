@@ -1,0 +1,418 @@
+{
+ "voxel_um": 25.0,
+ "midline_ml_um": 5700.0,
+ "levels": {
+  "1.0": {
+   "volume_mm3": 8.963,
+   "centre_mm": {
+    "AP": 5.09,
+    "DV": 1.86,
+    "ML_from_midline": 0.07
+   },
+   "extent_mm_5_95": {
+    "AP": [
+     3.09,
+     8.89
+    ],
+    "DV": [
+     0.99,
+     5.01
+    ],
+    "ML_from_midline": [
+     -1.14,
+     2.61
+    ]
+   },
+   "left_share": 0.588
+  },
+  "5.0": {
+   "volume_mm3": 2.52,
+   "centre_mm": {
+    "AP": 5.12,
+    "DV": 1.72,
+    "ML_from_midline": 0.02
+   },
+   "extent_mm_5_95": {
+    "AP": [
+     4.14,
+     6.16
+    ],
+    "DV": [
+     1.04,
+     2.99
+    ],
+    "ML_from_midline": [
+     -0.66,
+     0.71
+    ]
+   },
+   "left_share": 0.66
+  }
+ },
+ "core_regions": {
+  "A24b (Cg1)": 0.326,
+  "M2": 0.22,
+  "A24a (IL)": 0.215,
+  "A24a2 (Cg2)": 0.091,
+  "A24b2 (Cg1)": 0.071,
+  "V1M": 0.018,
+  "A29c (RSGc)": 0.01,
+  "cc": 0.009
+ },
+ "target": {
+  "1.0": {
+   "Cg1 (A24b, A24b2)": {
+    "left": {
+     "region_mm3": 1.414,
+     "filled_pct": 67.0,
+     "share_of_injection_pct": 10.6
+    },
+    "right": {
+     "region_mm3": 1.396,
+     "filled_pct": 68.5,
+     "share_of_injection_pct": 10.7
+    },
+    "both": {
+     "region_mm3": 2.81,
+     "filled_pct": 67.7,
+     "share_of_injection_pct": 21.2
+    }
+   },
+   "Cg2 (A24a2)": {
+    "left": {
+     "region_mm3": 0.406,
+     "filled_pct": 81.6,
+     "share_of_injection_pct": 3.7
+    },
+    "right": {
+     "region_mm3": 0.4,
+     "filled_pct": 68.3,
+     "share_of_injection_pct": 3.0
+    },
+    "both": {
+     "region_mm3": 0.805,
+     "filled_pct": 75.0,
+     "share_of_injection_pct": 6.7
+    }
+   },
+   "A24b (Cg1)": {
+    "left": {
+     "region_mm3": 1.047,
+     "filled_pct": 65.0,
+     "share_of_injection_pct": 7.6
+    },
+    "right": {
+     "region_mm3": 1.033,
+     "filled_pct": 69.7,
+     "share_of_injection_pct": 8.0
+    },
+    "both": {
+     "region_mm3": 2.08,
+     "filled_pct": 67.3,
+     "share_of_injection_pct": 15.6
+    }
+   },
+   "A24b2 (Cg1)": {
+    "left": {
+     "region_mm3": 0.367,
+     "filled_pct": 72.6,
+     "share_of_injection_pct": 3.0
+    },
+    "right": {
+     "region_mm3": 0.363,
+     "filled_pct": 65.2,
+     "share_of_injection_pct": 2.6
+    },
+    "both": {
+     "region_mm3": 0.73,
+     "filled_pct": 68.9,
+     "share_of_injection_pct": 5.6
+    }
+   },
+   "A24a2 (Cg2)": {
+    "left": {
+     "region_mm3": 0.406,
+     "filled_pct": 81.6,
+     "share_of_injection_pct": 3.7
+    },
+    "right": {
+     "region_mm3": 0.4,
+     "filled_pct": 68.3,
+     "share_of_injection_pct": 3.0
+    },
+    "both": {
+     "region_mm3": 0.805,
+     "filled_pct": 75.0,
+     "share_of_injection_pct": 6.7
+    }
+   },
+   "A24a (atlas: IL)": {
+    "left": {
+     "region_mm3": 1.206,
+     "filled_pct": 60.9,
+     "share_of_injection_pct": 8.2
+    },
+    "right": {
+     "region_mm3": 1.188,
+     "filled_pct": 49.4,
+     "share_of_injection_pct": 6.5
+    },
+    "both": {
+     "region_mm3": 2.394,
+     "filled_pct": 55.2,
+     "share_of_injection_pct": 14.7
+    }
+   },
+   "A32 (PrL)": {
+    "left": {
+     "region_mm3": 0.989,
+     "filled_pct": 6.3,
+     "share_of_injection_pct": 0.7
+    },
+    "right": {
+     "region_mm3": 0.998,
+     "filled_pct": 12.0,
+     "share_of_injection_pct": 1.3
+    },
+    "both": {
+     "region_mm3": 1.987,
+     "filled_pct": 9.1,
+     "share_of_injection_pct": 2.0
+    }
+   },
+   "M2": {
+    "left": {
+     "region_mm3": 4.586,
+     "filled_pct": 19.7,
+     "share_of_injection_pct": 10.1
+    },
+    "right": {
+     "region_mm3": 4.567,
+     "filled_pct": 12.9,
+     "share_of_injection_pct": 6.6
+    },
+    "both": {
+     "region_mm3": 9.154,
+     "filled_pct": 16.3,
+     "share_of_injection_pct": 16.7
+    }
+   },
+   "A25 (DP)": {
+    "left": {
+     "region_mm3": 0.331,
+     "filled_pct": 11.8,
+     "share_of_injection_pct": 0.4
+    },
+    "right": {
+     "region_mm3": 0.338,
+     "filled_pct": 35.3,
+     "share_of_injection_pct": 1.3
+    },
+    "both": {
+     "region_mm3": 0.669,
+     "filled_pct": 23.7,
+     "share_of_injection_pct": 1.8
+    }
+   },
+   "target: Cg1 + Cg2": {
+    "left": {
+     "region_mm3": 1.82,
+     "filled_pct": 70.2,
+     "share_of_injection_pct": 14.3
+    },
+    "right": {
+     "region_mm3": 1.796,
+     "filled_pct": 68.4,
+     "share_of_injection_pct": 13.7
+    },
+    "both": {
+     "region_mm3": 3.616,
+     "filled_pct": 69.3,
+     "share_of_injection_pct": 28.0
+    }
+   }
+  },
+  "5.0": {
+   "Cg1 (A24b, A24b2)": {
+    "left": {
+     "region_mm3": 1.414,
+     "filled_pct": 41.9,
+     "share_of_injection_pct": 23.5
+    },
+    "right": {
+     "region_mm3": 1.396,
+     "filled_pct": 29.2,
+     "share_of_injection_pct": 16.2
+    },
+    "both": {
+     "region_mm3": 2.81,
+     "filled_pct": 35.6,
+     "share_of_injection_pct": 39.7
+    }
+   },
+   "Cg2 (A24a2)": {
+    "left": {
+     "region_mm3": 0.406,
+     "filled_pct": 37.8,
+     "share_of_injection_pct": 6.1
+    },
+    "right": {
+     "region_mm3": 0.4,
+     "filled_pct": 18.8,
+     "share_of_injection_pct": 3.0
+    },
+    "both": {
+     "region_mm3": 0.805,
+     "filled_pct": 28.4,
+     "share_of_injection_pct": 9.1
+    }
+   },
+   "A24b (Cg1)": {
+    "left": {
+     "region_mm3": 1.047,
+     "filled_pct": 42.9,
+     "share_of_injection_pct": 17.8
+    },
+    "right": {
+     "region_mm3": 1.033,
+     "filled_pct": 36.1,
+     "share_of_injection_pct": 14.8
+    },
+    "both": {
+     "region_mm3": 2.08,
+     "filled_pct": 39.5,
+     "share_of_injection_pct": 32.6
+    }
+   },
+   "A24b2 (Cg1)": {
+    "left": {
+     "region_mm3": 0.367,
+     "filled_pct": 39.0,
+     "share_of_injection_pct": 5.7
+    },
+    "right": {
+     "region_mm3": 0.363,
+     "filled_pct": 9.6,
+     "share_of_injection_pct": 1.4
+    },
+    "both": {
+     "region_mm3": 0.73,
+     "filled_pct": 24.3,
+     "share_of_injection_pct": 7.1
+    }
+   },
+   "A24a2 (Cg2)": {
+    "left": {
+     "region_mm3": 0.406,
+     "filled_pct": 37.8,
+     "share_of_injection_pct": 6.1
+    },
+    "right": {
+     "region_mm3": 0.4,
+     "filled_pct": 18.8,
+     "share_of_injection_pct": 3.0
+    },
+    "both": {
+     "region_mm3": 0.805,
+     "filled_pct": 28.4,
+     "share_of_injection_pct": 9.1
+    }
+   },
+   "A24a (atlas: IL)": {
+    "left": {
+     "region_mm3": 1.206,
+     "filled_pct": 34.4,
+     "share_of_injection_pct": 16.5
+    },
+    "right": {
+     "region_mm3": 1.188,
+     "filled_pct": 10.7,
+     "share_of_injection_pct": 5.1
+    },
+    "both": {
+     "region_mm3": 2.394,
+     "filled_pct": 22.6,
+     "share_of_injection_pct": 21.5
+    }
+   },
+   "A32 (PrL)": {
+    "left": {
+     "region_mm3": 0.989,
+     "filled_pct": 0.0,
+     "share_of_injection_pct": 0.0
+    },
+    "right": {
+     "region_mm3": 0.998,
+     "filled_pct": 0.0,
+     "share_of_injection_pct": 0.0
+    },
+    "both": {
+     "region_mm3": 1.987,
+     "filled_pct": 0.0,
+     "share_of_injection_pct": 0.0
+    }
+   },
+   "M2": {
+    "left": {
+     "region_mm3": 4.586,
+     "filled_pct": 8.7,
+     "share_of_injection_pct": 15.8
+    },
+    "right": {
+     "region_mm3": 4.567,
+     "filled_pct": 3.4,
+     "share_of_injection_pct": 6.2
+    },
+    "both": {
+     "region_mm3": 9.154,
+     "filled_pct": 6.1,
+     "share_of_injection_pct": 22.0
+    }
+   },
+   "A25 (DP)": {
+    "left": {
+     "region_mm3": 0.331,
+     "filled_pct": 1.4,
+     "share_of_injection_pct": 0.2
+    },
+    "right": {
+     "region_mm3": 0.338,
+     "filled_pct": 0.0,
+     "share_of_injection_pct": 0.0
+    },
+    "both": {
+     "region_mm3": 0.669,
+     "filled_pct": 0.7,
+     "share_of_injection_pct": 0.2
+    }
+   },
+   "target: Cg1 + Cg2": {
+    "left": {
+     "region_mm3": 1.82,
+     "filled_pct": 41.0,
+     "share_of_injection_pct": 29.6
+    },
+    "right": {
+     "region_mm3": 1.796,
+     "filled_pct": 26.9,
+     "share_of_injection_pct": 19.2
+    },
+    "both": {
+     "region_mm3": 3.616,
+     "filled_pct": 34.0,
+     "share_of_injection_pct": 48.8
+    }
+   }
+  }
+ },
+ "origin_um": [
+  -150.0,
+  0.0,
+  0.0
+ ],
+ "shape": [
+  417,
+  320,
+  456
+ ]
+}

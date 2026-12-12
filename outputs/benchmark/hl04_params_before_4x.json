@@ -1,0 +1,26 @@
+{
+ "objective1": {
+  "control_loop_kp": null,
+  "control_loop_ki": 250.0,
+  "magnification": 5.0,
+  "max_exposure": 600.0,
+  "signal_to_noise_ratio": 0.078125
+ },
+ "objective2": {
+  "control_loop_kp": null,
+  "control_loop_ki": null,
+  "magnification": 10.0,
+  "max_exposure": 600.0,
+  "signal_to_noise_ratio": 0.078125
+ },
+ "status": {
+  "in_focus": false,
+  "in_range": false
+ },
+ "laser_on": false,
+ "limits_um": [
+  23764.5,
+  24764.5
+ ],
+ "focus_um": 24314.4
+}

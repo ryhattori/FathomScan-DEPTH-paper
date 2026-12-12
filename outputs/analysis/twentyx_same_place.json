@@ -1,0 +1,13 @@
+{
+ "stage_um_20x": [
+  79746.13506794345,
+  66526.02236311018
+ ],
+ "ncc": 0.976818330635779,
+ "offset_from_slot3_guess_um": [
+  96.13506794345449,
+  -223.9776368898165
+ ],
+ "side_um": 300.0,
+ "scan": "D:\\FathomScan-data\\obj20x_campaign2\\fathomscan_runs\\s8_patch20x\\scans\\scan_20261008_004106\\area1"
+}

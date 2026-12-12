@@ -1,0 +1,38 @@
+augmentation,applied_to,probability,range,notes
+batch mix,both,real share per sample 0.25 (binomial per batch),24 canvases per batch: Binomial(24; 0.25) Allen + the rest synthetic,--p-allen 0.25 --bs 24; train_stage_a.py@206b628:246
+Allen oversampling: frontal sections,real,0.30 of Allen draws,sections with AP < 3.5 mm,--allen-front-p 0.3; train_stage_a.py:401 417-419 (HEAD; same logic at 206b628)
+Allen oversampling: bulb-rich sections,real,0.15 of Allen draws,sections with AP < 2.0 mm,--allen-bulb-p 0.15; train_stage_a.py:402 420-422
+Allen label cleaning,real,1,cells labelled outside the brain and > 3 cells (300 um) from in-brain cells -> background; a section dropped if > 25 % of its labelled cells lie outside the brain or < 100 labelled cells remain,--clean-allen 0.25; allen_clean.py:20-45. A data step not an augmentation
+real-data damage augmentation (as a whole),real,0.7,the parts below; labels follow every move exactly (backward maps); otherwise the canvas is left as it is,--real-aug --real-aug-p 0.7; real_aug.py@206b628:86-210; needs >= 2000 tissue px
+  split into pieces,real,0.45 (of augmented),kind: midline 0.30 / olfactory 0.35 / cortex cap 0.20 / random straight line 0.15,--real-aug-bulb sets these kinds (overrides --real-aug-frontal); train_stage_a.py@206b628:229-231; real_aug.py@206b628:30-31 244-307. A kind that cannot be made falls back: cortex -> midline; olfactory -> midline; midline -> line; line -> no split
+  cortex cap also split left / right,real,0.5,-,real_aug.py@206b628:32 266-267
+  olfactory split: frontal rest in left / right halves,real,0.6,-,real_aug.py@206b628:33 277-279
+  olfactory split: only the bulb(s) on the slide,real,0.3,-,p_lone_bulb 0.3 (--real-aug-bulb); real_aug.py@206b628:280-281
+  olfactory split: left / right bulbs apart,real,0.85,-,real_aug.py@206b628:36 282-283
+  a bulb broken across (one side of a line),real,0.3,line offset U(-0.3; 0.3) x sqrt(bulb area); kept only if >= 40 % remains,p_partial_bulb 0.3; real_aug.py@206b628:285-292
+  random-line split,real,(kind 0.15),line through the tissue centroid at U(0; 360) deg; offset U(-0.15; 0.15) x sqrt(tissue px); each side >= 12 % of the tissue,real_aug.py@206b628:300-306 255-256
+  pieces opened (no slivers),real,1 (split sections),morphological opening radius 3 px (75 um); pieces < 300 px dropped,real_aug.py@206b628:103-111
+  piece rotation,real,1 (split sections),U(-180; 180) with p 0.3 else N(0; 20) deg,real_aug.py@206b628:114
+  piece face down (mirrored),real,0.4,each piece on its own; target ML reflected (face-up reading),real_aug.py@206b628:37 115 202-203
+  pieces moved apart,real,1 (split sections),away from the centre U(8; 50) px + N(0; 8) px (0.2-1.25 mm),real_aug.py@206b628:118
+  pieces never overlap,real,1,a piece within 6 px (150 um) of one placed is pushed out in 12-px steps (up to 12 tries) or left off the slide,real_aug.py@206b628:163-175
+  some pieces lost,real,0.2,keep 1 to n-1 of n pieces,real_aug.py@206b628:38 127-129
+  touching / flattened pieces,real,0,off in this run,--real-aug-touch 0 --real-aug-flatten 0
+  rotation of the whole mount,real,1,U(-180; 180) with p 0.6 else N(0; 10) deg,real_aug.py@206b628:43-44 133
+  smooth warp of the whole mount,real,1,amplitude 0-8 px (0-200 um; u^1.5) with 3-6 control points,real_aug.py@206b628:45 135-137
+  holes,real,0.3,1-3 holes (smooth field 8-19 points above U(2.0; 2.8)),real_aug.py@206b628:46 313-316
+  tears,real,0.3,1-2 tears (|field - U(-0.5; 0.5)| < U(0.02; 0.06)),real_aug.py@206b628:47 317-320
+  tissue lost from the edge,real,0.4,depth U(4; 20) px (100-500 um),real_aug.py@206b628:48-49 321-326; specks left are removed (< max(40 px; 2 % of the largest island))
+  debris specks,real,0.5,1-4 specks; radius U(0.7; 3) px (85 %) else U(6; 15); amplitude U(0.5; 1.2) or U(0.1; 0.4); 60 % near tissue,real_aug.py@206b628:50 185-186 401-414
+  edge-contrast band (the 'rim' in curve_d3t_rim),real,0.4,one band inside the tissue edge 2-7 px wide (50-175 um): darker x U(0.35; 0.8) with p 0.6 else brighter x U(1.3; 2.0),--real-aug-lab 0.4 --real-aug-lab-kinds rim; real_aug.py@206b628:51-53 187-188 358-359 394-398. An input augmentation: labels unchanged; not a loss weight. Not only bright (60 % dim)
+quarter turn,both,1 per batch,k x 90 deg with k uniform 0-3 (one k for the whole batch),exact on image and targets; train_stage_a.py:61 64-67
+mirror,both,0.5 per batch,left-right flip of the whole batch; target ML reflected about 5700 um (face-up reading),train_stage_a.py:62 68-69
+scale,both,0.5 per canvas,log-uniform x / / 1.25 (0.8-1.25) about the canvas centre,train_stage_a.py:51 71-72
+shift,both,1 per canvas,whole cells: -16 to +16 cells per axis (x 4 px = up to +-64 px = +-1.6 mm),train_stage_a.py:73; coordinate targets resampled bilinearly; cells not fully inside valid labels become unlabelled
+gamma,both,1 per canvas,x^g with g log-uniform in 1/1.7-1.7,train_stage_a.py:87-88
+contrast and offset,both,1 per canvas,x U(0.7; 1.3) + U(-0.025; 0.025),train_stage_a.py:89
+blur,both,0.3 per canvas,3 x 3 box filter (75 um),train_stage_a.py:90-93
+noise,both,1 per canvas,Gaussian with sigma U(0; 0.06) (image in 0-1),train_stage_a.py:94
+inversion,both,0.15 per canvas,x -> 1 - x (bright-field-like),train_stage_a.py:51 95-96
+input normalisation,both,1,clip to 0-1 then (x - 0.25) / 0.25,train_stage_a.py:97-98
+synthetic rendering,synthetic,(see synth_section_params.csv),contrast curve; rim; dim interior; vignetting; illumination; specks; fibres; bubbles; blur; noise; damage; pieces,made once into the cache (synth_v2; preset v2) - not redrawn during training

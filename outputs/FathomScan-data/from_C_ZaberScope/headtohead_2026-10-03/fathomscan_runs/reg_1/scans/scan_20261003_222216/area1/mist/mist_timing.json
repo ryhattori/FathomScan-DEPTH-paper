@@ -1,0 +1,14 @@
+{
+ "tool": "MIST",
+ "register_wall_s": 16.807096100004856,
+ "register_ms_inside": null,
+ "positions": "C:\\Users\\USER\\Documents\\ZaberScope\\headtohead_2026-10-03\\fathomscan_runs\\reg_1\\scans\\scan_20261003_222216\\area1\\mist\\img-global-positions-0.txt",
+ "fused_wall_s": 52.53380720000132,
+ "fused_ms_inside": null,
+ "fused_bytes": 912269765,
+ "assemble_473_wall_s": 50.08434080000734,
+ "assemble_473_bytes": 912269765,
+ "assemble_568_wall_s": 50.52047600000515,
+ "assemble_568_bytes": 912269765,
+ "three_channel_wall_s": 153.1386240000138
+}

@@ -1,0 +1,11 @@
+rank,selection,series_id,section_id,err_depth_0_5_0,err_full_pipeline,snapped,landmarks,turned_over,mirrored,pieces,check_um,check_share
+1,typical,Calb1,0041_71661825,126.1,143.7,True,156,False,False,1,0.0,1.0
+2,typical,CamKII,CamKII_317_8_tTA_lacZ_Xgal_s327,229.4,245.1,True,520,False,False,1,0.0,1.0
+3,typical,GLT1a,641_2002_2568_NM01_s034_10x_A,136.0,114.7,True,285,False,False,1,0.0,1.0
+4,typical,Myelin,641_2002_2565_NM01_s007_10x_M,142.5,137.0,True,101,False,False,1,0.0,1.0
+5,typical,PcP2,1261_PcP2_tTA_lacZ_Xgal_NR_s134,248.2,214.4,True,166,False,False,1,0.0,1.0
+6,typical,Pitx3,6517_Pitx3_tTA_lacZ_Xgal_s071,193.7,209.8,True,163,False,False,1,0.0,1.0
+7,typical,bAmyloid,761_3165_4806_tg2576_m287_4G8_s135,118.1,141.5,True,155,False,False,1,0.0,1.0
+8,best_p02,bAmyloid,761_3165_4806_tg2576_m287_4G8_s059,68.6,59.8,True,124,False,False,1,0.0,1.0
+9,best_p05,Calb1,0181_71662471,82.4,100.6,True,207,False,False,1,0.0,1.0
+10,best_p08,GLT1a,641_2002_2568_NM01_s109_10x_A,92.9,111.9,True,220,False,False,1,0.0,1.0

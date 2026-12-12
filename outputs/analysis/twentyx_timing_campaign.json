@@ -1,0 +1,164 @@
+{
+ "scans": [
+  {
+   "what": "1 field",
+   "fields": 1,
+   "area_mm2": 0.36,
+   "seconds": [
+    6,
+    6
+   ],
+   "finish_s": [
+    2,
+    2
+   ],
+   "fitted": true
+  },
+  {
+   "what": "4 fields",
+   "fields": 4,
+   "area_mm2": 1.24,
+   "seconds": [
+    9,
+    9
+   ],
+   "finish_s": [
+    3,
+    3
+   ],
+   "fitted": true
+  },
+  {
+   "what": "12 fields",
+   "fields": 12,
+   "area_mm2": 3.57,
+   "seconds": [
+    16,
+    16
+   ],
+   "finish_s": [
+    4,
+    4
+   ],
+   "fitted": true
+  },
+  {
+   "what": "30 fields",
+   "fields": 30,
+   "area_mm2": 8.74,
+   "seconds": [
+    38,
+    32
+   ],
+   "finish_s": [
+    12,
+    6
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 11",
+   "fields": 189,
+   "area_mm2": 57.1,
+   "seconds": [
+    172,
+    173,
+    173
+   ],
+   "finish_s": [
+    5,
+    7,
+    9
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 9",
+   "fields": 198,
+   "area_mm2": 60.42,
+   "seconds": [
+    175,
+    185,
+    186
+   ],
+   "finish_s": [
+    5,
+    8,
+    8
+   ],
+   "fitted": true
+  },
+  {
+   "what": "section 5",
+   "fields": 200,
+   "area_mm2": 63.09,
+   "seconds": [
+    185,
+    199,
+    192
+   ],
+   "finish_s": [
+    5,
+    9,
+    8
+   ],
+   "fitted": true
+  },
+  {
+   "what": "sections 9, 10",
+   "fields": 450,
+   "area_mm2": 138.24,
+   "seconds": [
+    430
+   ],
+   "finish_s": [
+    10
+   ],
+   "fitted": false
+  },
+  {
+   "what": "sections 1, 5, 9",
+   "fields": 726,
+   "area_mm2": 228.98,
+   "seconds": [
+    1074
+   ],
+   "finish_s": [
+    324
+   ],
+   "fitted": false
+  },
+  {
+   "what": "sections 5, 6, 9, 10",
+   "fields": 1034,
+   "area_mm2": 315.84,
+   "seconds": [
+    1113
+   ],
+   "finish_s": [
+    74
+   ],
+   "fitted": false
+  }
+ ],
+ "note": "20x/0.75, FathomScan with the 20x calibration and flats; Start to stitched images, 3 channels",
+ "fit_fields": {
+  "intercept_s": 5.737788573029156,
+  "s_per_field": 0.9026725575517541,
+  "scans": 17,
+  "max_fields": 200,
+  "rms_s": 4.5961832605686
+ },
+ "fit_area": {
+  "intercept_s": 6.191201772981247,
+  "s_per_mm2": 2.925918669111418,
+  "rms_s": 3.63956385035862
+ },
+ "slide_9_sections": {
+  "fields": 2277,
+  "area_mm2": 710.48,
+  "seconds": 2366,
+  "finish_s": 32,
+  "predicted_from_fit_s": 2061.1232021183737
+ }
+}

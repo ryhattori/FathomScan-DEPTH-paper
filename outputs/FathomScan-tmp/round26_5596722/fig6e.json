@@ -1,0 +1,5312 @@
+{
+ "method": "Fig. 6e data, 12 Nov brain (AAV-tdTomato into ACC): tdTomato signal per area and hemisphere, and along AP in the\ninjected areas. Signal = red (each slide's glass off) over its section's unlabelled tissue (the area-weighted median\nred of the section's regions) - 1: 0 is background, 1 twice it. DAPI finds the tissue and places the sections; red\nis not divided by it (sections' DAPI varied 4-fold, their background red 1.6-fold, the two not together - r -0.2 to\n-0.5 within slides). Each area's value: the area-weighted median over its sections (one bright speck in one\nsection - slide 3, section 55, V1M - carries none). Writes fig6e.json.",
+ "base": {
+  "1/28": 1147.0655978934324,
+  "3/53": 1110.6542114732463,
+  "3/59": 953.1790867697537,
+  "1/31": 1231.4420173603726,
+  "4/64": 1375.045779623345,
+  "2/36": 1184.6439055341543,
+  "1/34": 1295.7427667019915,
+  "2/42": 1185.3662899141366,
+  "3/62": 1529.2094638066778,
+  "2/39": 1195.2739252397982,
+  "2/45": 1208.7850657971521,
+  "2/48": 1075.4680779378884,
+  "1/6": 959.2732042511823,
+  "1/3": 1116.2233762588376,
+  "1/9": 1125.741684464584,
+  "1/12": 1100.578087923922,
+  "1/18": 887.7452289820037,
+  "1/15": 786.1927018543397,
+  "1/21": 1048.3510657501538,
+  "3/52": 1047.2553622767564,
+  "1/24": 1139.2415003488313,
+  "1/30": 1186.772363145837,
+  "3/55": 926.7669089326771,
+  "1/27": 1149.189235257146,
+  "1/33": 1227.8330610234511,
+  "3/61": 1153.0249454049454,
+  "3/58": 1451.2670188450002,
+  "2/38": 1128.0879865905958,
+  "4/63": 1446.7106243407175,
+  "2/41": 1256.8380178706486,
+  "2/47": 1142.981811901993,
+  "2/44": 1202.7573122010542,
+  "2/50": 1099.3277384574783,
+  "1/2": 883.8515838000455,
+  "1/5": 929.0587802437021,
+  "1/11": 1089.6271814360173,
+  "1/8": 985.0776632808129,
+  "1/14": 1153.336562234037,
+  "1/20": 1020.1035342889263,
+  "1/17": 806.7857891607202,
+  "1/23": 1110.8316169040045,
+  "3/56": 876.488194258033,
+  "3/54": 1565.663988524827,
+  "1/26": 1120.5604403935401,
+  "1/32": 1263.9020216242525,
+  "3/51": 1025.483334635074,
+  "3/57": 1093.698380009286,
+  "1/29": 1218.3590327172878,
+  "1/35": 1265.6860082943765,
+  "2/37": 1081.8185819581076,
+  "3/60": 1015.103448977469,
+  "2/40": 1205.1213938159765,
+  "4/65": 1303.8564143900696,
+  "2/43": 1193.1767787605286,
+  "2/49": 1058.671614361395,
+  "2/46": 1207.3868564520644,
+  "1/1": 834.9892755764106,
+  "1/4": 949.4915770536663,
+  "1/7": 1058.9723163598333,
+  "1/13": 889.1618275984918,
+  "1/10": 1102.1794289499974,
+  "1/16": 863.5304206298315,
+  "1/19": 878.6971814033325,
+  "1/25": 1109.4672405057715,
+  "1/22": 1079.1764440156805
+ },
+ "areas": {
+  "A24a2 (Cg2)": {
+   "left": {
+    "mm2": 1.591,
+    "sections": 5,
+    "signal": 6.237
+   },
+   "right": {
+    "mm2": 1.536,
+    "sections": 5,
+    "signal": 1.819
+   },
+   "name": "Cingulate cortex, area 24a2, layer6b",
+   "major": "Isocortex"
+  },
+  "A24a (IL)": {
+   "left": {
+    "mm2": 4.343,
+    "sections": 12,
+    "signal": 4.851
+   },
+   "right": {
+    "mm2": 4.26,
+    "sections": 12,
+    "signal": 1.985
+   },
+   "name": "Cingulate cortex, area 24a (infralimbic)",
+   "major": "Isocortex"
+  },
+  "A24b (Cg1)": {
+   "left": {
+    "mm2": 4.109,
+    "sections": 11,
+    "signal": 4.304
+   },
+   "right": {
+    "mm2": 3.886,
+    "sections": 11,
+    "signal": 2.128
+   },
+   "name": "Cingulate cortex, area 24b, layer6b",
+   "major": "Isocortex"
+  },
+  "A24b2 (Cg1)": {
+   "left": {
+    "mm2": 1.619,
+    "sections": 5,
+    "signal": 3.28
+   },
+   "right": {
+    "mm2": 1.551,
+    "sections": 5,
+    "signal": 1.729
+   },
+   "name": "Cingulate cortex, area 24b2, layer5",
+   "major": "Isocortex"
+  },
+  "A25 (DP)": {
+   "left": {
+    "mm2": 1.313,
+    "sections": 5,
+    "signal": -0.093
+   },
+   "right": {
+    "mm2": 1.276,
+    "sections": 5,
+    "signal": 1.165
+   },
+   "name": "Cingulate cortex, area 25 (dorsal peduncular cortex), layer5",
+   "major": "OLF"
+  },
+  "CPi, dm, dl": {
+   "right": {
+    "mm2": 1.742,
+    "sections": 7,
+    "signal": 0.409
+   },
+   "left": {
+    "mm2": 1.56,
+    "sections": 6,
+    "signal": 0.696
+   },
+   "name": "Caudoputamen- intermediate, dorsomedial, dorsolateral",
+   "major": "STR"
+  },
+  "CL": {
+   "left": {
+    "mm2": 0.69,
+    "sections": 8,
+    "signal": 0.638
+   },
+   "right": {
+    "mm2": 0.63,
+    "sections": 8,
+    "signal": 0.451
+   },
+   "name": "Centrolateral thalamic nucleus",
+   "major": "TH"
+  },
+  "CPi, dm, dt": {
+   "right": {
+    "mm2": 1.079,
+    "sections": 7,
+    "signal": 0.272
+   },
+   "left": {
+    "mm2": 0.93,
+    "sections": 6,
+    "signal": 0.628
+   },
+   "name": "Caudoputamen- intermediate, dorsomedial, dorsal tip ",
+   "major": "STR"
+  },
+  "CPi, dm, cd": {
+   "right": {
+    "mm2": 1.743,
+    "sections": 7,
+    "signal": 0.401
+   },
+   "left": {
+    "mm2": 1.436,
+    "sections": 6,
+    "signal": 0.613
+   },
+   "name": "Caudoputamen- intermediate, dorsomedial, central dorsal",
+   "major": "STR"
+  },
+  "CPr, m": {
+   "left": {
+    "mm2": 0.846,
+    "sections": 4,
+    "signal": 0.612
+   },
+   "right": {
+    "mm2": 0.513,
+    "sections": 4,
+    "signal": 0.121
+   },
+   "name": "Caudoputamen- rostral, medial",
+   "major": "STR"
+  },
+  "STh": {
+   "left": {
+    "mm2": 0.607,
+    "sections": 5,
+    "signal": 0.557
+   },
+   "right": {
+    "mm2": 0.621,
+    "sections": 5,
+    "signal": 0.307
+   },
+   "name": "Subthalamic nucleus",
+   "major": "HY"
+  },
+  "MS": {
+   "left": {
+    "mm2": 0.541,
+    "sections": 6,
+    "signal": 0.344
+   },
+   "right": {
+    "mm2": 0.53,
+    "sections": 6,
+    "signal": 0.532
+   },
+   "name": "Medial septal nucleus",
+   "major": "PAL"
+  },
+  "RMC": {
+   "left": {
+    "mm2": 0.762,
+    "sections": 5,
+    "signal": 0.507
+   },
+   "right": {
+    "mm2": 0.839,
+    "sections": 5,
+    "signal": 0.417
+   },
+   "name": "Red nucleus, magnocellular part",
+   "major": "MB"
+  },
+  "LPMR": {
+   "left": {
+    "mm2": 0.949,
+    "sections": 8,
+    "signal": 0.463
+   },
+   "right": {
+    "mm2": 1.021,
+    "sections": 8,
+    "signal": 0.411
+   },
+   "name": "Lateral posterior thalamic nucleus, mediorostral part",
+   "major": "TH"
+  },
+  "A29c (RSGc)": {
+   "left": {
+    "mm2": 5.769,
+    "sections": 14,
+    "signal": 0.457
+   },
+   "right": {
+    "mm2": 6.073,
+    "sections": 14,
+    "signal": 0.3
+   },
+   "name": "Cingulate cortex, area 29c (Retrosplenial granular cortex c), layer5",
+   "major": "Isocortex"
+  },
+  "ZIV": {
+   "left": {
+    "mm2": 1.525,
+    "sections": 8,
+    "signal": 0.449
+   },
+   "right": {
+    "mm2": 1.589,
+    "sections": 8,
+    "signal": 0.424
+   },
+   "name": "Zona incerta, ventral part",
+   "major": "HY"
+  },
+  "ZID": {
+   "left": {
+    "mm2": 1.492,
+    "sections": 8,
+    "signal": 0.435
+   },
+   "right": {
+    "mm2": 1.633,
+    "sections": 8,
+    "signal": 0.338
+   },
+   "name": "Zona incerta, dosal part",
+   "major": "HY"
+  },
+  "VDB": {
+   "left": {
+    "mm2": 0.481,
+    "sections": 5,
+    "signal": 0.411
+   },
+   "right": {
+    "mm2": 0.494,
+    "sections": 5,
+    "signal": 0.317
+   },
+   "name": "Nucleus of the vertical limb of the diagonal band",
+   "major": "PAL"
+  },
+  "PaR": {
+   "left": {
+    "mm2": 0.426,
+    "sections": 3,
+    "signal": 0.406
+   },
+   "right": {
+    "mm2": 0.493,
+    "sections": 3,
+    "signal": 0.264
+   },
+   "name": "Pararubral nucleus",
+   "major": "MB"
+  },
+  "APTV": {
+   "left": {
+    "mm2": 0.576,
+    "sections": 2,
+    "signal": 0.405
+   },
+   "right": {
+    "mm2": 0.607,
+    "sections": 2,
+    "signal": 0.348
+   },
+   "name": "Anterior pretectal nucleus, ventral part",
+   "major": "MB"
+  },
+  "CPr, imd": {
+   "left": {
+    "mm2": 1.509,
+    "sections": 4,
+    "signal": 0.396
+   },
+   "right": {
+    "mm2": 1.099,
+    "sections": 4,
+    "signal": 0.188
+   },
+   "name": "Caudoputamen- rostral, intermediate, dorsal",
+   "major": "STR"
+  },
+  "ZI": {
+   "left": {
+    "mm2": 0.48,
+    "sections": 3,
+    "signal": 0.392
+   },
+   "right": {
+    "mm2": 0.595,
+    "sections": 3,
+    "signal": 0.101
+   },
+   "name": "Zona incerta",
+   "major": "HY"
+  },
+  "PaF": {
+   "left": {
+    "mm2": 1.231,
+    "sections": 4,
+    "signal": 0.391
+   },
+   "right": {
+    "mm2": 1.519,
+    "sections": 4,
+    "signal": 0.254
+   },
+   "name": "Parafascicular thalamic nucleus",
+   "major": "TH"
+  },
+  "gcc": {
+   "left": {
+    "mm2": 1.075,
+    "sections": 3,
+    "signal": 0.39
+   },
+   "right": {
+    "mm2": 0.973,
+    "sections": 3,
+    "signal": 0.117
+   },
+   "name": "genu of the corpus callosum",
+   "major": "other"
+  },
+  "VL": {
+   "left": {
+    "mm2": 2.68,
+    "sections": 6,
+    "signal": 0.386
+   },
+   "right": {
+    "mm2": 2.534,
+    "sections": 5,
+    "signal": 0.206
+   },
+   "name": "Ventrolateral thalamic nucleus",
+   "major": "TH"
+  },
+  "MnR": {
+   "left": {
+    "mm2": 0.756,
+    "sections": 6,
+    "signal": 0.379
+   },
+   "right": {
+    "mm2": 0.684,
+    "sections": 6,
+    "signal": 0.31
+   },
+   "name": "Median raph\u00c8 nucleus",
+   "major": "P"
+  },
+  "RPC": {
+   "left": {
+    "mm2": 0.695,
+    "sections": 4,
+    "signal": 0.354
+   },
+   "right": {
+    "mm2": 0.736,
+    "sections": 4,
+    "signal": 0.317
+   },
+   "name": "Red nucleus, parvicellular part",
+   "major": "MB"
+  },
+  "cc": {
+   "left": {
+    "mm2": 3.321,
+    "sections": 20,
+    "signal": 0.352
+   },
+   "right": {
+    "mm2": 3.48,
+    "sections": 20,
+    "signal": 0.072
+   },
+   "name": "corpus callosum",
+   "major": "other"
+  },
+  "LHb": {
+   "left": {
+    "mm2": 0.422,
+    "sections": 7,
+    "signal": 0.339
+   },
+   "right": {
+    "mm2": 0.426,
+    "sections": 7,
+    "signal": 0.344
+   },
+   "name": "Lateral habenular nucleus",
+   "major": "TH"
+  },
+  "APT": {
+   "left": {
+    "mm2": 0.543,
+    "sections": 2,
+    "signal": 0.326
+   },
+   "right": {
+    "mm2": 0.532,
+    "sections": 2,
+    "signal": 0.342
+   },
+   "name": "Anterior pretectal nucleus",
+   "major": "MB"
+  },
+  "p1PAG": {
+   "left": {
+    "mm2": 0.901,
+    "sections": 2,
+    "signal": 0.341
+   },
+   "right": {
+    "mm2": 1.402,
+    "sections": 2,
+    "signal": 0.217
+   },
+   "name": "prosomere 1 periaqueductal gray",
+   "major": "MB"
+  },
+  "F": {
+   "left": {
+    "mm2": 0.438,
+    "sections": 3,
+    "signal": 0.338
+   },
+   "right": {
+    "mm2": 0.439,
+    "sections": 3,
+    "signal": 0.246
+   },
+   "name": "Nucleus of the fields of Forel",
+   "major": "HY"
+  },
+  "MDL": {
+   "left": {
+    "mm2": 0.803,
+    "sections": 7,
+    "signal": 0.336
+   },
+   "right": {
+    "mm2": 0.749,
+    "sections": 7,
+    "signal": 0.303
+   },
+   "name": "Mediodorsal thalamic nucleus, lateral part ",
+   "major": "TH"
+  },
+  "DLG": {
+   "left": {
+    "mm2": 1.637,
+    "sections": 9,
+    "signal": 0.263
+   },
+   "right": {
+    "mm2": 1.736,
+    "sections": 9,
+    "signal": 0.333
+   },
+   "name": "Dorsal lateral geniculate nucleus",
+   "major": "TH"
+  },
+  "ts": {
+   "left": {
+    "mm2": 0.717,
+    "sections": 6,
+    "signal": 0.333
+   },
+   "right": {
+    "mm2": 0.778,
+    "sections": 6,
+    "signal": 0.056
+   },
+   "name": "tectospinal tract",
+   "major": "other"
+  },
+  "LPLR": {
+   "right": {
+    "mm2": 0.903,
+    "sections": 7,
+    "signal": 0.245
+   },
+   "left": {
+    "mm2": 0.636,
+    "sections": 6,
+    "signal": 0.327
+   },
+   "name": "Lateral posterior thalamic nucleus, laterorostral part",
+   "major": "TH"
+  },
+  "PMnR": {
+   "left": {
+    "mm2": 1.498,
+    "sections": 6,
+    "signal": 0.314
+   },
+   "right": {
+    "mm2": 1.495,
+    "sections": 6,
+    "signal": 0.189
+   },
+   "name": "Paramedian raph\u00c8 nucleus",
+   "major": "P"
+  },
+  "HDB": {
+   "left": {
+    "mm2": 1.645,
+    "sections": 8,
+    "signal": 0.11
+   },
+   "right": {
+    "mm2": 1.415,
+    "sections": 8,
+    "signal": 0.313
+   },
+   "name": "Nucleus of the horizontal limb of the diagonal band",
+   "major": "PAL"
+  },
+  "InWh": {
+   "left": {
+    "mm2": 5.13,
+    "sections": 12,
+    "signal": 0.31
+   },
+   "right": {
+    "mm2": 5.415,
+    "sections": 12,
+    "signal": 0.192
+   },
+   "name": "Intermediate white layer of the superior colliculus",
+   "major": "MB"
+  },
+  "mt": {
+   "left": {
+    "mm2": 0.428,
+    "sections": 11,
+    "signal": 0.303
+   },
+   "right": {
+    "mm2": 0.448,
+    "sections": 11,
+    "signal": 0.26
+   },
+   "name": "mammilothalmic tract",
+   "major": "other"
+  },
+  "VPM": {
+   "left": {
+    "mm2": 2.581,
+    "sections": 8,
+    "signal": 0.302
+   },
+   "right": {
+    "mm2": 2.791,
+    "sections": 8,
+    "signal": 0.27
+   },
+   "name": "Ventral posteromedial thalamic nucleus",
+   "major": "TH"
+  },
+  "DpG": {
+   "left": {
+    "mm2": 3.548,
+    "sections": 11,
+    "signal": 0.301
+   },
+   "right": {
+    "mm2": 3.756,
+    "sections": 11,
+    "signal": 0.113
+   },
+   "name": "Deep gray layer of the superior colliculus",
+   "major": "MB"
+  },
+  "EP": {
+   "left": {
+    "mm2": 0.506,
+    "sections": 4,
+    "signal": 0.288
+   },
+   "right": {
+    "mm2": 0.483,
+    "sections": 4,
+    "signal": -0.014
+   },
+   "name": "Entopeduncular nucleus",
+   "major": "PAL"
+  },
+  "ml": {
+   "left": {
+    "mm2": 2.705,
+    "sections": 19,
+    "signal": 0.287
+   },
+   "right": {
+    "mm2": 3.15,
+    "sections": 19,
+    "signal": 0.129
+   },
+   "name": "medial lemniscus",
+   "major": "other"
+  },
+  "A30 (RSD)": {
+   "left": {
+    "mm2": 6.159,
+    "sections": 25,
+    "signal": 0.286
+   },
+   "right": {
+    "mm2": 6.221,
+    "sections": 24,
+    "signal": 0.068
+   },
+   "name": "Cingulate cortex, area 30 (Retrosplenial dysgranular cortex), layer1",
+   "major": "Isocortex"
+  },
+  "PaS3": {
+   "left": {
+    "mm2": 0.573,
+    "sections": 4,
+    "signal": 0.284
+   },
+   "right": {
+    "mm2": 0.495,
+    "sections": 3,
+    "signal": -0.105
+   },
+   "name": "Parasubiculum",
+   "major": "HPF"
+  },
+  "PR": {
+   "left": {
+    "mm2": 0.795,
+    "sections": 4,
+    "signal": 0.281
+   },
+   "right": {
+    "mm2": 0.81,
+    "sections": 4,
+    "signal": 0.153
+   },
+   "name": "Prerubral field",
+   "major": "MB"
+  },
+  "VM": {
+   "left": {
+    "mm2": 2.12,
+    "sections": 9,
+    "signal": 0.276
+   },
+   "right": {
+    "mm2": 2.29,
+    "sections": 9,
+    "signal": 0.202
+   },
+   "name": "Ventromedial thalamic nucleus",
+   "major": "TH"
+  },
+  "PrGMC": {
+   "left": {
+    "mm2": 0.548,
+    "sections": 6,
+    "signal": 0.276
+   },
+   "right": {
+    "mm2": 0.545,
+    "sections": 5,
+    "signal": 0.23
+   },
+   "name": "Pregeniculate nucleus, magnocellular part",
+   "major": "TH"
+  },
+  "MO": {
+   "left": {
+    "mm2": 1.785,
+    "sections": 8,
+    "signal": 0.271
+   },
+   "right": {
+    "mm2": 1.741,
+    "sections": 8,
+    "signal": -0.047
+   },
+   "name": "Medial orbital cortex, layer6a",
+   "major": "Isocortex"
+  },
+  "Post1": {
+   "left": {
+    "mm2": 0.661,
+    "sections": 8,
+    "signal": 0.27
+   },
+   "right": {
+    "mm2": 0.608,
+    "sections": 8,
+    "signal": -0.175
+   },
+   "name": "Postsubiculum",
+   "major": "HPF"
+  },
+  "RtTg": {
+   "left": {
+    "mm2": 0.735,
+    "sections": 7,
+    "signal": 0.239
+   },
+   "right": {
+    "mm2": 0.762,
+    "sections": 7,
+    "signal": 0.261
+   },
+   "name": "Reticulotegmental nucleus of the pons",
+   "major": "P"
+  },
+  "AM": {
+   "left": {
+    "mm2": 0.93,
+    "sections": 5,
+    "signal": 0.206
+   },
+   "right": {
+    "mm2": 0.916,
+    "sections": 5,
+    "signal": 0.259
+   },
+   "name": "Anteromedial thalamic nucleus",
+   "major": "TH"
+  },
+  "p1Rt": {
+   "left": {
+    "mm2": 4.844,
+    "sections": 5,
+    "signal": 0.257
+   },
+   "right": {
+    "mm2": 4.741,
+    "sections": 5,
+    "signal": 0.246
+   },
+   "name": "prosomere 1 reticular formation",
+   "major": "MB"
+  },
+  "PnO": {
+   "left": {
+    "mm2": 7.113,
+    "sections": 5,
+    "signal": 0.251
+   },
+   "right": {
+    "mm2": 7.417,
+    "sections": 5,
+    "signal": 0.004
+   },
+   "name": "Pontine reticular nucleus, oral part",
+   "major": "P"
+  },
+  "LDDM": {
+   "left": {
+    "mm2": 0.708,
+    "sections": 4,
+    "signal": 0.25
+   },
+   "right": {
+    "mm2": 0.69,
+    "sections": 4,
+    "signal": 0.173
+   },
+   "name": "Laterodorsal thalamic nucleus, dorsomedial part",
+   "major": "TH"
+  },
+  "SNCD": {
+   "left": {
+    "mm2": 0.748,
+    "sections": 6,
+    "signal": 0.246
+   },
+   "right": {
+    "mm2": 0.744,
+    "sections": 6,
+    "signal": 0.166
+   },
+   "name": "Substantia nigra, compact part, dorsal tier",
+   "major": "MB"
+  },
+  "RRF": {
+   "left": {
+    "mm2": 0.48,
+    "sections": 6,
+    "signal": 0.245
+   },
+   "right": {
+    "mm2": 0.532,
+    "sections": 6,
+    "signal": -0.034
+   },
+   "name": "Retrorubral field",
+   "major": "MB"
+  },
+  "A29a (RSGa)": {
+   "left": {
+    "mm2": 1.238,
+    "sections": 7,
+    "signal": 0.238
+   },
+   "right": {
+    "mm2": 1.434,
+    "sections": 7,
+    "signal": 0.044
+   },
+   "name": "Cingulate cortex, area 29a (Retrosplenial granular cortex a), layer6b",
+   "major": "Isocortex"
+  },
+  "PHnv": {
+   "left": {
+    "mm2": 0.538,
+    "sections": 3,
+    "signal": 0.235
+   },
+   "right": {
+    "mm2": 0.573,
+    "sections": 3,
+    "signal": 0.164
+   },
+   "name": "Posterior hypothalamic nucleus, ventral part",
+   "major": "HY"
+  },
+  "mRt": {
+   "left": {
+    "mm2": 5.676,
+    "sections": 6,
+    "signal": 0.206
+   },
+   "right": {
+    "mm2": 6.528,
+    "sections": 7,
+    "signal": 0.235
+   },
+   "name": "Mesencephalic reticular formation",
+   "major": "MB"
+  },
+  "VPPC": {
+   "left": {
+    "mm2": 0.548,
+    "sections": 4,
+    "signal": 0.233
+   },
+   "right": {
+    "mm2": 0.608,
+    "sections": 4,
+    "signal": 0.198
+   },
+   "name": "Ventral posterior nucleus of the thalamus, parvicellular",
+   "major": "TH"
+  },
+  "VPMv": {
+   "left": {
+    "mm2": 0.646,
+    "sections": 2,
+    "signal": 0.22
+   },
+   "right": {
+    "mm2": 0.765,
+    "sections": 2,
+    "signal": 0.232
+   },
+   "name": "Ventral posteromedial nucleus of the thalamus, ventral part",
+   "major": "TH"
+  },
+  "Gl": {
+   "left": {
+    "mm2": 5.249,
+    "sections": 10,
+    "signal": 0.231
+   },
+   "right": {
+    "mm2": 5.185,
+    "sections": 10,
+    "signal": 0.065
+   },
+   "name": "Glomerular",
+   "major": "OLF"
+  },
+  "PnC": {
+   "left": {
+    "mm2": 2.085,
+    "sections": 2,
+    "signal": 0.202
+   },
+   "right": {
+    "mm2": 2.126,
+    "sections": 2,
+    "signal": 0.23
+   },
+   "name": "Pontine reticular nucleus, caudal part",
+   "major": "P"
+  },
+  "LDVL": {
+   "left": {
+    "mm2": 1.335,
+    "sections": 6,
+    "signal": 0.229
+   },
+   "right": {
+    "mm2": 1.077,
+    "sections": 5,
+    "signal": 0.164
+   },
+   "name": "Laterodorsal thalamic nucleus, ventrolateral part",
+   "major": "TH"
+  },
+  "VPL": {
+   "left": {
+    "mm2": 1.362,
+    "sections": 10,
+    "signal": 0.228
+   },
+   "right": {
+    "mm2": 1.438,
+    "sections": 10,
+    "signal": 0.148
+   },
+   "name": "Ventral posterolateral thalamic nucleus",
+   "major": "TH"
+  },
+  "ns": {
+   "left": {
+    "mm2": 0.438,
+    "sections": 9,
+    "signal": 0.227
+   },
+   "right": {
+    "mm2": 0.426,
+    "sections": 9,
+    "signal": 0.113
+   },
+   "name": "nigrostriatal bundle",
+   "major": "other"
+  },
+  "VPMd": {
+   "left": {
+    "mm2": 0.911,
+    "sections": 2,
+    "signal": 0.226
+   },
+   "right": {
+    "mm2": 0.773,
+    "sections": 2,
+    "signal": 0.225
+   },
+   "name": "Ventral posteromedial nucleus of the thalamus, dorsal part",
+   "major": "TH"
+  },
+  "Po": {
+   "right": {
+    "mm2": 3.832,
+    "sections": 10,
+    "signal": 0.206
+   },
+   "left": {
+    "mm2": 3.513,
+    "sections": 9,
+    "signal": 0.225
+   },
+   "name": "Posterior thalamic nuclear group",
+   "major": "TH"
+  },
+  "MEnt": {
+   "right": {
+    "mm2": 1.405,
+    "sections": 4,
+    "signal": -0.176
+   },
+   "left": {
+    "mm2": 1.217,
+    "sections": 4,
+    "signal": 0.218
+   },
+   "name": "Medial entorhinal cortex",
+   "major": "HPF"
+  },
+  "fr": {
+   "left": {
+    "mm2": 0.457,
+    "sections": 10,
+    "signal": 0.216
+   },
+   "right": {
+    "mm2": 0.471,
+    "sections": 10,
+    "signal": 0.173
+   },
+   "name": "fasciculus retroflexus",
+   "major": "other"
+  },
+  "V2MMa": {
+   "left": {
+    "mm2": 2.806,
+    "sections": 10,
+    "signal": 0.216
+   },
+   "right": {
+    "mm2": 2.733,
+    "sections": 10,
+    "signal": -0.166
+   },
+   "name": "Secondary visual cortex, mediomedial area, anterior region, layer2/3",
+   "major": "Isocortex"
+  },
+  "CPr, imv": {
+   "left": {
+    "mm2": 1.525,
+    "sections": 4,
+    "signal": 0.213
+   },
+   "right": {
+    "mm2": 0.956,
+    "sections": 3,
+    "signal": 0.013
+   },
+   "name": "Caudoputamen- rostral, intermediate, ventral",
+   "major": "STR"
+  },
+  "VTT1": {
+   "left": {
+    "mm2": 0.625,
+    "sections": 3,
+    "signal": 0.055
+   },
+   "right": {
+    "mm2": 0.615,
+    "sections": 3,
+    "signal": 0.212
+   },
+   "name": "Ventral tenia tecta",
+   "major": "OLF"
+  },
+  "AHiPM": {
+   "left": {
+    "mm2": 0.994,
+    "sections": 7,
+    "signal": 0.211
+   },
+   "right": {
+    "mm2": 0.908,
+    "sections": 6,
+    "signal": 0.009
+   },
+   "name": "Amygdalohippocampal area, posteromedial part",
+   "major": "CTXsp"
+  },
+  "RIs": {
+   "left": {
+    "mm2": 0.548,
+    "sections": 2,
+    "signal": 0.21
+   },
+   "right": {
+    "mm2": 0.403,
+    "sections": 2,
+    "signal": -0.1
+   },
+   "name": "Retroisthmic nucleus",
+   "major": "MB"
+  },
+  "DMTg": {
+   "left": {
+    "mm2": 0.678,
+    "sections": 2,
+    "signal": 0.21
+   },
+   "right": {
+    "mm2": 0.665,
+    "sections": 2,
+    "signal": 0.122
+   },
+   "name": "Dorsomedial tegmental area",
+   "major": "P"
+  },
+  "SFi ": {
+   "left": {
+    "mm2": 0.841,
+    "sections": 5,
+    "signal": 0.205
+   },
+   "right": {
+    "mm2": 0.756,
+    "sections": 5,
+    "signal": 0.162
+   },
+   "name": "Septofimbrial nucleus",
+   "major": "STR"
+  },
+  "Re": {
+   "left": {
+    "mm2": 0.738,
+    "sections": 8,
+    "signal": 0.205
+   },
+   "right": {
+    "mm2": 0.72,
+    "sections": 8,
+    "signal": 0.122
+   },
+   "name": "Reuniens thalamic nucleus",
+   "major": "TH"
+  },
+  "EPl": {
+   "left": {
+    "mm2": 7.524,
+    "sections": 12,
+    "signal": 0.204
+   },
+   "right": {
+    "mm2": 7.396,
+    "sections": 12,
+    "signal": 0.103
+   },
+   "name": "External plexiform",
+   "major": "OLF"
+  },
+  "S1Tr": {
+   "left": {
+    "mm2": 2.508,
+    "sections": 3,
+    "signal": 0.059
+   },
+   "right": {
+    "mm2": 2.424,
+    "sections": 3,
+    "signal": 0.2
+   },
+   "name": "Primary somatosensory cortex, trunk region",
+   "major": "Isocortex"
+  },
+  "CEnt5": {
+   "right": {
+    "mm2": 0.983,
+    "sections": 4,
+    "signal": -0.283
+   },
+   "left": {
+    "mm2": 0.651,
+    "sections": 3,
+    "signal": 0.199
+   },
+   "name": "Caudomedial entothinal cortex",
+   "major": "HPF"
+  },
+  "VIEnt5/6": {
+   "left": {
+    "mm2": 0.846,
+    "sections": 6,
+    "signal": 0.192
+   },
+   "right": {
+    "mm2": 0.848,
+    "sections": 6,
+    "signal": 0.042
+   },
+   "name": "Ventral intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "PHnd": {
+   "left": {
+    "mm2": 0.481,
+    "sections": 3,
+    "signal": 0.134
+   },
+   "right": {
+    "mm2": 0.491,
+    "sections": 3,
+    "signal": 0.191
+   },
+   "name": "Posterior hypothalamic nucleus, dorsal part",
+   "major": "HY"
+  },
+  "Post2": {
+   "left": {
+    "mm2": 1.553,
+    "sections": 8,
+    "signal": 0.191
+   },
+   "right": {
+    "mm2": 1.53,
+    "sections": 8,
+    "signal": 0.13
+   },
+   "name": "Postsubiculum",
+   "major": "HPF"
+  },
+  "BIC": {
+   "left": {
+    "mm2": 0.462,
+    "sections": 6,
+    "signal": 0.191
+   },
+   "right": {
+    "mm2": 0.408,
+    "sections": 6,
+    "signal": -0.024
+   },
+   "name": "Nucleus of the brachium of the inferior colliculus",
+   "major": "MB"
+  },
+  "CEnt3": {
+   "right": {
+    "mm2": 1.63,
+    "sections": 4,
+    "signal": -0.03
+   },
+   "left": {
+    "mm2": 1.315,
+    "sections": 3,
+    "signal": 0.188
+   },
+   "name": "Caudomedial entothinal cortex",
+   "major": "HPF"
+  },
+  "V2La": {
+   "left": {
+    "mm2": 6.681,
+    "sections": 10,
+    "signal": 0.187
+   },
+   "right": {
+    "mm2": 5.995,
+    "sections": 10,
+    "signal": -0.038
+   },
+   "name": "Secondary visual cortex, lateral area, anterior region, layer4",
+   "major": "Isocortex"
+  },
+  "Pr5VL": {
+   "right": {
+    "mm2": 0.736,
+    "sections": 2,
+    "signal": 0.187
+   },
+   "left": {
+    "mm2": 0.498,
+    "sections": 1,
+    "signal": 0.1
+   },
+   "name": "Principal sensory trigeminal nucleus, ventrolateral part",
+   "major": "P"
+  },
+  "MGV": {
+   "left": {
+    "mm2": 0.733,
+    "sections": 4,
+    "signal": 0.081
+   },
+   "right": {
+    "mm2": 0.757,
+    "sections": 4,
+    "signal": 0.186
+   },
+   "name": "Medial geniculate nucleus, ventral part",
+   "major": "TH"
+  },
+  "APTD": {
+   "left": {
+    "mm2": 1.225,
+    "sections": 5,
+    "signal": 0.182
+   },
+   "right": {
+    "mm2": 1.301,
+    "sections": 5,
+    "signal": 0.088
+   },
+   "name": "Anterior pretectal nucleus, dorsal part",
+   "major": "MB"
+  },
+  "A32 (PrL)": {
+   "left": {
+    "mm2": 3.463,
+    "sections": 7,
+    "signal": 0.179
+   },
+   "right": {
+    "mm2": 3.784,
+    "sections": 7,
+    "signal": -0.002
+   },
+   "name": "Cingulate cortex, area 32 (Prelimbic cortex), layer5",
+   "major": "Isocortex"
+  },
+  "FrC3": {
+   "left": {
+    "mm2": 1.151,
+    "sections": 5,
+    "signal": 0.178
+   },
+   "right": {
+    "mm2": 1.238,
+    "sections": 5,
+    "signal": -0.079
+   },
+   "name": "Frontal cortex, area 3, layer6b",
+   "major": "Isocortex"
+  },
+  "PLCo2": {
+   "left": {
+    "mm2": 0.541,
+    "sections": 11,
+    "signal": 0.172
+   },
+   "right": {
+    "mm2": 0.631,
+    "sections": 12,
+    "signal": 0.05
+   },
+   "name": "Posterolateral cortical amygdaloid area 2",
+   "major": "OLF"
+  },
+  "Rt": {
+   "left": {
+    "mm2": 3.327,
+    "sections": 12,
+    "signal": 0.171
+   },
+   "right": {
+    "mm2": 3.176,
+    "sections": 12,
+    "signal": 0.067
+   },
+   "name": "Reticular nucleus (prethalamus)",
+   "major": "TH"
+  },
+  "cg": {
+   "left": {
+    "mm2": 2.788,
+    "sections": 32,
+    "signal": 0.168
+   },
+   "right": {
+    "mm2": 2.83,
+    "sections": 32,
+    "signal": 0.03
+   },
+   "name": "cingulum",
+   "major": "other"
+  },
+  "VLL": {
+   "left": {
+    "mm2": 1.209,
+    "sections": 6,
+    "signal": -0.115
+   },
+   "right": {
+    "mm2": 1.238,
+    "sections": 5,
+    "signal": 0.168
+   },
+   "name": "Ventral nucleus of the lateral lemniscus",
+   "major": "P"
+  },
+  "PC": {
+   "left": {
+    "mm2": 0.941,
+    "sections": 10,
+    "signal": 0.143
+   },
+   "right": {
+    "mm2": 0.942,
+    "sections": 10,
+    "signal": 0.165
+   },
+   "name": "Paracentral thalamic nucleus",
+   "major": "TH"
+  },
+  "PBP": {
+   "left": {
+    "mm2": 1.581,
+    "sections": 6,
+    "signal": 0.163
+   },
+   "right": {
+    "mm2": 1.841,
+    "sections": 6,
+    "signal": 0.1
+   },
+   "name": "Parabranchial pigmented nucleus of the VTA",
+   "major": "MB"
+  },
+  "DpWh": {
+   "left": {
+    "mm2": 1.342,
+    "sections": 11,
+    "signal": 0.163
+   },
+   "right": {
+    "mm2": 1.376,
+    "sections": 11,
+    "signal": 0.038
+   },
+   "name": "Deep white layer of the superior colliculus",
+   "major": "MB"
+  },
+  "OrCA2": {
+   "left": {
+    "mm2": 0.965,
+    "sections": 12,
+    "signal": 0.161
+   },
+   "right": {
+    "mm2": 0.648,
+    "sections": 11,
+    "signal": 0.145
+   },
+   "name": "Field CA2 of the hippocampus- oriens",
+   "major": "HPF"
+  },
+  "scp": {
+   "left": {
+    "mm2": 0.82,
+    "sections": 5,
+    "signal": 0.16
+   },
+   "right": {
+    "mm2": 0.831,
+    "sections": 5,
+    "signal": 0.099
+   },
+   "name": "superior cerebellar peduncle",
+   "major": "other"
+  },
+  "LPtA": {
+   "left": {
+    "mm2": 1.036,
+    "sections": 4,
+    "signal": 0.064
+   },
+   "right": {
+    "mm2": 1.012,
+    "sections": 4,
+    "signal": 0.154
+   },
+   "name": "Lateral parietal association cortex",
+   "major": "Isocortex"
+  },
+  "CPc, d, dl": {
+   "left": {
+    "mm2": 1.602,
+    "sections": 6,
+    "signal": 0.152
+   },
+   "right": {
+    "mm2": 1.56,
+    "sections": 5,
+    "signal": -0.006
+   },
+   "name": "Caudoputamen- caudal, dorsal, dorsolateral",
+   "major": "STR"
+  },
+  "M2": {
+   "left": {
+    "mm2": 17.02,
+    "sections": 25,
+    "signal": 0.146
+   },
+   "right": {
+    "mm2": 16.58,
+    "sections": 25,
+    "signal": 0.083
+   },
+   "name": "Secondary motor cortex",
+   "major": "Isocortex"
+  },
+  "S1BF": {
+   "left": {
+    "mm2": 24.153,
+    "sections": 16,
+    "signal": 0.119
+   },
+   "right": {
+    "mm2": 25.115,
+    "sections": 16,
+    "signal": 0.142
+   },
+   "name": "Primary somatosensory cortex, barrel field",
+   "major": "Isocortex"
+  },
+  "MPtA": {
+   "left": {
+    "mm2": 0.929,
+    "sections": 4,
+    "signal": 0.132
+   },
+   "right": {
+    "mm2": 0.907,
+    "sections": 4,
+    "signal": 0.139
+   },
+   "name": "Medial parietal association cortex",
+   "major": "Isocortex"
+  },
+  "M1": {
+   "left": {
+    "mm2": 15.628,
+    "sections": 23,
+    "signal": 0.119
+   },
+   "right": {
+    "mm2": 15.018,
+    "sections": 23,
+    "signal": 0.136
+   },
+   "name": "Primary motor cortex Layer 2/3",
+   "major": "Isocortex"
+  },
+  "PSTh": {
+   "left": {
+    "mm2": 0.431,
+    "sections": 5,
+    "signal": 0.132
+   },
+   "right": {
+    "mm2": 0.405,
+    "sections": 5,
+    "signal": 0.072
+   },
+   "name": "Parasubthalamic nucleus",
+   "major": "HY"
+  },
+  "cp": {
+   "left": {
+    "mm2": 5.278,
+    "sections": 16,
+    "signal": 0.129
+   },
+   "right": {
+    "mm2": 6.007,
+    "sections": 15,
+    "signal": -0.125
+   },
+   "name": "cerebral peduncle",
+   "major": "other"
+  },
+  "SNR": {
+   "left": {
+    "mm2": 3.874,
+    "sections": 8,
+    "signal": 0.129
+   },
+   "right": {
+    "mm2": 4.349,
+    "sections": 8,
+    "signal": -0.012
+   },
+   "name": "Substantia nigra, reticular part",
+   "major": "MB"
+  },
+  "ll": {
+   "left": {
+    "mm2": 1.842,
+    "sections": 5,
+    "signal": 0.129
+   },
+   "right": {
+    "mm2": 2.252,
+    "sections": 5,
+    "signal": -0.09
+   },
+   "name": "lateral lemniscus",
+   "major": "other"
+  },
+  "CIC": {
+   "left": {
+    "mm2": 2.21,
+    "sections": 2,
+    "signal": 0.129
+   },
+   "right": {
+    "mm2": 1.689,
+    "sections": 2,
+    "signal": -0.035
+   },
+   "name": "Central nucleus of the inferior colliculus",
+   "major": "MB"
+  },
+  "tfp": {
+   "left": {
+    "mm2": 1.768,
+    "sections": 8,
+    "signal": 0.128
+   },
+   "right": {
+    "mm2": 1.381,
+    "sections": 8,
+    "signal": 0.023
+   },
+   "name": "transverse fibers of the pons",
+   "major": "other"
+  },
+  "AOD": {
+   "left": {
+    "mm2": 0.77,
+    "sections": 5,
+    "signal": -0.081
+   },
+   "right": {
+    "mm2": 0.542,
+    "sections": 5,
+    "signal": 0.126
+   },
+   "name": "Anterior olfactory area dorsal part",
+   "major": "OLF"
+  },
+  "CPi, dl, d": {
+   "right": {
+    "mm2": 2.215,
+    "sections": 7,
+    "signal": 0.034
+   },
+   "left": {
+    "mm2": 2.02,
+    "sections": 6,
+    "signal": 0.126
+   },
+   "name": "Caudoputamen- intermediate, dorsolateral, dorsal",
+   "major": "STR"
+  },
+  "VMHSh": {
+   "left": {
+    "mm2": 0.72,
+    "sections": 7,
+    "signal": 0.123
+   },
+   "right": {
+    "mm2": 0.628,
+    "sections": 7,
+    "signal": 0.019
+   },
+   "name": "Ventromedial hypothalamic nucleus, shell region",
+   "major": "HY"
+  },
+  "S1ULp": {
+   "left": {
+    "mm2": 12.344,
+    "sections": 19,
+    "signal": 0.114
+   },
+   "right": {
+    "mm2": 12.233,
+    "sections": 19,
+    "signal": 0.098
+   },
+   "name": "Primary somatosensory cortex, upper lip region",
+   "major": "Isocortex"
+  },
+  "lfp": {
+   "left": {
+    "mm2": 0.445,
+    "sections": 4,
+    "signal": 0.051
+   },
+   "right": {
+    "mm2": 0.522,
+    "sections": 4,
+    "signal": 0.114
+   },
+   "name": "longitudinal fasciculus of the pons",
+   "major": "other"
+  },
+  "LPAG": {
+   "left": {
+    "mm2": 3.172,
+    "sections": 11,
+    "signal": 0.113
+   },
+   "right": {
+    "mm2": 3.222,
+    "sections": 11,
+    "signal": 0.01
+   },
+   "name": "Lateral periaqueductal gray",
+   "major": "MB"
+  },
+  "PAG": {
+   "left": {
+    "mm2": 1.06,
+    "sections": 4,
+    "signal": 0.11
+   },
+   "right": {
+    "mm2": 0.955,
+    "sections": 4,
+    "signal": 0.071
+   },
+   "name": "Periaqueductal gray",
+   "major": "MB"
+  },
+  "CEnt2": {
+   "right": {
+    "mm2": 1.98,
+    "sections": 5,
+    "signal": 0.11
+   },
+   "left": {
+    "mm2": 1.289,
+    "sections": 3,
+    "signal": -0.03
+   },
+   "name": "Caudomedial entothinal cortex",
+   "major": "HPF"
+  },
+  "Pr5": {
+   "left": {
+    "mm2": 1.266,
+    "sections": 3,
+    "signal": 0.11
+   },
+   "right": {
+    "mm2": 0.905,
+    "sections": 2,
+    "signal": -0.011
+   },
+   "name": "Principal sensory trigeminal nucleus",
+   "major": "P"
+  },
+  "PLH": {
+   "left": {
+    "mm2": 1.155,
+    "sections": 1,
+    "signal": 0.109
+   },
+   "right": {
+    "mm2": 1.022,
+    "sections": 1,
+    "signal": 0.006
+   },
+   "name": "Peduncular lateral hypothalamus",
+   "major": "HY"
+  },
+  "V2ML": {
+   "left": {
+    "mm2": 3.559,
+    "sections": 11,
+    "signal": 0.109
+   },
+   "right": {
+    "mm2": 3.438,
+    "sections": 11,
+    "signal": -0.24
+   },
+   "name": "Secondary visual cortex, mediolateral area, layer6b",
+   "major": "Isocortex"
+  },
+  "S1FL": {
+   "left": {
+    "mm2": 7.97,
+    "sections": 14,
+    "signal": 0.057
+   },
+   "right": {
+    "mm2": 7.575,
+    "sections": 14,
+    "signal": 0.108
+   },
+   "name": "Primary somatosensory cortex, forelimb region",
+   "major": "Isocortex"
+  },
+  "df": {
+   "left": {
+    "mm2": 0.446,
+    "sections": 14,
+    "signal": 0.108
+   },
+   "right": {
+    "mm2": 0.422,
+    "sections": 14,
+    "signal": 0.006
+   },
+   "name": "dorsal fornix",
+   "major": "other"
+  },
+  "S1HL": {
+   "left": {
+    "mm2": 7.7,
+    "sections": 12,
+    "signal": 0.011
+   },
+   "right": {
+    "mm2": 7.299,
+    "sections": 12,
+    "signal": 0.107
+   },
+   "name": "Primary somatosensory cortex, hindlimb region",
+   "major": "Isocortex"
+  },
+  "PMCo3": {
+   "left": {
+    "mm2": 1.572,
+    "sections": 9,
+    "signal": 0.106
+   },
+   "right": {
+    "mm2": 1.572,
+    "sections": 9,
+    "signal": -0.205
+   },
+   "name": "Posteromedial cortical amygdaloid area 3",
+   "major": "OLF"
+  },
+  "PVG": {
+   "left": {
+    "mm2": 0.439,
+    "sections": 1,
+    "signal": 0.105
+   },
+   "right": {
+    "mm2": 0.445,
+    "sections": 1,
+    "signal": 0.097
+   },
+   "name": "Periventricular gray ",
+   "major": "TH"
+  },
+  "CM": {
+   "left": {
+    "mm2": 1.049,
+    "sections": 10,
+    "signal": 0.102
+   },
+   "right": {
+    "mm2": 1.022,
+    "sections": 10,
+    "signal": 0.078
+   },
+   "name": "Central medial thalamic nucleus",
+   "major": "TH"
+  },
+  "LSI": {
+   "left": {
+    "mm2": 3.711,
+    "sections": 12,
+    "signal": 0.101
+   },
+   "right": {
+    "mm2": 3.979,
+    "sections": 12,
+    "signal": 0.081
+   },
+   "name": "Lateral septal nucleus, intermediate part",
+   "major": "STR"
+  },
+  "PTg": {
+   "left": {
+    "mm2": 1.459,
+    "sections": 6,
+    "signal": 0.101
+   },
+   "right": {
+    "mm2": 1.289,
+    "sections": 6,
+    "signal": -0.035
+   },
+   "name": "Pedunculotegmental nucleus",
+   "major": "MB"
+  },
+  "DIEnt5": {
+   "right": {
+    "mm2": 0.945,
+    "sections": 6,
+    "signal": -0.245
+   },
+   "left": {
+    "mm2": 0.864,
+    "sections": 5,
+    "signal": 0.098
+   },
+   "name": "Dorsal intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "S1": {
+   "left": {
+    "mm2": 3.473,
+    "sections": 5,
+    "signal": -0.064
+   },
+   "right": {
+    "mm2": 4.024,
+    "sections": 6,
+    "signal": 0.097
+   },
+   "name": "Primary somatosensory cortex",
+   "major": "Isocortex"
+  },
+  "ECIC": {
+   "left": {
+    "mm2": 1.227,
+    "sections": 4,
+    "signal": 0.097
+   },
+   "right": {
+    "mm2": 1.214,
+    "sections": 4,
+    "signal": 0.02
+   },
+   "name": "External cortex of the inferior colliculus",
+   "major": "MB"
+  },
+  "SubCV": {
+   "left": {
+    "mm2": 0.694,
+    "sections": 3,
+    "signal": 0.096
+   },
+   "right": {
+    "mm2": 0.506,
+    "sections": 3,
+    "signal": 0.041
+   },
+   "name": "Subcoeruleus nucleus, ventral part",
+   "major": "MY"
+  },
+  "AOP": {
+   "left": {
+    "mm2": 0.667,
+    "sections": 5,
+    "signal": 0.095
+   },
+   "right": {
+    "mm2": 0.525,
+    "sections": 5,
+    "signal": 0.026
+   },
+   "name": "Anterior olfactory area, posterior part",
+   "major": "OLF"
+  },
+  "VIEnt1": {
+   "left": {
+    "mm2": 0.528,
+    "sections": 6,
+    "signal": 0.095
+   },
+   "right": {
+    "mm2": 0.475,
+    "sections": 5,
+    "signal": -0.461
+   },
+   "name": "Ventral intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "AO1": {
+   "left": {
+    "mm2": 2.272,
+    "sections": 5,
+    "signal": 0.092
+   },
+   "right": {
+    "mm2": 2.13,
+    "sections": 5,
+    "signal": 0.0
+   },
+   "name": "Anterior olfactory area",
+   "major": "OLF"
+  },
+  "DLL": {
+   "left": {
+    "mm2": 0.439,
+    "sections": 2,
+    "signal": 0.091
+   },
+   "right": {
+    "mm2": 0.456,
+    "sections": 2,
+    "signal": -0.013
+   },
+   "name": "Dorsal nucleus of the lateral lemniscus",
+   "major": "P"
+  },
+  "LSD": {
+   "left": {
+    "mm2": 1.03,
+    "sections": 12,
+    "signal": 0.089
+   },
+   "right": {
+    "mm2": 0.986,
+    "sections": 12,
+    "signal": 0.07
+   },
+   "name": "Lateral septal nucleus, dorsal part",
+   "major": "STR"
+  },
+  "P": {
+   "left": {
+    "mm2": 0.62,
+    "sections": 2,
+    "signal": 0.071
+   },
+   "right": {
+    "mm2": 0.614,
+    "sections": 2,
+    "signal": 0.089
+   },
+   "name": "Pons",
+   "major": "P"
+  },
+  "SIB": {
+   "left": {
+    "mm2": 0.61,
+    "sections": 5,
+    "signal": -0.018
+   },
+   "right": {
+    "mm2": 0.593,
+    "sections": 5,
+    "signal": 0.088
+   },
+   "name": "Substantia innominata, basal part",
+   "major": "PAL"
+  },
+  "S1DZ": {
+   "left": {
+    "mm2": 3.644,
+    "sections": 19,
+    "signal": 0.087
+   },
+   "right": {
+    "mm2": 3.535,
+    "sections": 19,
+    "signal": 0.087
+   },
+   "name": "Primary somatosensory cortex, dysgranular zone 6b",
+   "major": "Isocortex"
+  },
+  "AuD": {
+   "left": {
+    "mm2": 3.941,
+    "sections": 9,
+    "signal": -0.071
+   },
+   "right": {
+    "mm2": 3.967,
+    "sections": 9,
+    "signal": 0.086
+   },
+   "name": "Secondary auditory cortex, dorsal area",
+   "major": "Isocortex"
+  },
+  "ic": {
+   "left": {
+    "mm2": 5.611,
+    "sections": 16,
+    "signal": 0.085
+   },
+   "right": {
+    "mm2": 5.025,
+    "sections": 16,
+    "signal": -0.011
+   },
+   "name": "internal capsule",
+   "major": "other"
+  },
+  "LDB": {
+   "left": {
+    "mm2": 0.629,
+    "sections": 6,
+    "signal": -0.058
+   },
+   "right": {
+    "mm2": 0.657,
+    "sections": 6,
+    "signal": 0.084
+   },
+   "name": "Lateral nucleus of the diagnoal band",
+   "major": "PAL"
+  },
+  "V1": {
+   "left": {
+    "mm2": 6.364,
+    "sections": 9,
+    "signal": 0.083
+   },
+   "right": {
+    "mm2": 8.088,
+    "sections": 9,
+    "signal": -0.25
+   },
+   "name": "Primary visual cortex, layer2/3",
+   "major": "Isocortex"
+  },
+  "DS": {
+   "left": {
+    "mm2": 2.127,
+    "sections": 7,
+    "signal": 0.083
+   },
+   "right": {
+    "mm2": 1.818,
+    "sections": 7,
+    "signal": 0.028
+   },
+   "name": "Dorsal subiculum",
+   "major": "HPF"
+  },
+  "ECIC1": {
+   "left": {
+    "mm2": 0.765,
+    "sections": 3,
+    "signal": 0.082
+   },
+   "right": {
+    "mm2": 0.716,
+    "sections": 3,
+    "signal": -0.308
+   },
+   "name": "External cortex of the inferior colliculus, layer 1",
+   "major": "MB"
+  },
+  "DS-sp": {
+   "right": {
+    "mm2": 0.531,
+    "sections": 3,
+    "signal": 0.081
+   },
+   "left": {
+    "mm2": 0.45,
+    "sections": 1,
+    "signal": -0.119
+   },
+   "name": "Dorsal subiculum, pyramidal layer",
+   "major": "HPF"
+  },
+  "xscp": {
+   "left": {
+    "mm2": 1.124,
+    "sections": 5,
+    "signal": 0.08
+   },
+   "right": {
+    "mm2": 1.089,
+    "sections": 5,
+    "signal": -0.013
+   },
+   "name": "decussation of the superior cerebellar peduncle",
+   "major": "other"
+  },
+  "DLPAG": {
+   "left": {
+    "mm2": 1.273,
+    "sections": 10,
+    "signal": 0.077
+   },
+   "right": {
+    "mm2": 1.313,
+    "sections": 10,
+    "signal": -0.035
+   },
+   "name": "Dorsolateral periaqueductal gray",
+   "major": "MB"
+  },
+  "MDC": {
+   "left": {
+    "mm2": 0.459,
+    "sections": 6,
+    "signal": 0.043
+   },
+   "right": {
+    "mm2": 0.44,
+    "sections": 6,
+    "signal": 0.076
+   },
+   "name": "Mediodorsal thalamic nucleus, central part",
+   "major": "TH"
+  },
+  "ECIC3": {
+   "left": {
+    "mm2": 0.884,
+    "sections": 3,
+    "signal": 0.075
+   },
+   "right": {
+    "mm2": 1.064,
+    "sections": 3,
+    "signal": -0.141
+   },
+   "name": "External cortex of the inferior colliculus, layer 3",
+   "major": "MB"
+  },
+  "Au1": {
+   "left": {
+    "mm2": 3.337,
+    "sections": 8,
+    "signal": -0.146
+   },
+   "right": {
+    "mm2": 3.814,
+    "sections": 8,
+    "signal": 0.073
+   },
+   "name": "Primary auditory cortex",
+   "major": "Isocortex"
+  },
+  "DMPAG": {
+   "left": {
+    "mm2": 1.206,
+    "sections": 11,
+    "signal": 0.072
+   },
+   "right": {
+    "mm2": 1.169,
+    "sections": 11,
+    "signal": 0.035
+   },
+   "name": "Dorsomedial periaqueductal gray",
+   "major": "MB"
+  },
+  "isRt": {
+   "left": {
+    "mm2": 2.465,
+    "sections": 4,
+    "signal": 0.07
+   },
+   "right": {
+    "mm2": 2.304,
+    "sections": 4,
+    "signal": -0.031
+   },
+   "name": "Isthmic reticular formation",
+   "major": "MB"
+  },
+  "LMolCA2": {
+   "left": {
+    "mm2": 0.926,
+    "sections": 11,
+    "signal": 0.069
+   },
+   "right": {
+    "mm2": 0.434,
+    "sections": 10,
+    "signal": -0.043
+   },
+   "name": "Field CA2 of the hippocampus- lacunosum moleculare",
+   "major": "HPF"
+  },
+  "Fl-mo": {
+   "right": {
+    "mm2": 1.382,
+    "sections": 2,
+    "signal": 0.069
+   },
+   "left": {
+    "mm2": 0.605,
+    "sections": 1,
+    "signal": 0.004
+   },
+   "name": "Flocculus, molecular layer",
+   "major": "other"
+  },
+  "MDM": {
+   "left": {
+    "mm2": 0.95,
+    "sections": 7,
+    "signal": 0.049
+   },
+   "right": {
+    "mm2": 0.943,
+    "sections": 7,
+    "signal": 0.068
+   },
+   "name": "Mediodorsal thalamic nucleus, medial part",
+   "major": "TH"
+  },
+  "VIEnt2": {
+   "left": {
+    "mm2": 0.655,
+    "sections": 6,
+    "signal": 0.068
+   },
+   "right": {
+    "mm2": 0.493,
+    "sections": 5,
+    "signal": -0.08
+   },
+   "name": "Ventral intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "LH": {
+   "left": {
+    "mm2": 11.616,
+    "sections": 14,
+    "signal": 0.067
+   },
+   "right": {
+    "mm2": 11.619,
+    "sections": 14,
+    "signal": 0.047
+   },
+   "name": "Lateral hypothalamic area",
+   "major": "HY"
+  },
+  "LSV": {
+   "left": {
+    "mm2": 0.993,
+    "sections": 8,
+    "signal": 0.001
+   },
+   "right": {
+    "mm2": 1.029,
+    "sections": 8,
+    "signal": 0.065
+   },
+   "name": "Lateral septal nucleus, ventral part",
+   "major": "STR"
+  },
+  "IEn": {
+   "left": {
+    "mm2": 1.21,
+    "sections": 14,
+    "signal": 0.063
+   },
+   "right": {
+    "mm2": 1.092,
+    "sections": 14,
+    "signal": -0.077
+   },
+   "name": "Intermediate endopiriform claustrum",
+   "major": "CTXsp"
+  },
+  "InG": {
+   "left": {
+    "mm2": 4.947,
+    "sections": 12,
+    "signal": 0.062
+   },
+   "right": {
+    "mm2": 4.531,
+    "sections": 12,
+    "signal": -0.041
+   },
+   "name": "Intermediate gray layer of the superior colliculus",
+   "major": "MB"
+  },
+  "Post3": {
+   "left": {
+    "mm2": 0.739,
+    "sections": 8,
+    "signal": 0.062
+   },
+   "right": {
+    "mm2": 0.775,
+    "sections": 8,
+    "signal": 0.04
+   },
+   "name": "Postsubiculum",
+   "major": "HPF"
+  },
+  "DLO": {
+   "left": {
+    "mm2": 1.695,
+    "sections": 4,
+    "signal": 0.058
+   },
+   "right": {
+    "mm2": 1.553,
+    "sections": 4,
+    "signal": 0.026
+   },
+   "name": "Dorsolateral orbital cortex",
+   "major": "Isocortex"
+  },
+  "SubB": {
+   "left": {
+    "mm2": 0.723,
+    "sections": 4,
+    "signal": 0.058
+   },
+   "right": {
+    "mm2": 0.804,
+    "sections": 4,
+    "signal": -0.06
+   },
+   "name": "Subbrachial nucleus",
+   "major": "TH"
+  },
+  "s5": {
+   "left": {
+    "mm2": 1.558,
+    "sections": 3,
+    "signal": 0.058
+   },
+   "right": {
+    "mm2": 0.855,
+    "sections": 3,
+    "signal": -0.038
+   },
+   "name": "sensory root of the trigeminal nerve",
+   "major": "other"
+  },
+  "MiTg": {
+   "left": {
+    "mm2": 1.161,
+    "sections": 6,
+    "signal": 0.055
+   },
+   "right": {
+    "mm2": 1.023,
+    "sections": 6,
+    "signal": -0.085
+   },
+   "name": "Microcellular tegmental nucleus",
+   "major": "MB"
+  },
+  "alv": {
+   "left": {
+    "mm2": 4.225,
+    "sections": 20,
+    "signal": 0.01
+   },
+   "right": {
+    "mm2": 4.274,
+    "sections": 20,
+    "signal": 0.051
+   },
+   "name": "alveus of the hippocampus",
+   "major": "other"
+  },
+  "VS": {
+   "left": {
+    "mm2": 1.508,
+    "sections": 4,
+    "signal": 0.051
+   },
+   "right": {
+    "mm2": 1.102,
+    "sections": 2,
+    "signal": 0.024
+   },
+   "name": "Ventral subiculum",
+   "major": "HPF"
+  },
+  "dhc": {
+   "left": {
+    "mm2": 1.614,
+    "sections": 23,
+    "signal": 0.05
+   },
+   "right": {
+    "mm2": 1.907,
+    "sections": 23,
+    "signal": -0.131
+   },
+   "name": "dorsal hippocampal commissure",
+   "major": "other"
+  },
+  "OLF": {
+   "right": {
+    "mm2": 4.724,
+    "sections": 10,
+    "signal": 0.0
+   },
+   "left": {
+    "mm2": 4.099,
+    "sections": 8,
+    "signal": 0.049
+   },
+   "name": "Olfactory areas",
+   "major": "OLF"
+  },
+  "AOL": {
+   "left": {
+    "mm2": 1.535,
+    "sections": 9,
+    "signal": 0.047
+   },
+   "right": {
+    "mm2": 1.273,
+    "sections": 9,
+    "signal": -0.06
+   },
+   "name": "Anterior olfactory area lateral part",
+   "major": "OLF"
+  },
+  "CPi, vm, cvm": {
+   "left": {
+    "mm2": 0.504,
+    "sections": 3,
+    "signal": 0.045
+   },
+   "right": {
+    "mm2": 0.518,
+    "sections": 3,
+    "signal": -0.104
+   },
+   "name": "Caudoputamen- intermediate, ventromedial, central ventromedial",
+   "major": "STR"
+  },
+  "PoT": {
+   "left": {
+    "mm2": 0.495,
+    "sections": 3,
+    "signal": 0.045
+   },
+   "right": {
+    "mm2": 0.51,
+    "sections": 3,
+    "signal": 0.037
+   },
+   "name": "Posterior thalamic nuclear group, triangular part",
+   "major": "TH"
+  },
+  "Pir1": {
+   "right": {
+    "mm2": 7.941,
+    "sections": 32,
+    "signal": -0.082
+   },
+   "left": {
+    "mm2": 7.649,
+    "sections": 32,
+    "signal": 0.044
+   },
+   "name": "Piriform cortex 1",
+   "major": "OLF"
+  },
+  "CPi, vm, vm": {
+   "right": {
+    "mm2": 1.687,
+    "sections": 7,
+    "signal": -0.087
+   },
+   "left": {
+    "mm2": 1.259,
+    "sections": 6,
+    "signal": 0.044
+   },
+   "name": "Caudoputamen- intermediate, ventromedial, ventromedial",
+   "major": "STR"
+  },
+  "vhc": {
+   "left": {
+    "mm2": 0.566,
+    "sections": 4,
+    "signal": 0.043
+   },
+   "right": {
+    "mm2": 0.556,
+    "sections": 4,
+    "signal": -0.014
+   },
+   "name": "ventral hippocampal commissure",
+   "major": "other"
+  },
+  "APir3": {
+   "left": {
+    "mm2": 1.176,
+    "sections": 4,
+    "signal": 0.042
+   },
+   "right": {
+    "mm2": 0.867,
+    "sections": 4,
+    "signal": -0.175
+   },
+   "name": "Postpiriform transition area, layers 3",
+   "major": "OLF"
+  },
+  "VIEnt3": {
+   "left": {
+    "mm2": 0.617,
+    "sections": 6,
+    "signal": 0.039
+   },
+   "right": {
+    "mm2": 0.514,
+    "sections": 5,
+    "signal": -0.242
+   },
+   "name": "Ventral intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "AOE": {
+   "left": {
+    "mm2": 0.507,
+    "sections": 5,
+    "signal": -0.393
+   },
+   "right": {
+    "mm2": 0.411,
+    "sections": 5,
+    "signal": 0.038
+   },
+   "name": "Anterior olfactory area external part",
+   "major": "OLF"
+  },
+  "S1J": {
+   "left": {
+    "mm2": 6.712,
+    "sections": 7,
+    "signal": 0.037
+   },
+   "right": {
+    "mm2": 6.825,
+    "sections": 7,
+    "signal": 0.021
+   },
+   "name": "Primary somatosensory area, jaw",
+   "major": "Isocortex"
+  },
+  "f": {
+   "left": {
+    "mm2": 0.683,
+    "sections": 19,
+    "signal": 0.035
+   },
+   "right": {
+    "mm2": 0.69,
+    "sections": 19,
+    "signal": 0.013
+   },
+   "name": "fornix",
+   "major": "other"
+  },
+  "PMCo2": {
+   "left": {
+    "mm2": 0.629,
+    "sections": 9,
+    "signal": 0.035
+   },
+   "right": {
+    "mm2": 0.676,
+    "sections": 9,
+    "signal": -0.114
+   },
+   "name": "Posteromedial cortical amygdaloid area 2",
+   "major": "OLF"
+  },
+  "MB": {
+   "left": {
+    "mm2": 0.737,
+    "sections": 2,
+    "signal": 0.035
+   },
+   "right": {
+    "mm2": 0.608,
+    "sections": 2,
+    "signal": -0.056
+   },
+   "name": "Midbrain",
+   "major": "MB"
+  },
+  "Mi": {
+   "left": {
+    "mm2": 1.363,
+    "sections": 12,
+    "signal": 0.034
+   },
+   "right": {
+    "mm2": 1.255,
+    "sections": 12,
+    "signal": -0.072
+   },
+   "name": "Mitral cell",
+   "major": "OLF"
+  },
+  "RadCA2": {
+   "left": {
+    "mm2": 1.049,
+    "sections": 12,
+    "signal": -0.044
+   },
+   "right": {
+    "mm2": 0.684,
+    "sections": 11,
+    "signal": 0.034
+   },
+   "name": "Field CA2 of the hippocampus- radiatum",
+   "major": "HPF"
+  },
+  "SHy ": {
+   "left": {
+    "mm2": 0.766,
+    "sections": 5,
+    "signal": 0.015
+   },
+   "right": {
+    "mm2": 0.777,
+    "sections": 5,
+    "signal": 0.032
+   },
+   "name": "Septohypothalamic nucleus",
+   "major": "STR"
+  },
+  "PrCnF": {
+   "left": {
+    "mm2": 1.604,
+    "sections": 5,
+    "signal": 0.032
+   },
+   "right": {
+    "mm2": 1.583,
+    "sections": 5,
+    "signal": -0.005
+   },
+   "name": "Precuneiform area",
+   "major": "MB"
+  },
+  "AHC": {
+   "left": {
+    "mm2": 0.737,
+    "sections": 4,
+    "signal": 0.03
+   },
+   "right": {
+    "mm2": 0.761,
+    "sections": 3,
+    "signal": 0.013
+   },
+   "name": "Anterior hypothalamic area, central part",
+   "major": "HY"
+  },
+  "S2": {
+   "left": {
+    "mm2": 13.972,
+    "sections": 17,
+    "signal": 0.029
+   },
+   "right": {
+    "mm2": 14.104,
+    "sections": 17,
+    "signal": -0.005
+   },
+   "name": "Secondary somatosensory cortex",
+   "major": "Isocortex"
+  },
+  "PaS1": {
+   "left": {
+    "mm2": 0.863,
+    "sections": 6,
+    "signal": 0.026
+   },
+   "right": {
+    "mm2": 1.024,
+    "sections": 6,
+    "signal": -0.108
+   },
+   "name": "Parasubiculum",
+   "major": "HPF"
+  },
+  "DM": {
+   "left": {
+    "mm2": 0.645,
+    "sections": 6,
+    "signal": 0.021
+   },
+   "right": {
+    "mm2": 0.631,
+    "sections": 6,
+    "signal": -0.01
+   },
+   "name": "Dorsomedial hypothalamic nucleus",
+   "major": "HY"
+  },
+  "LO": {
+   "left": {
+    "mm2": 3.871,
+    "sections": 11,
+    "signal": 0.019
+   },
+   "right": {
+    "mm2": 3.308,
+    "sections": 11,
+    "signal": 0.003
+   },
+   "name": "Lateral orbital cortex, layer5",
+   "major": "Isocortex"
+  },
+  "STr-sp": {
+   "right": {
+    "mm2": 4.99,
+    "sections": 6,
+    "signal": 0.002
+   },
+   "left": {
+    "mm2": 4.128,
+    "sections": 5,
+    "signal": 0.019
+   },
+   "name": "Subiculum, transition area, pyramidal layer",
+   "major": "HPF"
+  },
+  "FrA": {
+   "left": {
+    "mm2": 2.1,
+    "sections": 3,
+    "signal": -0.121
+   },
+   "right": {
+    "mm2": 1.874,
+    "sections": 3,
+    "signal": 0.015
+   },
+   "name": "Frontal pole",
+   "major": "Isocortex"
+  },
+  "Pn": {
+   "left": {
+    "mm2": 2.252,
+    "sections": 6,
+    "signal": 0.014
+   },
+   "right": {
+    "mm2": 2.508,
+    "sections": 6,
+    "signal": -0.088
+   },
+   "name": "Pontine nuclei",
+   "major": "P"
+  },
+  "A29b (RSGb)": {
+   "left": {
+    "mm2": 1.374,
+    "sections": 8,
+    "signal": 0.013
+   },
+   "right": {
+    "mm2": 1.282,
+    "sections": 7,
+    "signal": -0.011
+   },
+   "name": "Cingulate cortex, area 29b (Retrosplenial granular cortex b), layer6b",
+   "major": "Isocortex"
+  },
+  "GP": {
+   "left": {
+    "mm2": 4.633,
+    "sections": 11,
+    "signal": 0.012
+   },
+   "right": {
+    "mm2": 4.479,
+    "sections": 10,
+    "signal": -0.001
+   },
+   "name": "Globus pallidus",
+   "major": "PAL"
+  },
+  "S1Sh": {
+   "left": {
+    "mm2": 2.596,
+    "sections": 3,
+    "signal": -0.099
+   },
+   "right": {
+    "mm2": 2.416,
+    "sections": 3,
+    "signal": 0.011
+   },
+   "name": "Primary somatosensory cortex, shoulder region 6b",
+   "major": "Isocortex"
+  },
+  "DLEnt2": {
+   "right": {
+    "mm2": 1.464,
+    "sections": 11,
+    "signal": -0.072
+   },
+   "left": {
+    "mm2": 1.025,
+    "sections": 10,
+    "signal": 0.01
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "PLCo3": {
+   "left": {
+    "mm2": 1.319,
+    "sections": 11,
+    "signal": 0.009
+   },
+   "right": {
+    "mm2": 1.432,
+    "sections": 12,
+    "signal": -0.183
+   },
+   "name": "Posterolateral cortical amygdaloid area 3",
+   "major": "OLF"
+  },
+  "BLV": {
+   "left": {
+    "mm2": 0.503,
+    "sections": 7,
+    "signal": 0.008
+   },
+   "right": {
+    "mm2": 0.49,
+    "sections": 8,
+    "signal": -0.19
+   },
+   "name": "Basolateral amygdaloid nucleus, ventral part",
+   "major": "CTXsp"
+  },
+  "STRv": {
+   "left": {
+    "mm2": 0.63,
+    "sections": 3,
+    "signal": -0.147
+   },
+   "right": {
+    "mm2": 0.52,
+    "sections": 3,
+    "signal": 0.007
+   },
+   "name": "Striatum ventral region",
+   "major": "STR"
+  },
+  "SluCA3": {
+   "left": {
+    "mm2": 0.835,
+    "sections": 14,
+    "signal": 0.007
+   },
+   "right": {
+    "mm2": 0.835,
+    "sections": 14,
+    "signal": -0.03
+   },
+   "name": "Field CA3 of the hippocampus- stratum lucidum of the hippocampus",
+   "major": "HPF"
+  },
+  "MOB": {
+   "left": {
+    "mm2": 5.734,
+    "sections": 4,
+    "signal": 0.0
+   },
+   "right": {
+    "mm2": 5.112,
+    "sections": 4,
+    "signal": -0.08
+   },
+   "name": "Main olfactory bulb",
+   "major": "OLF"
+  },
+  "AcbSh": {
+   "left": {
+    "mm2": 2.731,
+    "sections": 7,
+    "signal": -0.067
+   },
+   "right": {
+    "mm2": 3.36,
+    "sections": 7,
+    "signal": 0.0
+   },
+   "name": "Accumbens nucleus, shell region",
+   "major": "STR"
+  },
+  "LPO": {
+   "left": {
+    "mm2": 1.789,
+    "sections": 6,
+    "signal": -0.026
+   },
+   "right": {
+    "mm2": 1.801,
+    "sections": 6,
+    "signal": 0.0
+   },
+   "name": "Lateral preoptic area",
+   "major": "HY"
+  },
+  "mcpb": {
+   "left": {
+    "mm2": 0.691,
+    "sections": 5,
+    "signal": 0.0
+   },
+   "right": {
+    "mm2": 1.267,
+    "sections": 5,
+    "signal": -0.156
+   },
+   "name": "middle cerebellar peduncle",
+   "major": "other"
+  },
+  "AA": {
+   "left": {
+    "mm2": 1.848,
+    "sections": 7,
+    "signal": -0.031
+   },
+   "right": {
+    "mm2": 2.02,
+    "sections": 7,
+    "signal": -0.001
+   },
+   "name": "Anterior amygdaloid area",
+   "major": "STR"
+  },
+  "STr-m": {
+   "right": {
+    "mm2": 1.067,
+    "sections": 3,
+    "signal": -0.098
+   },
+   "left": {
+    "mm2": 0.744,
+    "sections": 2,
+    "signal": -0.002
+   },
+   "name": "Subiculum, transition area, molecular layer",
+   "major": "HPF"
+  },
+  "Tu": {
+   "left": {
+    "mm2": 0.648,
+    "sections": 3,
+    "signal": -0.004
+   },
+   "right": {
+    "mm2": 0.665,
+    "sections": 4,
+    "signal": -0.008
+   },
+   "name": "Olfactory tubercle",
+   "major": "STR"
+  },
+  "CTXsp": {
+   "left": {
+    "mm2": 0.677,
+    "sections": 7,
+    "signal": -0.004
+   },
+   "right": {
+    "mm2": 0.664,
+    "sections": 5,
+    "signal": -0.155
+   },
+   "name": "Cortical subplate",
+   "major": "CTXsp"
+  },
+  "sox": {
+   "left": {
+    "mm2": 0.517,
+    "sections": 12,
+    "signal": -0.005
+   },
+   "right": {
+    "mm2": 0.529,
+    "sections": 12,
+    "signal": -0.062
+   },
+   "name": "supraoptic decussation",
+   "major": "other"
+  },
+  "PaS2": {
+   "left": {
+    "mm2": 2.062,
+    "sections": 6,
+    "signal": -0.005
+   },
+   "right": {
+    "mm2": 2.198,
+    "sections": 6,
+    "signal": -0.046
+   },
+   "name": "Parasubiculum",
+   "major": "HPF"
+  },
+  "CnF": {
+   "left": {
+    "mm2": 0.671,
+    "sections": 2,
+    "signal": -0.017
+   },
+   "right": {
+    "mm2": 0.818,
+    "sections": 2,
+    "signal": -0.007
+   },
+   "name": "Cuneiform nucleus",
+   "major": "MB"
+  },
+  "CPc, i, d": {
+   "left": {
+    "mm2": 1.967,
+    "sections": 6,
+    "signal": -0.008
+   },
+   "right": {
+    "mm2": 2.01,
+    "sections": 5,
+    "signal": -0.105
+   },
+   "name": "Caudoputamen- caudal, intermediate, dorsal",
+   "major": "STR"
+  },
+  "fmi": {
+   "left": {
+    "mm2": 2.902,
+    "sections": 5,
+    "signal": -0.009
+   },
+   "right": {
+    "mm2": 2.974,
+    "sections": 5,
+    "signal": -0.055
+   },
+   "name": "forceps minor of the corpus callosum",
+   "major": "other"
+  },
+  "PyCA3": {
+   "left": {
+    "mm2": 3.118,
+    "sections": 15,
+    "signal": -0.013
+   },
+   "right": {
+    "mm2": 2.728,
+    "sections": 15,
+    "signal": -0.08
+   },
+   "name": "Field CA3 of the hippocampus- pyramidal",
+   "major": "HPF"
+  },
+  "Tu2": {
+   "left": {
+    "mm2": 1.82,
+    "sections": 11,
+    "signal": -0.014
+   },
+   "right": {
+    "mm2": 1.704,
+    "sections": 11,
+    "signal": -0.042
+   },
+   "name": "Olfactory tubercle 2",
+   "major": "STR"
+  },
+  "Tu3": {
+   "left": {
+    "mm2": 2.875,
+    "sections": 11,
+    "signal": -0.014
+   },
+   "right": {
+    "mm2": 3.077,
+    "sections": 11,
+    "signal": -0.048
+   },
+   "name": "Olfactory tubercle 3",
+   "major": "STR"
+  },
+  "V1M": {
+   "left": {
+    "mm2": 6.113,
+    "sections": 8,
+    "signal": -0.014
+   },
+   "right": {
+    "mm2": 5.462,
+    "sections": 8,
+    "signal": -0.298
+   },
+   "name": "Primary visual cortex, monocular area, layer16b",
+   "major": "Isocortex"
+  },
+  "MeAD": {
+   "left": {
+    "mm2": 0.522,
+    "sections": 4,
+    "signal": -0.015
+   },
+   "right": {
+    "mm2": 0.454,
+    "sections": 3,
+    "signal": -0.073
+   },
+   "name": "Medial amygdaloid nucleus, anterodorsal part",
+   "major": "STR"
+  },
+  "Pir2": {
+   "left": {
+    "mm2": 4.903,
+    "sections": 32,
+    "signal": -0.016
+   },
+   "right": {
+    "mm2": 5.171,
+    "sections": 31,
+    "signal": -0.137
+   },
+   "name": "Piriform cortex 2",
+   "major": "OLF"
+  },
+  "V1B": {
+   "left": {
+    "mm2": 6.995,
+    "sections": 8,
+    "signal": -0.016
+   },
+   "right": {
+    "mm2": 6.657,
+    "sections": 8,
+    "signal": -0.18
+   },
+   "name": "Primary visual cortex, binocular area, layer6b",
+   "major": "Isocortex"
+  },
+  "CPc, i, vl": {
+   "left": {
+    "mm2": 1.588,
+    "sections": 6,
+    "signal": -0.017
+   },
+   "right": {
+    "mm2": 1.716,
+    "sections": 5,
+    "signal": -0.068
+   },
+   "name": "Caudoputamen- caudal, intermediate, ventrolateral",
+   "major": "STR"
+  },
+  "Op": {
+   "left": {
+    "mm2": 1.653,
+    "sections": 12,
+    "signal": -0.017
+   },
+   "right": {
+    "mm2": 1.617,
+    "sections": 12,
+    "signal": -0.191
+   },
+   "name": "Optic layer of the superior colliculus",
+   "major": "MB"
+  },
+  "VO": {
+   "right": {
+    "mm2": 1.627,
+    "sections": 9,
+    "signal": -0.079
+   },
+   "left": {
+    "mm2": 1.689,
+    "sections": 8,
+    "signal": -0.02
+   },
+   "name": "Orbital cortex, ventral part",
+   "major": "Isocortex"
+  },
+  "BLA": {
+   "left": {
+    "mm2": 1.474,
+    "sections": 10,
+    "signal": -0.022
+   },
+   "right": {
+    "mm2": 1.427,
+    "sections": 10,
+    "signal": -0.218
+   },
+   "name": "Basolateral amygdaloid nucleus, anterior part",
+   "major": "CTXsp"
+  },
+  "AuV": {
+   "left": {
+    "mm2": 3.718,
+    "sections": 10,
+    "signal": -0.123
+   },
+   "right": {
+    "mm2": 4.407,
+    "sections": 10,
+    "signal": -0.024
+   },
+   "name": "Secondary auditory cortex, ventral area",
+   "major": "Isocortex"
+  },
+  "DIEnt2": {
+   "right": {
+    "mm2": 0.614,
+    "sections": 6,
+    "signal": -0.223
+   },
+   "left": {
+    "mm2": 0.699,
+    "sections": 5,
+    "signal": -0.024
+   },
+   "name": "Dorsal intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "AcbC": {
+   "left": {
+    "mm2": 3.3,
+    "sections": 8,
+    "signal": -0.044
+   },
+   "right": {
+    "mm2": 3.657,
+    "sections": 8,
+    "signal": -0.025
+   },
+   "name": "Accumbens nucleus, core region",
+   "major": "STR"
+  },
+  "DLEnt3": {
+   "right": {
+    "mm2": 1.834,
+    "sections": 11,
+    "signal": -0.164
+   },
+   "left": {
+    "mm2": 1.454,
+    "sections": 10,
+    "signal": -0.028
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "PrS2": {
+   "left": {
+    "mm2": 0.945,
+    "sections": 5,
+    "signal": -0.041
+   },
+   "right": {
+    "mm2": 0.939,
+    "sections": 5,
+    "signal": -0.03
+   },
+   "name": "Presubiculum",
+   "major": "HPF"
+  },
+  "PoDG": {
+   "left": {
+    "mm2": 2.148,
+    "sections": 16,
+    "signal": -0.033
+   },
+   "right": {
+    "mm2": 1.757,
+    "sections": 16,
+    "signal": -0.108
+   },
+   "name": "Polymorph",
+   "major": "HPF"
+  },
+  "MPA": {
+   "left": {
+    "mm2": 2.324,
+    "sections": 9,
+    "signal": -0.035
+   },
+   "right": {
+    "mm2": 2.033,
+    "sections": 9,
+    "signal": -0.035
+   },
+   "name": "Medial preoptic area",
+   "major": "HY"
+  },
+  "CPc, i, vm": {
+   "left": {
+    "mm2": 1.543,
+    "sections": 6,
+    "signal": -0.051
+   },
+   "right": {
+    "mm2": 1.414,
+    "sections": 5,
+    "signal": -0.037
+   },
+   "name": "Caudoputamen- caudal, intermediate, ventromedial",
+   "major": "STR"
+  },
+  "GI": {
+   "right": {
+    "mm2": 3.881,
+    "sections": 17,
+    "signal": -0.073
+   },
+   "left": {
+    "mm2": 4.015,
+    "sections": 17,
+    "signal": -0.04
+   },
+   "name": "Granular insular cortex",
+   "major": "Isocortex"
+  },
+  "CeM": {
+   "left": {
+    "mm2": 1.089,
+    "sections": 8,
+    "signal": -0.04
+   },
+   "right": {
+    "mm2": 0.869,
+    "sections": 7,
+    "signal": -0.143
+   },
+   "name": "Central amygdaloid nucleus, medial part",
+   "major": "STR"
+  },
+  "EA": {
+   "left": {
+    "mm2": 2.61,
+    "sections": 6,
+    "signal": -0.042
+   },
+   "right": {
+    "mm2": 2.486,
+    "sections": 6,
+    "signal": -0.136
+   },
+   "name": "Extension of the amygdala",
+   "major": "PAL"
+  },
+  "V2Lp": {
+   "left": {
+    "mm2": 0.972,
+    "sections": 3,
+    "signal": -0.043
+   },
+   "right": {
+    "mm2": 1.126,
+    "sections": 3,
+    "signal": -0.214
+   },
+   "name": "Secondary visual cortex, lateral area, posterior region, layer15",
+   "major": "Isocortex"
+  },
+  "RadCA3": {
+   "left": {
+    "mm2": 2.882,
+    "sections": 13,
+    "signal": -0.044
+   },
+   "right": {
+    "mm2": 3.077,
+    "sections": 13,
+    "signal": -0.064
+   },
+   "name": "Field CA3 of the hippocampus- radiatum",
+   "major": "HPF"
+  },
+  "CPi, dl, imd": {
+   "right": {
+    "mm2": 2.204,
+    "sections": 7,
+    "signal": -0.083
+   },
+   "left": {
+    "mm2": 1.761,
+    "sections": 6,
+    "signal": -0.045
+   },
+   "name": "Caudoputamen- intermediate, dorsolateral, intermedial dorsal",
+   "major": "STR"
+  },
+  "IPl": {
+   "left": {
+    "mm2": 1.626,
+    "sections": 12,
+    "signal": -0.048
+   },
+   "right": {
+    "mm2": 1.542,
+    "sections": 12,
+    "signal": -0.093
+   },
+   "name": "Internal plxiform",
+   "major": "OLF"
+  },
+  "ACo": {
+   "left": {
+    "mm2": 1.649,
+    "sections": 10,
+    "signal": -0.048
+   },
+   "right": {
+    "mm2": 1.91,
+    "sections": 10,
+    "signal": -0.168
+   },
+   "name": "Anterior cortical amygdaloid nucleus, layer3",
+   "major": "OLF"
+  },
+  "AHA": {
+   "left": {
+    "mm2": 0.574,
+    "sections": 3,
+    "signal": -0.051
+   },
+   "right": {
+    "mm2": 0.599,
+    "sections": 3,
+    "signal": -0.109
+   },
+   "name": "Anterior hypothalamic area, anterior part",
+   "major": "HY"
+  },
+  "STMPM": {
+   "left": {
+    "mm2": 0.469,
+    "sections": 3,
+    "signal": -0.134
+   },
+   "right": {
+    "mm2": 0.51,
+    "sections": 3,
+    "signal": -0.056
+   },
+   "name": "Bed nucleus of the stria terminalis, medial division, posteromedial part",
+   "major": "PAL"
+  },
+  "CPi, vl, v": {
+   "right": {
+    "mm2": 2.226,
+    "sections": 7,
+    "signal": -0.073
+   },
+   "left": {
+    "mm2": 2.138,
+    "sections": 6,
+    "signal": -0.059
+   },
+   "name": "Caudoputamen- intermediate, ventrolateral, ventral",
+   "major": "STR"
+  },
+  "BMA": {
+   "left": {
+    "mm2": 1.314,
+    "sections": 7,
+    "signal": -0.06
+   },
+   "right": {
+    "mm2": 1.292,
+    "sections": 7,
+    "signal": -0.216
+   },
+   "name": "Basomedial amygdaloid nucleus, anterior part",
+   "major": "CTXsp"
+  },
+  "CeC": {
+   "left": {
+    "mm2": 0.43,
+    "sections": 7,
+    "signal": -0.06
+   },
+   "right": {
+    "mm2": 0.457,
+    "sections": 7,
+    "signal": -0.167
+   },
+   "name": "Central amygdaloid nucleus, capsular part",
+   "major": "STR"
+  },
+  "PLCo1": {
+   "left": {
+    "mm2": 0.767,
+    "sections": 11,
+    "signal": -0.062
+   },
+   "right": {
+    "mm2": 0.963,
+    "sections": 12,
+    "signal": -0.06
+   },
+   "name": "Posterolateral cortical amygdaloid area 1",
+   "major": "OLF"
+  },
+  "DLEnt2/3": {
+   "left": {
+    "mm2": 1.19,
+    "sections": 7,
+    "signal": -0.06
+   },
+   "right": {
+    "mm2": 1.142,
+    "sections": 6,
+    "signal": -0.224
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "CPc, v": {
+   "left": {
+    "mm2": 3.275,
+    "sections": 9,
+    "signal": -0.061
+   },
+   "right": {
+    "mm2": 3.198,
+    "sections": 8,
+    "signal": -0.081
+   },
+   "name": "Caudoputamen- caudal, ventral",
+   "major": "STR"
+  },
+  "PMCo1": {
+   "left": {
+    "mm2": 0.694,
+    "sections": 9,
+    "signal": -0.061
+   },
+   "right": {
+    "mm2": 0.78,
+    "sections": 9,
+    "signal": -0.199
+   },
+   "name": "Posteromedial cortical amygdaloid area 1",
+   "major": "OLF"
+  },
+  "AID": {
+   "left": {
+    "mm2": 3.73,
+    "sections": 11,
+    "signal": -0.062
+   },
+   "right": {
+    "mm2": 3.67,
+    "sections": 11,
+    "signal": -0.182
+   },
+   "name": "Agranular insular cortex, dorsal part, layer5",
+   "major": "Isocortex"
+  },
+  "DIEnt3": {
+   "right": {
+    "mm2": 0.928,
+    "sections": 6,
+    "signal": -0.355
+   },
+   "left": {
+    "mm2": 0.884,
+    "sections": 5,
+    "signal": -0.062
+   },
+   "name": "Dorsal intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "ec": {
+   "left": {
+    "mm2": 10.929,
+    "sections": 34,
+    "signal": -0.097
+   },
+   "right": {
+    "mm2": 11.16,
+    "sections": 34,
+    "signal": -0.065
+   },
+   "name": "external capsule",
+   "major": "other"
+  },
+  "RadCA1": {
+   "left": {
+    "mm2": 6.613,
+    "sections": 15,
+    "signal": -0.09
+   },
+   "right": {
+    "mm2": 7.391,
+    "sections": 14,
+    "signal": -0.066
+   },
+   "name": "Field CA1 of the hippocampus- radiatum",
+   "major": "HPF"
+  },
+  "CPre": {
+   "left": {
+    "mm2": 1.569,
+    "sections": 3,
+    "signal": -0.217
+   },
+   "right": {
+    "mm2": 1.456,
+    "sections": 3,
+    "signal": -0.067
+   },
+   "name": "Caudoputamen- rostral extreme",
+   "major": "STR"
+  },
+  "CPi, vl, cvl": {
+   "right": {
+    "mm2": 1.596,
+    "sections": 7,
+    "signal": -0.14
+   },
+   "left": {
+    "mm2": 1.459,
+    "sections": 6,
+    "signal": -0.067
+   },
+   "name": "Caudoputamen- intermediate, ventrolateral, central ventrolateral",
+   "major": "STR"
+  },
+  "DIEnt1": {
+   "right": {
+    "mm2": 0.6,
+    "sections": 6,
+    "signal": -0.303
+   },
+   "left": {
+    "mm2": 0.564,
+    "sections": 5,
+    "signal": -0.067
+   },
+   "name": "Dorsal intermediate entorhinal cortex",
+   "major": "HPF"
+  },
+  "GrDG": {
+   "left": {
+    "mm2": 3.354,
+    "sections": 18,
+    "signal": -0.071
+   },
+   "right": {
+    "mm2": 3.674,
+    "sections": 18,
+    "signal": -0.109
+   },
+   "name": "Granule cell",
+   "major": "HPF"
+  },
+  "BMP": {
+   "left": {
+    "mm2": 1.238,
+    "sections": 7,
+    "signal": -0.071
+   },
+   "right": {
+    "mm2": 1.351,
+    "sections": 7,
+    "signal": -0.209
+   },
+   "name": "Basomedial amygdaloid nucleus, posterior part",
+   "major": "CTXsp"
+  },
+  "DLEnt1": {
+   "left": {
+    "mm2": 1.347,
+    "sections": 17,
+    "signal": -0.071
+   },
+   "right": {
+    "mm2": 1.679,
+    "sections": 17,
+    "signal": -0.163
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "VLPAG": {
+   "left": {
+    "mm2": 1.911,
+    "sections": 7,
+    "signal": -0.11
+   },
+   "right": {
+    "mm2": 1.973,
+    "sections": 7,
+    "signal": -0.071
+   },
+   "name": "Ventrolateral periaqueductal gray",
+   "major": "MB"
+  },
+  "V2Li": {
+   "left": {
+    "mm2": 2.48,
+    "sections": 3,
+    "signal": -0.071
+   },
+   "right": {
+    "mm2": 2.404,
+    "sections": 3,
+    "signal": -0.134
+   },
+   "name": "Secondary visual cortex, lateral area, intermediate region, layer2/3",
+   "major": "Isocortex"
+  },
+  "VP": {
+   "left": {
+    "mm2": 3.754,
+    "sections": 14,
+    "signal": -0.135
+   },
+   "right": {
+    "mm2": 3.948,
+    "sections": 14,
+    "signal": -0.073
+   },
+   "name": "Ventral pallidum",
+   "major": "PAL"
+  },
+  "RAPir3": {
+   "left": {
+    "mm2": 0.78,
+    "sections": 6,
+    "signal": -0.075
+   },
+   "right": {
+    "mm2": 0.619,
+    "sections": 6,
+    "signal": -0.151
+   },
+   "name": "Rostral amygdalopiriform area 3",
+   "major": "OLF"
+  },
+  "CPi, dm, im": {
+   "right": {
+    "mm2": 0.682,
+    "sections": 7,
+    "signal": -0.076
+   },
+   "left": {
+    "mm2": 0.654,
+    "sections": 6,
+    "signal": -0.163
+   },
+   "name": "Caudoputamen- intermediate, dorsomedial, intermedial",
+   "major": "STR"
+  },
+  "bsc": {
+   "left": {
+    "mm2": 0.747,
+    "sections": 9,
+    "signal": -0.338
+   },
+   "right": {
+    "mm2": 0.835,
+    "sections": 9,
+    "signal": -0.081
+   },
+   "name": "brachium of the superior colliculus",
+   "major": "other"
+  },
+  "OrCA1": {
+   "left": {
+    "mm2": 3.246,
+    "sections": 15,
+    "signal": -0.151
+   },
+   "right": {
+    "mm2": 3.772,
+    "sections": 14,
+    "signal": -0.083
+   },
+   "name": "Field CA1 of the hippocampus- oriens",
+   "major": "HPF"
+  },
+  "AIV": {
+   "left": {
+    "mm2": 2.667,
+    "sections": 11,
+    "signal": -0.089
+   },
+   "right": {
+    "mm2": 2.844,
+    "sections": 11,
+    "signal": -0.147
+   },
+   "name": "Agranular insular cortex, ventral part, layer5",
+   "major": "Isocortex"
+  },
+  "DI": {
+   "left": {
+    "mm2": 3.71,
+    "sections": 19,
+    "signal": -0.091
+   },
+   "right": {
+    "mm2": 3.596,
+    "sections": 18,
+    "signal": -0.148
+   },
+   "name": "Dysgranular insular cortex",
+   "major": "Isocortex"
+  },
+  "STIA": {
+   "left": {
+    "mm2": 0.997,
+    "sections": 7,
+    "signal": -0.091
+   },
+   "right": {
+    "mm2": 0.999,
+    "sections": 7,
+    "signal": -0.27
+   },
+   "name": "Bed nucleus of the stria terminalis, intraamygdaloid",
+   "major": "PAL"
+  },
+  "ONL": {
+   "right": {
+    "mm2": 3.008,
+    "sections": 16,
+    "signal": -0.116
+   },
+   "left": {
+    "mm2": 2.728,
+    "sections": 13,
+    "signal": -0.093
+   },
+   "name": "olfactory nerve layer",
+   "major": "other"
+  },
+  "CPi, vl, imv": {
+   "right": {
+    "mm2": 1.846,
+    "sections": 7,
+    "signal": -0.096
+   },
+   "left": {
+    "mm2": 1.652,
+    "sections": 6,
+    "signal": -0.094
+   },
+   "name": "Caudoputamen- intermediate, ventrolateral, intermedial ventral",
+   "major": "STR"
+  },
+  "CPc, i": {
+   "right": {
+    "mm2": 2.221,
+    "sections": 3,
+    "signal": -0.107
+   },
+   "left": {
+    "mm2": 1.979,
+    "sections": 3,
+    "signal": -0.094
+   },
+   "name": "Caudoputamen- caudal, intermediate",
+   "major": "STR"
+  },
+  "CxA1": {
+   "right": {
+    "mm2": 0.796,
+    "sections": 10,
+    "signal": -0.28
+   },
+   "left": {
+    "mm2": 0.621,
+    "sections": 9,
+    "signal": -0.099
+   },
+   "name": "Cortex-amygdala transition zone Layer1",
+   "major": "OLF"
+  },
+  "PyCA1": {
+   "left": {
+    "mm2": 1.466,
+    "sections": 15,
+    "signal": -0.099
+   },
+   "right": {
+    "mm2": 1.515,
+    "sections": 14,
+    "signal": -0.157
+   },
+   "name": "Field CA1 of the hippocampus- pyramidal",
+   "major": "HPF"
+  },
+  "Pir3": {
+   "left": {
+    "mm2": 12.857,
+    "sections": 32,
+    "signal": -0.1
+   },
+   "right": {
+    "mm2": 13.379,
+    "sections": 31,
+    "signal": -0.302
+   },
+   "name": "Piriform cortex 3",
+   "major": "OLF"
+  },
+  "aca": {
+   "left": {
+    "mm2": 0.997,
+    "sections": 13,
+    "signal": -0.1
+   },
+   "right": {
+    "mm2": 1.0,
+    "sections": 13,
+    "signal": -0.16
+   },
+   "name": "anterior commissure, anterior part",
+   "major": "other"
+  },
+  "MBmot": {
+   "left": {
+    "mm2": 0.951,
+    "sections": 1,
+    "signal": -0.111
+   },
+   "right": {
+    "mm2": 0.474,
+    "sections": 1,
+    "signal": -0.1
+   },
+   "name": "Midbrain, motor related",
+   "major": "MB"
+  },
+  "CPr, l, ls": {
+   "left": {
+    "mm2": 2.052,
+    "sections": 4,
+    "signal": -0.147
+   },
+   "right": {
+    "mm2": 1.051,
+    "sections": 3,
+    "signal": -0.103
+   },
+   "name": "Caudoputamen- rostral, lateral, lateral strip",
+   "major": "STR"
+  },
+  "CeL": {
+   "right": {
+    "mm2": 0.675,
+    "sections": 8,
+    "signal": -0.207
+   },
+   "left": {
+    "mm2": 0.597,
+    "sections": 7,
+    "signal": -0.105
+   },
+   "name": "Central amygdaloid nucleus, lateral part",
+   "major": "STR"
+  },
+  "MePV ": {
+   "left": {
+    "mm2": 0.943,
+    "sections": 7,
+    "signal": -0.105
+   },
+   "right": {
+    "mm2": 1.041,
+    "sections": 7,
+    "signal": -0.205
+   },
+   "name": "Medial amygdaloid nucleus, posteroventral part",
+   "major": "STR"
+  },
+  "VCl": {
+   "left": {
+    "mm2": 0.574,
+    "sections": 13,
+    "signal": -0.107
+   },
+   "right": {
+    "mm2": 0.562,
+    "sections": 13,
+    "signal": -0.176
+   },
+   "name": "Ventral claustrum",
+   "major": "CTXsp"
+  },
+  "DTT3": {
+   "left": {
+    "mm2": 0.831,
+    "sections": 7,
+    "signal": -0.108
+   },
+   "right": {
+    "mm2": 0.818,
+    "sections": 7,
+    "signal": -0.167
+   },
+   "name": "Dorsal tenia tecta",
+   "major": "OLF"
+  },
+  "CEnt1": {
+   "left": {
+    "mm2": 1.237,
+    "sections": 4,
+    "signal": -0.112
+   },
+   "right": {
+    "mm2": 2.052,
+    "sections": 4,
+    "signal": -0.124
+   },
+   "name": "Caudomedial entothinal cortex",
+   "major": "HPF"
+  },
+  "TeA": {
+   "right": {
+    "mm2": 8.625,
+    "sections": 18,
+    "signal": -0.113
+   },
+   "left": {
+    "mm2": 6.44,
+    "sections": 17,
+    "signal": -0.122
+   },
+   "name": "Temporal association cortex, layer2/3",
+   "major": "Isocortex"
+  },
+  "Ect": {
+   "right": {
+    "mm2": 8.045,
+    "sections": 23,
+    "signal": -0.233
+   },
+   "left": {
+    "mm2": 6.414,
+    "sections": 21,
+    "signal": -0.115
+   },
+   "name": "Ectorhinal cortex",
+   "major": "Isocortex"
+  },
+  "OrCA3": {
+   "left": {
+    "mm2": 5.965,
+    "sections": 16,
+    "signal": -0.121
+   },
+   "right": {
+    "mm2": 6.124,
+    "sections": 16,
+    "signal": -0.116
+   },
+   "name": "Field CA3 of the hippocampus- oriens",
+   "major": "HPF"
+  },
+  "PRh": {
+   "right": {
+    "mm2": 7.03,
+    "sections": 21,
+    "signal": -0.272
+   },
+   "left": {
+    "mm2": 5.827,
+    "sections": 20,
+    "signal": -0.118
+   },
+   "name": "Perihinal cortex, layer2/3",
+   "major": "Isocortex"
+  },
+  "MePD": {
+   "right": {
+    "mm2": 1.47,
+    "sections": 7,
+    "signal": -0.271
+   },
+   "left": {
+    "mm2": 1.214,
+    "sections": 6,
+    "signal": -0.123
+   },
+   "name": "Medial amygdaloid nucleus, posterodorsal part",
+   "major": "STR"
+  },
+  "CPr, l, vm": {
+   "left": {
+    "mm2": 1.663,
+    "sections": 4,
+    "signal": -0.136
+   },
+   "right": {
+    "mm2": 0.969,
+    "sections": 3,
+    "signal": -0.124
+   },
+   "name": "Caudoputamen- rostra,l lateral, ventromedial",
+   "major": "STR"
+  },
+  "AHiAL": {
+   "left": {
+    "mm2": 1.417,
+    "sections": 4,
+    "signal": -0.124
+   },
+   "right": {
+    "mm2": 1.444,
+    "sections": 5,
+    "signal": -0.224
+   },
+   "name": "Amygdalohippocampal area, anterolateral part",
+   "major": "CTXsp"
+  },
+  "CxA2": {
+   "right": {
+    "mm2": 0.519,
+    "sections": 10,
+    "signal": -0.176
+   },
+   "left": {
+    "mm2": 0.443,
+    "sections": 9,
+    "signal": -0.125
+   },
+   "name": "Cortex-amygdala transition zone Layer2",
+   "major": "OLF"
+  },
+  "Zo": {
+   "left": {
+    "mm2": 1.054,
+    "sections": 10,
+    "signal": -0.125
+   },
+   "right": {
+    "mm2": 1.112,
+    "sections": 10,
+    "signal": -0.166
+   },
+   "name": "Zonal layer of superior colliculus",
+   "major": "MB"
+  },
+  "LAcbSh": {
+   "right": {
+    "mm2": 1.53,
+    "sections": 7,
+    "signal": -0.126
+   },
+   "left": {
+    "mm2": 1.389,
+    "sections": 6,
+    "signal": -0.154
+   },
+   "name": "Lateral accumbens, shell region",
+   "major": "STR"
+  },
+  "opt": {
+   "left": {
+    "mm2": 2.846,
+    "sections": 16,
+    "signal": -0.126
+   },
+   "right": {
+    "mm2": 3.121,
+    "sections": 16,
+    "signal": -0.163
+   },
+   "name": "optic tract",
+   "major": "other"
+  },
+  "Cl": {
+   "left": {
+    "mm2": 0.525,
+    "sections": 4,
+    "signal": -0.128
+   },
+   "right": {
+    "mm2": 0.496,
+    "sections": 4,
+    "signal": -0.147
+   },
+   "name": "Claustrum",
+   "major": "CTXsp"
+  },
+  "VEn": {
+   "left": {
+    "mm2": 0.865,
+    "sections": 11,
+    "signal": -0.13
+   },
+   "right": {
+    "mm2": 0.866,
+    "sections": 10,
+    "signal": -0.294
+   },
+   "name": "Ventral endopiriform nucleus",
+   "major": "CTXsp"
+  },
+  "DEn ": {
+   "left": {
+    "mm2": 4.499,
+    "sections": 36,
+    "signal": -0.132
+   },
+   "right": {
+    "mm2": 4.605,
+    "sections": 35,
+    "signal": -0.222
+   },
+   "name": "Dorsal endopiriform nucleus",
+   "major": "CTXsp"
+  },
+  "CPc, d, vm": {
+   "left": {
+    "mm2": 0.733,
+    "sections": 4,
+    "signal": -0.178
+   },
+   "right": {
+    "mm2": 0.54,
+    "sections": 3,
+    "signal": -0.133
+   },
+   "name": "Caudoputamen- caudal, dorsal, ventromedial",
+   "major": "STR"
+  },
+  "LmolCA1": {
+   "left": {
+    "mm2": 4.047,
+    "sections": 15,
+    "signal": -0.138
+   },
+   "right": {
+    "mm2": 4.153,
+    "sections": 15,
+    "signal": -0.141
+   },
+   "name": "Field CA1 of the hippocampus- lacunosum moleculare",
+   "major": "HPF"
+  },
+  "DLEnt5": {
+   "left": {
+    "mm2": 2.023,
+    "sections": 17,
+    "signal": -0.141
+   },
+   "right": {
+    "mm2": 2.201,
+    "sections": 17,
+    "signal": -0.275
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "MoDG": {
+   "left": {
+    "mm2": 8.001,
+    "sections": 18,
+    "signal": -0.15
+   },
+   "right": {
+    "mm2": 7.742,
+    "sections": 18,
+    "signal": -0.158
+   },
+   "name": "Molecular",
+   "major": "HPF"
+  },
+  "CPi, vm, v": {
+   "right": {
+    "mm2": 1.533,
+    "sections": 7,
+    "signal": -0.171
+   },
+   "left": {
+    "mm2": 1.319,
+    "sections": 6,
+    "signal": -0.151
+   },
+   "name": "Caudoputamen- intermediate, ventromedial, ventral",
+   "major": "STR"
+  },
+  "acp": {
+   "left": {
+    "mm2": 0.603,
+    "sections": 6,
+    "signal": -0.151
+   },
+   "right": {
+    "mm2": 0.579,
+    "sections": 6,
+    "signal": -0.162
+   },
+   "name": "anterior commissure, posterior limb",
+   "major": "other"
+  },
+  "AOM": {
+   "left": {
+    "mm2": 1.177,
+    "sections": 8,
+    "signal": -0.153
+   },
+   "right": {
+    "mm2": 1.016,
+    "sections": 8,
+    "signal": -0.222
+   },
+   "name": "Anterior olfactory area medial part",
+   "major": "OLF"
+  },
+  "DLEnt6a": {
+   "left": {
+    "mm2": 0.834,
+    "sections": 17,
+    "signal": -0.158
+   },
+   "right": {
+    "mm2": 0.993,
+    "sections": 17,
+    "signal": -0.187
+   },
+   "name": "Dorsolateral entorhinal cortex",
+   "major": "HPF"
+  },
+  "CxA3": {
+   "left": {
+    "mm2": 1.122,
+    "sections": 9,
+    "signal": -0.159
+   },
+   "right": {
+    "mm2": 1.143,
+    "sections": 9,
+    "signal": -0.159
+   },
+   "name": "Cortex-amygdala transition zone Layer3",
+   "major": "OLF"
+  },
+  "IPACL": {
+   "left": {
+    "mm2": 1.103,
+    "sections": 7,
+    "signal": -0.166
+   },
+   "right": {
+    "mm2": 1.108,
+    "sections": 7,
+    "signal": -0.22
+   },
+   "name": "Interstitial nucleus of the posterior limb of the anterior commissure, lateral part",
+   "major": "STR"
+  },
+  "CPi, vl, vt": {
+   "right": {
+    "mm2": 3.622,
+    "sections": 7,
+    "signal": -0.199
+   },
+   "left": {
+    "mm2": 3.301,
+    "sections": 6,
+    "signal": -0.168
+   },
+   "name": "Caudoputamen- intermediate, ventrolateral, ventral tip",
+   "major": "STR"
+  },
+  "fmj": {
+   "left": {
+    "mm2": 0.408,
+    "sections": 3,
+    "signal": -0.201
+   },
+   "right": {
+    "mm2": 0.402,
+    "sections": 3,
+    "signal": -0.173
+   },
+   "name": "forceps major of the corpus callosum",
+   "major": "other"
+  },
+  "ILL": {
+   "left": {
+    "mm2": 0.808,
+    "sections": 3,
+    "signal": -0.175
+   },
+   "right": {
+    "mm2": 0.746,
+    "sections": 3,
+    "signal": -0.423
+   },
+   "name": "Intermediate nucleus of the lateral lemniscus",
+   "major": "P"
+  },
+  "CPce": {
+   "right": {
+    "mm2": 1.895,
+    "sections": 4,
+    "signal": -0.178
+   },
+   "left": {
+    "mm2": 0.982,
+    "sections": 3,
+    "signal": -0.281
+   },
+   "name": "Caudoputamen- caudal extreme",
+   "major": "STR"
+  },
+  "GrO": {
+   "left": {
+    "mm2": 6.198,
+    "sections": 12,
+    "signal": -0.251
+   },
+   "right": {
+    "mm2": 6.165,
+    "sections": 12,
+    "signal": -0.182
+   },
+   "name": "Granule cell",
+   "major": "OLF"
+  },
+  "LaDL": {
+   "left": {
+    "mm2": 0.778,
+    "sections": 7,
+    "signal": -0.182
+   },
+   "right": {
+    "mm2": 0.926,
+    "sections": 8,
+    "signal": -0.271
+   },
+   "name": "Lateral amygdaloid nucleus, dorsolateral part",
+   "major": "CTXsp"
+  },
+  "aci": {
+   "left": {
+    "mm2": 1.896,
+    "sections": 16,
+    "signal": -0.187
+   },
+   "right": {
+    "mm2": 1.775,
+    "sections": 16,
+    "signal": -0.211
+   },
+   "name": "anterior commissure, intrabulbar part",
+   "major": "other"
+  },
+  "CPc, d, dm": {
+   "left": {
+    "mm2": 0.889,
+    "sections": 6,
+    "signal": -0.451
+   },
+   "right": {
+    "mm2": 0.839,
+    "sections": 6,
+    "signal": -0.189
+   },
+   "name": "Caudoputamen- caudal, dorsal, dorsomedial",
+   "major": "STR"
+  },
+  "BLP": {
+   "left": {
+    "mm2": 1.728,
+    "sections": 10,
+    "signal": -0.192
+   },
+   "right": {
+    "mm2": 1.807,
+    "sections": 10,
+    "signal": -0.359
+   },
+   "name": "Basolateral amygdaloid nucleus, posterior part",
+   "major": "CTXsp"
+  },
+  "lo": {
+   "left": {
+    "mm2": 2.039,
+    "sections": 25,
+    "signal": -0.268
+   },
+   "right": {
+    "mm2": 2.311,
+    "sections": 25,
+    "signal": -0.196
+   },
+   "name": "lateral olfactory tract",
+   "major": "other"
+  },
+  "AIP": {
+   "left": {
+    "mm2": 2.51,
+    "sections": 11,
+    "signal": -0.2
+   },
+   "right": {
+    "mm2": 2.468,
+    "sections": 10,
+    "signal": -0.221
+   },
+   "name": "Agranular insular cortex, posterior part, layer5",
+   "major": "Isocortex"
+  },
+  "IPACM": {
+   "left": {
+    "mm2": 0.549,
+    "sections": 7,
+    "signal": -0.218
+   },
+   "right": {
+    "mm2": 0.544,
+    "sections": 7,
+    "signal": -0.204
+   },
+   "name": "Interstitial nucleus of the posterior limb of the anterior commissure, medial part",
+   "major": "STR"
+  },
+  "SuG": {
+   "left": {
+    "mm2": 2.074,
+    "sections": 11,
+    "signal": -0.225
+   },
+   "right": {
+    "mm2": 2.374,
+    "sections": 11,
+    "signal": -0.205
+   },
+   "name": "Superficial gray layer of the superior colliculus",
+   "major": "MB"
+  },
+  "LaVL": {
+   "left": {
+    "mm2": 0.421,
+    "sections": 5,
+    "signal": -0.211
+   },
+   "right": {
+    "mm2": 0.433,
+    "sections": 5,
+    "signal": -0.316
+   },
+   "name": "Lateral amygdaloid nucleus, ventrolateral part",
+   "major": "CTXsp"
+  },
+  "st": {
+   "left": {
+    "mm2": 1.377,
+    "sections": 13,
+    "signal": -0.325
+   },
+   "right": {
+    "mm2": 1.544,
+    "sections": 13,
+    "signal": -0.226
+   },
+   "name": "stria terminalis",
+   "major": "other"
+  },
+  "PL": {
+   "left": {
+    "mm2": 0.463,
+    "sections": 4,
+    "signal": -0.234
+   },
+   "right": {
+    "mm2": 0.422,
+    "sections": 4,
+    "signal": -0.38
+   },
+   "name": "Paralemniscal nucleus",
+   "major": "P"
+  },
+  "CPc, d": {
+   "right": {
+    "mm2": 0.731,
+    "sections": 3,
+    "signal": -0.371
+   },
+   "left": {
+    "mm2": 0.636,
+    "sections": 3,
+    "signal": -0.236
+   },
+   "name": "Caudoputamen- caudal, dorsal",
+   "major": "STR"
+  },
+  "fi": {
+   "left": {
+    "mm2": 2.446,
+    "sections": 13,
+    "signal": -0.238
+   },
+   "right": {
+    "mm2": 2.512,
+    "sections": 13,
+    "signal": -0.277
+   },
+   "name": "fimbria of the hippocampus",
+   "major": "other"
+  },
+  "Tu1": {
+   "left": {
+    "mm2": 2.448,
+    "sections": 11,
+    "signal": -0.241
+   },
+   "right": {
+    "mm2": 2.12,
+    "sections": 11,
+    "signal": -0.282
+   },
+   "name": "Olfactory tubercle 1 ",
+   "major": "STR"
+  },
+  "STr-sr": {
+   "right": {
+    "mm2": 0.614,
+    "sections": 2,
+    "signal": -0.244
+   },
+   "left": {
+    "mm2": 0.444,
+    "sections": 1,
+    "signal": -0.283
+   },
+   "name": "Subiculum, transition area, stratum radiatum",
+   "major": "HPF"
+  },
+  "DCIC": {
+   "left": {
+    "mm2": 0.88,
+    "sections": 2,
+    "signal": -0.246
+   },
+   "right": {
+    "mm2": 0.778,
+    "sections": 2,
+    "signal": -0.346
+   },
+   "name": "Dorsal cortex of the inferior colliculus",
+   "major": "MB"
+  },
+  "ASt ": {
+   "left": {
+    "mm2": 0.712,
+    "sections": 9,
+    "signal": -0.263
+   },
+   "right": {
+    "mm2": 0.838,
+    "sections": 9,
+    "signal": -0.553
+   },
+   "name": "Amygdalostriatal transition area",
+   "major": "STR"
+  },
+  "sm": {
+   "left": {
+    "mm2": 0.645,
+    "sections": 9,
+    "signal": -0.27
+   },
+   "right": {
+    "mm2": 0.653,
+    "sections": 9,
+    "signal": -0.284
+   },
+   "name": "stria medullaris",
+   "major": "other"
+  },
+  "V2MMp": {
+   "left": {
+    "mm2": 2.385,
+    "sections": 7,
+    "signal": -0.298
+   },
+   "right": {
+    "mm2": 2.577,
+    "sections": 6,
+    "signal": -0.305
+   },
+   "name": "Secondary visual cortex, mediomedial area, posterior region, layer1",
+   "major": "Isocortex"
+  },
+  "D3V": {
+   "left": {
+    "mm2": 0.708,
+    "sections": 16,
+    "signal": -0.388
+   },
+   "right": {
+    "mm2": 0.777,
+    "sections": 17,
+    "signal": -0.484
+   },
+   "name": "dorsal third ventricle",
+   "major": "other"
+  },
+  "LV": {
+   "left": {
+    "mm2": 2.48,
+    "sections": 28,
+    "signal": -0.488
+   },
+   "right": {
+    "mm2": 3.075,
+    "sections": 27,
+    "signal": -0.613
+   },
+   "name": "lateral ventricle",
+   "major": "other"
+  }
+ },
+ "ranked": [
+  "A24a2 (Cg2)",
+  "A24a (IL)",
+  "A24b (Cg1)",
+  "A24b2 (Cg1)",
+  "A25 (DP)",
+  "CPi, dm, dl",
+  "CL",
+  "CPi, dm, dt",
+  "CPi, dm, cd",
+  "CPr, m",
+  "STh",
+  "MS",
+  "RMC",
+  "LPMR",
+  "A29c (RSGc)",
+  "ZIV",
+  "ZID",
+  "VDB",
+  "PaR",
+  "APTV",
+  "CPr, imd",
+  "ZI",
+  "PaF",
+  "gcc",
+  "VL",
+  "MnR",
+  "RPC",
+  "cc",
+  "LHb",
+  "APT",
+  "p1PAG",
+  "F",
+  "MDL",
+  "DLG",
+  "ts",
+  "LPLR",
+  "PMnR",
+  "HDB",
+  "InWh",
+  "mt",
+  "VPM",
+  "DpG",
+  "EP",
+  "ml",
+  "A30 (RSD)",
+  "PaS3",
+  "PR",
+  "VM",
+  "PrGMC",
+  "MO",
+  "Post1",
+  "RtTg",
+  "AM",
+  "p1Rt",
+  "PnO",
+  "LDDM",
+  "SNCD",
+  "RRF",
+  "A29a (RSGa)",
+  "PHnv",
+  "mRt",
+  "VPPC",
+  "VPMv",
+  "Gl",
+  "PnC",
+  "LDVL",
+  "VPL",
+  "ns",
+  "VPMd",
+  "Po",
+  "MEnt",
+  "fr",
+  "V2MMa",
+  "CPr, imv",
+  "VTT1",
+  "AHiPM",
+  "RIs",
+  "DMTg",
+  "SFi ",
+  "Re",
+  "EPl",
+  "S1Tr",
+  "CEnt5",
+  "VIEnt5/6",
+  "PHnd",
+  "Post2",
+  "BIC",
+  "CEnt3",
+  "V2La",
+  "Pr5VL",
+  "MGV",
+  "APTD",
+  "A32 (PrL)",
+  "FrC3",
+  "PLCo2",
+  "Rt",
+  "cg",
+  "VLL",
+  "PC",
+  "PBP",
+  "DpWh",
+  "OrCA2",
+  "scp",
+  "LPtA",
+  "CPc, d, dl",
+  "M2",
+  "S1BF",
+  "MPtA",
+  "M1",
+  "PSTh",
+  "cp",
+  "SNR",
+  "ll",
+  "CIC",
+  "tfp",
+  "AOD",
+  "CPi, dl, d",
+  "VMHSh",
+  "S1ULp",
+  "lfp",
+  "LPAG",
+  "PAG",
+  "CEnt2",
+  "Pr5",
+  "PLH",
+  "V2ML",
+  "S1FL",
+  "df",
+  "S1HL",
+  "PMCo3",
+  "PVG",
+  "CM",
+  "LSI",
+  "PTg",
+  "DIEnt5",
+  "S1",
+  "ECIC",
+  "SubCV",
+  "AOP",
+  "VIEnt1",
+  "AO1",
+  "DLL",
+  "LSD",
+  "P",
+  "SIB",
+  "S1DZ",
+  "AuD",
+  "ic",
+  "LDB",
+  "V1",
+  "DS",
+  "ECIC1",
+  "DS-sp",
+  "xscp",
+  "DLPAG",
+  "MDC",
+  "ECIC3",
+  "Au1",
+  "DMPAG",
+  "isRt",
+  "LMolCA2",
+  "Fl-mo",
+  "MDM",
+  "VIEnt2",
+  "LH",
+  "LSV",
+  "IEn",
+  "InG",
+  "Post3",
+  "DLO",
+  "SubB",
+  "s5",
+  "MiTg",
+  "alv",
+  "VS",
+  "dhc",
+  "OLF",
+  "AOL",
+  "CPi, vm, cvm",
+  "PoT",
+  "Pir1",
+  "CPi, vm, vm",
+  "vhc",
+  "APir3",
+  "VIEnt3",
+  "AOE",
+  "S1J",
+  "f",
+  "PMCo2",
+  "MB",
+  "Mi",
+  "RadCA2",
+  "SHy ",
+  "PrCnF",
+  "AHC",
+  "S2",
+  "PaS1",
+  "DM",
+  "LO",
+  "STr-sp",
+  "FrA",
+  "Pn",
+  "A29b (RSGb)",
+  "GP",
+  "S1Sh",
+  "DLEnt2",
+  "PLCo3",
+  "BLV",
+  "STRv",
+  "SluCA3",
+  "MOB",
+  "AcbSh",
+  "LPO",
+  "mcpb",
+  "AA",
+  "STr-m",
+  "Tu",
+  "CTXsp",
+  "sox",
+  "PaS2",
+  "CnF",
+  "CPc, i, d",
+  "fmi",
+  "PyCA3",
+  "Tu2",
+  "Tu3",
+  "V1M",
+  "MeAD",
+  "Pir2",
+  "V1B",
+  "CPc, i, vl",
+  "Op",
+  "VO",
+  "BLA",
+  "AuV",
+  "DIEnt2",
+  "AcbC",
+  "DLEnt3",
+  "PrS2",
+  "PoDG",
+  "MPA",
+  "CPc, i, vm",
+  "GI",
+  "CeM",
+  "EA",
+  "V2Lp",
+  "RadCA3",
+  "CPi, dl, imd",
+  "IPl",
+  "ACo",
+  "AHA",
+  "STMPM",
+  "CPi, vl, v",
+  "BMA",
+  "CeC",
+  "PLCo1",
+  "DLEnt2/3",
+  "CPc, v",
+  "PMCo1",
+  "AID",
+  "DIEnt3",
+  "ec",
+  "RadCA1",
+  "CPre",
+  "CPi, vl, cvl",
+  "DIEnt1",
+  "GrDG",
+  "BMP",
+  "DLEnt1",
+  "VLPAG",
+  "V2Li",
+  "VP",
+  "RAPir3",
+  "CPi, dm, im",
+  "bsc",
+  "OrCA1",
+  "AIV",
+  "DI",
+  "STIA",
+  "ONL",
+  "CPi, vl, imv",
+  "CPc, i",
+  "CxA1",
+  "PyCA1",
+  "Pir3",
+  "aca",
+  "MBmot",
+  "CPr, l, ls",
+  "CeL",
+  "MePV ",
+  "VCl",
+  "DTT3",
+  "CEnt1",
+  "TeA",
+  "Ect",
+  "OrCA3",
+  "PRh",
+  "MePD",
+  "CPr, l, vm",
+  "AHiAL",
+  "CxA2",
+  "Zo",
+  "LAcbSh",
+  "opt",
+  "Cl",
+  "VEn",
+  "DEn ",
+  "CPc, d, vm",
+  "LmolCA1",
+  "DLEnt5",
+  "MoDG",
+  "CPi, vm, v",
+  "acp",
+  "AOM",
+  "DLEnt6a",
+  "CxA3",
+  "IPACL",
+  "CPi, vl, vt",
+  "fmj",
+  "ILL",
+  "CPce",
+  "GrO",
+  "LaDL",
+  "aci",
+  "CPc, d, dm",
+  "BLP",
+  "lo",
+  "AIP",
+  "IPACM",
+  "SuG",
+  "LaVL",
+  "st",
+  "PL",
+  "CPc, d",
+  "fi",
+  "Tu1",
+  "STr-sr",
+  "DCIC",
+  "ASt ",
+  "sm",
+  "V2MMp",
+  "D3V",
+  "LV"
+ ],
+ "injected": [
+  "A24a2 (Cg2)",
+  "A24a (IL)",
+  "A24b (Cg1)",
+  "A24b2 (Cg1)"
+ ],
+ "profile": [
+  {
+   "ap_um": 3300.4,
+   "left": 0.575,
+   "right": -0.082
+  },
+  {
+   "ap_um": 3452.6,
+   "left": 0.18,
+   "right": 0.68
+  },
+  {
+   "ap_um": 3667.4,
+   "left": 0.418,
+   "right": 1.564
+  },
+  {
+   "ap_um": 3844.3,
+   "left": 0.444,
+   "right": 2.303
+  },
+  {
+   "ap_um": 4027.7,
+   "left": 3.408,
+   "right": 0.64
+  },
+  {
+   "ap_um": 4201.2,
+   "left": 4.579,
+   "right": 1.43
+  },
+  {
+   "ap_um": 4357.7,
+   "left": 5.87,
+   "right": 2.287
+  },
+  {
+   "ap_um": 4548.3,
+   "left": 11.668,
+   "right": 10.235
+  },
+  {
+   "ap_um": 4708.0,
+   "left": 18.604,
+   "right": 15.998
+  },
+  {
+   "ap_um": 4876.8,
+   "left": 16.903,
+   "right": 22.511
+  },
+  {
+   "ap_um": 5052.4,
+   "left": 19.409,
+   "right": 13.18
+  },
+  {
+   "ap_um": 5231.7,
+   "left": 17.494,
+   "right": 4.762
+  },
+  {
+   "ap_um": 5415.0,
+   "left": 9.454,
+   "right": 1.464
+  },
+  {
+   "ap_um": 5581.0,
+   "left": 8.482,
+   "right": 1.265
+  },
+  {
+   "ap_um": 5733.1,
+   "left": 1.823,
+   "right": 5.852
+  },
+  {
+   "ap_um": 5878.6,
+   "left": 4.891,
+   "right": 1.362
+  },
+  {
+   "ap_um": 6035.6,
+   "left": 1.641,
+   "right": 3.382
+  }
+ ]
+}

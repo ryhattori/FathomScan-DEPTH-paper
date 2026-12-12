@@ -1,0 +1,14 @@
+{
+ "section_number": 24,
+ "slide": 2,
+ "ap_mm": 5.961658960196122,
+ "um_per_px": 10.135412436724424,
+ "dice_unsnapped": 0.9140696584482195,
+ "dice_snapped": 0.9776974473374258,
+ "pieces": 0,
+ "image_px": [
+  692,
+  1052
+ ],
+ "note": "touching pieces cut apart; pieces set as DEPTH read them"
+}

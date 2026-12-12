@@ -1,0 +1,637 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GT Atlas Refine</title>
+<style>
+:root { --bg:#14161a; --panel:#1d2026; --line:#2e333b; --fg:#e4e6ea; --dim:#9aa1ab; --accent:#f2c94c; --cyan:#3fd4f0; --bad:#ff6b6b; --ok:#6fd08c; color-scheme: dark; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+@media (max-width: 800px) { body { flex-direction: column; } #view { flex: none; height: 62vh; } #side { width: auto; border-left: 0; border-top: 1px solid var(--line); } }
+html, body { height: 100%; margin: 0; }
+body { background: var(--bg); color: var(--fg); font: 13px/1.4 system-ui, "Segoe UI", sans-serif; display: flex; }
+#view { flex: 1; min-width: 0; overflow: auto; position: relative; background: #000; }
+#stage { position: relative; display: inline-block; margin: 12px; }
+#cv { display: block; image-rendering: pixelated; cursor: crosshair; }
+#side { width: 330px; flex: none; background: var(--panel); border-left: 1px solid var(--line); overflow-y: auto; padding: 10px 12px 40px; display: flex; flex-direction: column; gap: 10px; }
+h1 { font-size: 15px; margin: 0; letter-spacing: .02em; }
+fieldset { border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; margin: 0; display: flex; flex-direction: column; gap: 6px; }
+legend { color: var(--dim); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding: 0 4px; }
+.row { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }
+.row > label { color: var(--dim); }
+button, select, input[type=text], input[type=number], textarea { background: #262a31; color: var(--fg); border: 1px solid var(--line); border-radius: 4px; padding: 4px 7px; font: inherit; }
+button { cursor: pointer; }
+button:hover { border-color: var(--dim); }
+button.on { background: var(--accent); color: #111; border-color: var(--accent); }
+input[type=number] { width: 70px; }
+input[type=range] { flex: 1; min-width: 80px; }
+textarea { width: 100%; min-height: 44px; resize: vertical; }
+.hint { color: var(--dim); font-size: 12px; }
+#hover { min-height: 2.6em; color: var(--accent); }
+#status { color: var(--dim); font-size: 12px; white-space: pre-wrap; }
+#timer { font-variant-numeric: tabular-nums; }
+.grid2 { display: grid; grid-template-columns: auto 1fr auto; gap: 4px 6px; align-items: center; }
+.grid2 label { color: var(--dim); }
+kbd { background: #2a2f37; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; font-size: 11px; }
+#load { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+#load .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 18px 20px; max-width: 520px; display: flex; flex-direction: column; gap: 10px; }
+.bad { color: var(--bad); } .ok { color: var(--ok); }
+</style>
+</head>
+<body>
+<div id="view">
+  <div id="load"><div class="card">
+    <h1>GT Atlas Refine</h1>
+    <div class="hint">The 2D step after QuickNII: each piece of a section gets its own move of the atlas, then the atlas is bent locally to the tissue. Nothing leaves this computer.</div>
+    <div class="row"><label>1.</label> <input type="file" id="dirIn" webkitdirectory multiple> </div>
+    <div class="hint">Choose the folder this page is in (the one holding <b>gt_tool</b>, <b>rgb</b> and gt_tool.html).</div>
+    <div id="loadMsg" class="hint"></div>
+  </div></div>
+  <div id="stage" hidden><canvas id="cv"></canvas></div>
+</div>
+<div id="side">
+  <h1>GT Atlas Refine</h1>
+  <fieldset>
+    <legend>Series</legend>
+    <div class="row"><label>QuickNII file</label><select id="qnSel" style="flex:1;min-width:0"></select></div>
+    <div class="row"><label id="makerLab">Your initials</label><input type="text" id="maker" size="6" maxlength="8"></div>
+    <div class="row"><button id="prev">&larr; Prev</button><select id="secSel" style="flex:1;min-width:0"></select><button id="next">Next &rarr;</button></div>
+    <div class="row hint"><span id="doneCount"></span><span style="margin-left:auto">time on this section: <span id="timer">0:00</span></span></div>
+  </fieldset>
+  <fieldset>
+    <legend>View</legend>
+    <div class="row"><label>Atlas</label><input type="range" id="alpha" min="0" max="100" value="35"><span class="hint">fill</span></div>
+    <div class="row"><label><input type="checkbox" id="outl" checked> outlines</label><label><input type="checkbox" id="showPieces" checked> piece borders</label></div>
+    <div class="row"><label>Image</label><input type="range" id="gain" min="50" max="400" value="140"><span class="hint">brightness</span></div>
+    <div class="row"><label>Zoom</label><button id="zout">&minus;</button><span id="zlab">100%</span><button id="zin">+</button><button id="zfit">Fit</button></div>
+    <div id="hover" class="hint"></div>
+  </fieldset>
+  <fieldset>
+    <legend>Mode</legend>
+    <div class="row"><button id="mMove" class="on">Move piece</button><button id="mWarp">Warp</button><button id="mSplit">Split</button></div>
+    <div id="moveHelp" class="hint">Drag: move the atlas of the piece under the cursor. <kbd>Shift</kbd>+drag: rotate it. Wheel: scale it; <kbd>Shift</kbd>+wheel width only, <kbd>Alt</kbd>+wheel height only.</div>
+    <div id="splitHelp" class="hint" hidden>Click points along the cut (e.g. down the gap between the hemispheres, following its bends), then <b>double-click</b> the last point or press <kbd>Enter</kbd> to cut. Two points give a straight cut; the cut runs on straight past its first and last points (the faint dotted lines). The piece and its atlas are cut along it and each side then moves on its own; over glass no atlas crosses the cut. <kbd>Backspace</kbd> removes the last point, <kbd>Esc</kbd> cancels; Remove last split takes a split back. Split <b>before</b> adding warp points.</div>
+    <div id="warpHelp" class="hint" hidden>Click on the atlas to drop a point, drag it to where that atlas point belongs. Drag a point again to adjust it. Right-click a point (or hover + <kbd>Del</kbd>) to remove it. Points that are already right pin the atlas there.</div>
+  </fieldset>
+  <fieldset id="pieceBox">
+    <legend>Piece <span id="pieceNo"></span></legend>
+    <div class="grid2">
+      <label>Move x</label><input type="number" id="pTx" step="10"><span class="hint">um</span>
+      <label>Move y</label><input type="number" id="pTy" step="10"><span class="hint">um</span>
+      <label>Rotate</label><input type="number" id="pRot" step="0.5"><span class="hint">deg</span>
+      <label>Width</label><input type="number" id="pSx" step="0.5"><span class="hint">%</span>
+      <label>Height</label><input type="number" id="pSy" step="0.5"><span class="hint">%</span>
+    </div>
+    <div class="row"><button id="pReset">Reset this piece</button><button id="spUndo">Remove last split</button></div>
+    <div class="hint" id="pieceHint"></div>
+  </fieldset>
+  <fieldset>
+    <legend>Warp</legend>
+    <div class="row"><label>Reach</label><input type="range" id="reach" min="2" max="30" value="8"><span id="reachLab" class="hint"></span></div>
+    <div class="row hint">Reach of the <b>next</b> points you drop; each point keeps its own (hover a point to see its circle).<button id="reachAll" style="margin-left:auto">Set all points to this</button></div>
+    <div class="row"><span id="mkCount" class="hint"></span><button id="mkClear" style="margin-left:auto">Remove all points</button></div>
+  </fieldset>
+  <fieldset>
+    <legend>This section</legend>
+    <div class="row"><label>Confidence</label>
+      <label><input type="radio" name="conf" value="high"> high</label>
+      <label><input type="radio" name="conf" value="medium"> medium</label>
+      <label><input type="radio" name="conf" value="low"> low</label></div>
+    <div class="row"><label>Minutes in QuickNII</label><input type="number" id="qnMin" min="0" step="1" style="width:60px"></div>
+    <label class="hint">Pieces not placed (numbers from the _pieces_view image)</label>
+    <input type="text" id="notPlaced">
+    <label class="hint">Notes</label>
+    <textarea id="notes"></textarea>
+    <div class="row"><label><input type="checkbox" id="done"> Done</label><button id="undo" style="margin-left:auto">Undo</button><button id="redo">Redo</button></div>
+  </fieldset>
+  <fieldset>
+    <legend>Results</legend>
+    <div class="row"><button id="save">Save results file</button><button id="resume">Load results&hellip;</button><input type="file" id="resumeIn" accept=".json" hidden></div>
+    <div class="hint">Saves gt_results_&lt;initials&gt;.json to your Downloads. Your work is also kept in this browser as you go.</div>
+  </fieldset>
+  <div id="status"></div>
+</div>
+<script>
+"use strict";
+const UM_PER_PX = 10.14;                    // the exported images (gt_export.py)
+const NAP = 528, NDV = 320, NML = 456;      // 25-um CCFv3, QuickNII voxels: x = ML, y = 527 - AP, z = 319 - DV
+const GRID = 4;                             // the warp evaluated every GRID px, bilinear between
+const $ = id => document.getElementById(id);
+const S = { pkg: null, files: null, base: null, vol: null, onto: null, pieces: null, series: null, qnName: "",
+            cur: -1, sec: null, img: null, gray: null, cut: null, owner: null, label: null,
+            mode: "move", sel: 1, zoom: 1, states: {}, undo: [], redo: [], lastInput: Date.now() };
+
+// ---------- files: a chosen folder (file://) or the page's own server (?serve) ----------
+function rel(path) { return path.split("/").slice(1).join("/"); }
+async function getFile(path) {
+  if (S.files) { const f = S.files.get(path); if (!f) throw new Error("missing " + path); return f; }
+  const r = await fetch(path); if (!r.ok) throw new Error("missing " + path); return r.blob();
+}
+async function getJSON(path) { return JSON.parse(await (await getFile(path)).text()); }
+async function getImage(path) {
+  const bmp = await createImageBitmap(await getFile(path));
+  const c = new OffscreenCanvas(bmp.width, bmp.height), x = c.getContext("2d");
+  x.drawImage(bmp, 0, 0); return x.getImageData(0, 0, bmp.width, bmp.height);
+}
+function status(msg, cls) { $("status").innerHTML = cls ? `<span class="${cls}">${msg}</span>` : msg; }
+
+async function loadCommon(qnList) {
+  $("loadMsg").textContent = "Reading the atlas…";
+  const gz = await getFile("gt_tool/atlas_idx_u16.gz");
+  const buf = await new Response(gz.stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+  S.vol = new Uint16Array(buf);
+  if (S.vol.length !== NAP * NDV * NML) throw new Error("atlas size " + S.vol.length);
+  S.onto = await getJSON("gt_tool/ontology.json");
+  S.pieces = await getJSON("gt_tool/pieces.json");
+  const sel = $("qnSel"); sel.innerHTML = "";
+  for (const q of qnList) { const o = document.createElement("option"); o.value = q; o.textContent = q.replace(/^rgb\//, ""); sel.appendChild(o); }
+  try { S.pkg = await getJSON("gt_tool/package.json"); } catch (e) { S.pkg = null; }
+  if (S.pkg && S.pkg.maker) { $("maker").value = S.pkg.maker; $("makerLab").textContent = "GT maker"; }
+  else try { const m = localStorage.getItem("gtTool.maker"); if (m) $("maker").value = m; } catch (e) {}
+  $("load").hidden = true; $("stage").hidden = false;
+  await openSeries(sel.value);
+}
+
+$("dirIn").addEventListener("change", async ev => {
+  const list = [...ev.target.files];
+  S.files = new Map(list.map(f => [rel(f.webkitRelativePath), f]));
+  if (!S.files.has("gt_tool/atlas_idx_u16.gz")) { $("loadMsg").innerHTML = '<span class="bad">No gt_tool folder in it - choose the folder that holds gt_tool.html itself.</span>'; return; }
+  const qn = [];
+  for (const [p, f] of S.files) {
+    if (!/\.json$/i.test(p) || p.startsWith("gt_tool/") || /_start\.json$/i.test(p) || f.size > 5e6) continue;
+    try { const j = JSON.parse(await f.text()); if (Array.isArray(j.slices) && j.slices.some(s => Array.isArray(s.anchoring) && s.anchoring.length === 9)) qn.push([p, f.lastModified]); } catch (e) {}
+  }
+  qn.sort((a, b) => b[1] - a[1]);
+  if (!qn.length) { $("loadMsg").innerHTML = '<span class="bad">No QuickNII JSON of yours found. In QuickNII, Store your sections, then Save JSON into the rgb folder (the *_start file is only the starting point and is not listed).</span>'; return; }
+  try { await loadCommon(qn.map(q => q[0])); } catch (e) { $("loadMsg").innerHTML = `<span class="bad">${e.message}</span>`; }
+});
+
+// ---------- series and sections ----------
+function stateKey() { return "gtTool.state." + ($("maker").value || "anon") + "." + (S.pkg && S.pkg.id ? S.pkg.id : S.qnName); }
+function blankState(sl) {
+  const pc = (S.pieces[sl.filename] || { pieces: [{ k: 1 }] }).pieces;
+  const pieces = {}; for (const p of pc) pieces[p.k] = { tx: 0, ty: 0, rot: 0, sx: 1, sy: 1, cx: p.cx == null ? null : p.cx + 0.5, cy: p.cy == null ? null : p.cy + 0.5, clip: [] };
+  return { file: sl.filename, nr: sl.nr, anchoring: sl.anchoring.slice(), pieces, markers: [], splits: [], reach_mm: 0.8,
+           confidence: "", not_placed: "", notes: "", done: false, seconds: 0 };
+}
+async function openSeries(path) {
+  S.qnName = path;
+  // sections not Stored in QuickNII have no placement in its file: listed anyway, from their DeepSlice start, flagged
+  let ds = {}; try { for (const d of (await getJSON("deepslice_all64.json")).slices) ds[d.filename] = d.anchoring; } catch (e) {}
+  if (S.pkg && S.pkg.id) try { for (const d of (await getJSON(`rgb/${S.pkg.id}_start.json`)).slices) if (d.anchoring && d.anchoring.length === 9 && !ds[d.filename]) ds[d.filename] = d.anchoring; } catch (e) {}
+  if (S.files) for (const [p, f] of S.files) if (/^rgb\/[^/]*_start\.json$/i.test(p))
+    try { for (const d of JSON.parse(await f.text()).slices) if (d.anchoring && d.anchoring.length === 9 && !ds[d.filename]) ds[d.filename] = d.anchoring; } catch (e) {}
+  S.series = [];
+  for (const sl of (await getJSON(path)).slices) {
+    if (Array.isArray(sl.anchoring) && sl.anchoring.length === 9) S.series.push(sl);
+    else if (ds[sl.filename]) S.series.push(Object.assign({}, sl, { anchoring: ds[sl.filename], unstored: true }));
+  }
+  S.states = {};
+  try { const saved = JSON.parse(localStorage.getItem(stateKey()) || "null"); if (saved) S.states = saved; } catch (e) {}
+  for (const sl of S.series) if (!S.states[sl.filename] || String(S.states[sl.filename].anchoring) !== String(sl.anchoring)) {
+    if (S.states[sl.filename]) { const st = S.states[sl.filename];                 // QuickNII redone: keep the 2D work, check it again
+      st.anchoring = sl.anchoring.slice(); if (st.done) { st.done = false; st.recheck = true; } }
+    else S.states[sl.filename] = blankState(sl);
+  }
+  const sel = $("secSel"); sel.innerHTML = "";
+  S.series.forEach((sl, i) => { const o = document.createElement("option"); o.value = i; sel.appendChild(o); });
+  refreshList(); await openSection(0);
+}
+function refreshList() {
+  let n = 0;
+  S.series.forEach((sl, i) => { const st = S.states[sl.filename]; if (st.done) n++;
+    $("secSel").options[i].textContent = (st.done ? "✓ " : "   ") + sl.filename.replace(/\.png$/, "") + (Object.keys(st.pieces).length > 1 ? "  (pieces)" : "") + (sl.unstored ? "  (not stored in QuickNII)" : ""); });
+  $("doneCount").textContent = `${n} of ${S.series.length} done`;
+}
+function persist() { try { localStorage.setItem(stateKey(), JSON.stringify(S.states)); localStorage.setItem("gtTool.maker", $("maker").value); } catch (e) {} }
+
+async function openSection(i) {
+  if (i < 0 || i >= S.series.length) { status(i < 0 ? "This is the first section." : "This is the last section of this QuickNII file."); return; }
+  try { await openSectionNow(i); }
+  catch (e) { status("Could not open " + S.series[i].filename + ": " + e.message + ". If this page was opened inside Claude's browser pane, open gt_tool.html from the folder in Chrome or Edge instead.", "bad"); }
+}
+async function openSectionNow(i) {
+  S.cur = i; $("secSel").value = i; S.undo = []; S.redo = [];
+  const sl = S.series[i]; S.sec = S.states[sl.filename];
+  status("Loading " + sl.filename + "…");
+  let img;
+  try { img = await getImage("rgb/" + sl.filename); } catch (e) { img = await getImage(sl.filename); }
+  const W = img.width, H = img.height; S.img = img;
+  S.gray = new Uint8Array(W * H); for (let p = 0; p < W * H; p++) S.gray[p] = img.data[4 * p];
+  S.baseOwner = await baseOwner(sl.filename, W, H);
+  normalize(S.sec, sl.filename, W, H); applyPieces();
+  S.cut = cutAtlas(S.sec.anchoring, W, H);
+  S.label = new Uint16Array(W * H);
+  const cv = $("cv"); cv.width = W; cv.height = H;
+  S.sel = +Object.keys(S.sec.pieces)[0];
+  fitZoom(); syncPanel(); render();
+  if (sl.unstored) status(`${sl.filename} was not Stored in QuickNII: the atlas here is DeepSlice's start. Place and Store it in QuickNII, Save JSON again, then reload this page.`, "bad");
+  else if (S.sec.recheck) status(`${sl.filename}: its QuickNII placement changed after you finished it here. Check the piece moves and warp points, then tick Done again.`, "bad");
+  else status(`${sl.filename}: ${W} x ${H} px, ${Object.keys(S.sec.pieces).length} piece(s).`);
+}
+
+// ---------- pieces: the found ones (pieces.json, owner map), then the GT maker's splits ----------
+async function baseOwner(file, W, H) {
+  const pinfo = S.pieces[file], own = new Uint8Array(W * H);
+  S.tissue = null;
+  if (pinfo && pinfo.width === W && pinfo.height === H) { const o = await getImage("gt_tool/" + pinfo.owner); for (let p = 0; p < W * H; p++) own[p] = o.data[4 * p];
+    const t = new Uint8Array(W * H); let any = 0; for (let p = 0; p < W * H; p++) if (o.data[4 * p + 1] > 127) { t[p] = 1; any = 1; }
+    if (any) S.tissue = t; }
+  else own.fill(1);
+  return own;
+}
+function normalize(st, file, W, H) {                         // older saves: centres, clips, splits filled in
+  const pinfo = S.pieces[file], ce = {};
+  if (pinfo && pinfo.width === W && pinfo.height === H) for (const p of pinfo.pieces) ce[p.k] = [p.cx + 0.5, p.cy + 0.5];
+  for (const [k, p] of Object.entries(st.pieces)) {
+    if (p.cx == null) { const c = ce[k] || [W / 2, H / 2]; p.cx = c[0]; p.cy = c[1]; }
+    if (!p.clip) p.clip = [];
+  }
+  if (!st.splits) st.splits = [];
+  for (const m of st.markers || []) if (m.r == null) m.r = st.reach_mm;
+}
+// a cut through several points (7 Dec 2026): run on straight past its ends, closed round its negative side (the side of
+// -n, n = (-dy, dx) of the first-to-last direction); a point is on that side when it is inside (even-odd).
+function cutPoly(pts) {
+  const E = 1e6, F = 1e7, a = pts[0], b = pts[1], c = pts[pts.length - 2], d = pts[pts.length - 1];
+  const u0 = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1, u1 = Math.hypot(d[0] - c[0], d[1] - c[1]) || 1;
+  const s = [a[0] - E * (b[0] - a[0]) / u0, a[1] - E * (b[1] - a[1]) / u0], e = [d[0] + E * (d[0] - c[0]) / u1, d[1] + E * (d[1] - c[1]) / u1];
+  const L = Math.hypot(e[0] - s[0], e[1] - s[1]) || 1, m = [(e[1] - s[1]) / L, -(e[0] - s[0]) / L];
+  return [s, ...pts, e, [e[0] + F * m[0], e[1] + F * m[1]], [s[0] + F * m[0], s[1] + F * m[1]]];
+}
+function inPoly(P, x, y) { let r = false;
+  for (let i = 0, j = P.length - 1; i < P.length; j = i++) { const yi = P[i][1], yj = P[j][1];
+    if ((yi > y) !== (yj > y) && x < (P[j][0] - P[i][0]) * (y - yi) / (yj - yi) + P[i][0]) r = !r; }
+  return r; }
+function ownerWithSplits(base, splits, W) {                   // each split: piece k's pixels on the cut's negative side -> nk
+  const own = base.slice();
+  for (const s of splits) {
+    if (s.pts && s.pts.length > 2) { const P = cutPoly(s.pts);
+      for (let p = 0; p < own.length; p++) if (own[p] === s.k && inPoly(P, p % W + 0.5, (p - p % W) / W + 0.5)) own[p] = s.nk;
+      continue; }
+    const nx = -(s.y2 - s.y1), ny = s.x2 - s.x1;
+    for (let p = 0; p < own.length; p++) if (own[p] === s.k) { const x = p % W + 0.5, y = (p - p % W) / W + 0.5;
+      if (nx * (x - s.x1) + ny * (y - s.y1) < 0) own[p] = s.nk; } }
+  return own;
+}
+function ownerAt(x, y) {                                      // the piece that owns image point (x, y)
+  const W = S.img.width, H = S.img.height, k = S.owner[Math.min(H - 1, Math.max(0, Math.floor(y))) * W + Math.min(W - 1, Math.max(0, Math.floor(x)))];
+  return S.sec.pieces[k] ? k : +Object.keys(S.sec.pieces)[0];
+}
+function assignMarkers(all) {                                 // each warp point belongs to the piece it sits on
+  for (const m of S.sec.markers) if (all || m.k == null || !S.sec.pieces[m.k]) m.k = ownerAt(m.dx, m.dy);
+}
+function applyPieces() {
+  S.owner = ownerWithSplits(S.baseOwner, S.sec.splits, S.img.width); assignMarkers(false);
+  S.cent = {}; for (const [k, p] of Object.entries(S.sec.pieces)) S.cent[k] = [p.cx, p.cy];
+}
+function tissueCentre(k) {                                    // a piece's tissue centre (its brighter half), else its area's
+  let sx = 0, sy = 0, n = 0, tot = 0, cnt = 0; const W = S.img.width;
+  for (let p = 0; p < S.owner.length; p++) if (S.owner[p] === k) { tot += S.gray[p]; cnt++; }
+  const thr = cnt ? tot / cnt : 0;
+  for (let p = 0; p < S.owner.length; p++) if (S.owner[p] === k && S.gray[p] >= thr) { sx += p % W + 0.5; sy += Math.floor(p / W) + 0.5; n++; }
+  return n ? [sx / n, sy / n] : null;
+}
+function atlasPoint(k, x, y) {                                // the atlas point (pre-move) piece k shows at image (x, y)
+  const b = warpAt(S.G && S.G[k], x, y), T = pieceInv(k); x += b[0]; y += b[1];
+  return [T.M[0] * x + T.M[1] * y + T.m[0], T.M[2] * x + T.M[3] * y + T.m[1]];
+}
+function recentre(k, c) {                                     // a new rotation centre, the atlas shown unchanged
+  const p = S.sec.pieces[k], th = p.rot * Math.PI / 180, co = Math.cos(th), si = Math.sin(th);
+  const M = [co * p.sx, -si * p.sy, si * p.sx, co * p.sy], dx = p.cx - c[0], dy = p.cy - c[1];
+  p.tx += dx - (M[0] * dx + M[1] * dy); p.ty += dy - (M[2] * dx + M[3] * dy); p.cx = c[0]; p.cy = c[1];
+}
+function doSplit(pts) {
+  pts = pts.filter((q, i) => !i || Math.hypot(q[0] - pts[i - 1][0], q[1] - pts[i - 1][1]) >= 1);
+  if (pts.length < 2) return;
+  const W = S.img.width, H = S.img.height, n = pts.length, [x1, y1] = pts[0], [x2, y2] = pts[n - 1];
+  if (Math.hypot(x2 - x1, y2 - y1) < 3) { status("The cut's first and last points are too close together.", "bad"); return; }
+  // the piece being cut: the one owning most of the cut (for a straight cut: the one under its middle, as before)
+  const at = (x, y) => S.owner[Math.min(H - 1, Math.max(0, Math.floor(y))) * W + Math.min(W - 1, Math.max(0, Math.floor(x)))];
+  let k;
+  if (n === 2) k = at((x1 + x2) / 2, (y1 + y2) / 2);
+  else { const votes = {};
+    for (let i = 0; i < n - 1; i++) for (const f of [0.25, 0.5, 0.75]) { const q = at(pts[i][0] + f * (pts[i + 1][0] - pts[i][0]), pts[i][1] + f * (pts[i + 1][1] - pts[i][1])); if (S.sec.pieces[q]) votes[q] = (votes[q] || 0) + 1; }
+    k = +Object.keys(votes).sort((a, b) => votes[b] - votes[a])[0]; }
+  if (!S.sec.pieces[k]) k = S.sel;
+  snapshot();
+  const nk = Math.max(...Object.keys(S.sec.pieces).map(Number)) + 1, parent = S.sec.pieces[k];
+  S.sec.pieces[nk] = JSON.parse(JSON.stringify(parent));
+  if (n === 2) {
+    // the atlas cut along the same line: piece k keeps the atlas on the line's positive side, nk the rest. A piece's move
+    // never mirrors, so the image's positive side is the atlas line's positive side (7 Dec 2026: no probe point, which a
+    // warp could push across the line)
+    const a1 = atlasPoint(k, x1, y1), a2 = atlasPoint(k, x2, y2);
+    const na = [-(a2[1] - a1[1]), a2[0] - a1[0]], c = na[0] * a1[0] + na[1] * a1[1];
+    parent.clip.push([na[0], na[1], c]); S.sec.pieces[nk].clip.push([-na[0], -na[1], -c]);
+    S.sec.splits.push({ k: +k, nk, x1, y1, x2, y2 });
+  } else {
+    // the same cut in the piece's atlas frame, closed round its negative side as in the image (a move never mirrors):
+    // piece k keeps the outside, nk the inside. clip {poly, inside}: the piece loses the atlas inside / outside the closed cut
+    const ap = pts.map(q => atlasPoint(k, q[0], q[1]));
+    parent.clip.push({ poly: ap, inside: true }); S.sec.pieces[nk].clip.push({ poly: ap, inside: false });
+    S.sec.splits.push({ k: +k, nk, pts: pts.map(q => [q[0], q[1]]) });
+  }
+  applyPieces();
+  for (const j of [k, nk]) { const ce = tissueCentre(+j); if (ce) recentre(j, ce); }
+  for (const j of [k, nk]) { const q = S.sec.pieces[j]; q.home = { tx: q.tx, ty: q.ty, rot: q.rot, sx: q.sx, sy: q.sy }; }
+  S.sec.splits[S.sec.splits.length - 1].ck = parent.clip.length - 1;
+  applyPieces(); assignMarkers(true); S.sel = nk; syncPanel(); refreshList(); render(); persist();
+  status(`Piece ${k} split: its other side is piece ${nk}. Remove last split takes it back.`, "ok");
+}
+
+// the atlas on the image's grid as QuickNII places it: pixel (j, i) -> o + x u + y v (x, y across and down, 0..1)
+// 7 Dec 2026: the plane is also cut half the image's size beyond each border, so a move or warp that pulls atlas in from
+// outside the image brings the real atlas (not a straight edge); inside the image the cut is as before.
+function cutAtlas(a, W, H) {
+  const PX = Math.round(W / 2), PY = Math.round(H / 2), CW = W + 2 * PX, CH = H + 2 * PY, out = new Uint16Array(CW * CH), vol = S.vol;
+  for (let i = -PY; i < H + PY; i++) { const y = (i + 0.5) / H;
+    for (let j = -PX; j < W + PX; j++) { const x = (j + 0.5) / W;
+      const px = a[0] + x * a[3] + y * a[6], py = a[1] + x * a[4] + y * a[7], pz = a[2] + x * a[5] + y * a[8];
+      const ml = Math.round(px), ap = Math.round(527 - py), dv = Math.round(319 - pz);
+      out[(i + PY) * CW + j + PX] = (ml < 0 || ml >= NML || ap < 0 || ap >= NAP || dv < 0 || dv >= NDV) ? 0 : vol[(ap * NDV + dv) * NML + ml];
+    } }
+  out.PX = PX; out.PY = PY; out.CW = CW; out.CH = CH;
+  return out;
+}
+
+// ---------- the warp: backward displacement b(p) = sum w_i g(|p - d_i|), b(d_i) = s_i - d_i exactly ----------
+// 7 Dec 2026: each point has its own reach (m.r, mm; points saved before then get the section's Reach when opened)
+function markSigma(m) { return (m.r != null ? m.r : S.sec.reach_mm) * 1000 / UM_PER_PX; }
+function solveWarp(mk) {
+  const n = mk.length; if (!n) return null;
+  const K = [], r = [], sg = mk.map(markSigma);
+  for (let i = 0; i < n; i++) { K.push(new Float64Array(n)); r.push([mk[i].sx - mk[i].dx, mk[i].sy - mk[i].dy]);
+    for (let j = 0; j < n; j++) { const ex = mk[i].dx - mk[j].dx, ey = mk[i].dy - mk[j].dy, sigma = sg[j];
+      K[i][j] = Math.exp(-(ex * ex + ey * ey) / (2 * sigma * sigma)) + (i === j ? 1e-6 : 0); } }
+  for (let c = 0; c < n; c++) {                               // Gauss-Jordan, partial pivoting
+    let piv = c; for (let i = c + 1; i < n; i++) if (Math.abs(K[i][c]) > Math.abs(K[piv][c])) piv = i;
+    [K[c], K[piv]] = [K[piv], K[c]]; [r[c], r[piv]] = [r[piv], r[c]];
+    const d = K[c][c]; for (let j = c; j < n; j++) K[c][j] /= d; r[c] = [r[c][0] / d, r[c][1] / d];
+    for (let i = 0; i < n; i++) if (i !== c) { const f = K[i][c]; if (!f) continue;
+      for (let j = c; j < n; j++) K[i][j] -= f * K[c][j]; r[i] = [r[i][0] - f * r[c][0], r[i][1] - f * r[c][1]]; }
+  }
+  return r;
+}
+function warpGrid(mk, W, H) {                                 // one piece's warp, from its own points
+  const w = solveWarp(mk); if (!w) return null;
+  const gw = Math.ceil(W / GRID) + 1, gh = Math.ceil(H / GRID) + 1, g = new Float32Array(gw * gh * 2);
+  const s2 = mk.map(m => { const sigma = markSigma(m); return 2 * sigma * sigma; });
+  for (let gy = 0; gy < gh; gy++) for (let gx = 0; gx < gw; gx++) {
+    let bx = 0, by = 0; const x = gx * GRID, y = gy * GRID;
+    for (let i = 0; i < mk.length; i++) { const ex = x - mk[i].dx, ey = y - mk[i].dy, e = Math.exp(-(ex * ex + ey * ey) / s2[i]); bx += w[i][0] * e; by += w[i][1] * e; }
+    g[2 * (gy * gw + gx)] = bx; g[2 * (gy * gw + gx) + 1] = by;
+  }
+  return { g, gw, gh };
+}
+function warpAt(G, x, y) {                                    // b at (x, y), bilinear on the grid
+  if (!G) return [0, 0];
+  let fx = x / GRID, fy = y / GRID; fx = Math.min(Math.max(fx, 0), G.gw - 1.0001); fy = Math.min(Math.max(fy, 0), G.gh - 1.0001);
+  const ix = Math.floor(fx), iy = Math.floor(fy), tx = fx - ix, ty = fy - iy, g = G.g, k = 2 * (iy * G.gw + ix), k2 = k + 2 * G.gw;
+  return [ (g[k] * (1 - tx) + g[k + 2] * tx) * (1 - ty) + (g[k2] * (1 - tx) + g[k2 + 2] * tx) * ty,
+           (g[k + 1] * (1 - tx) + g[k + 3] * tx) * (1 - ty) + (g[k2 + 1] * (1 - tx) + g[k2 + 3] * tx) * ty ];
+}
+// a piece's move: T(a) = c + t + R S (a - c); its inverse as a = M q + m
+function pieceInv(k) {
+  const p = S.sec.pieces[k], c = [p.cx, p.cy], th = p.rot * Math.PI / 180, co = Math.cos(th), si = Math.sin(th);
+  const M = [co / p.sx, si / p.sx, -si / p.sy, co / p.sy];
+  const qx = c[0] + p.tx, qy = c[1] + p.ty;
+  return { M, m: [c[0] - (M[0] * qx + M[1] * qy), c[1] - (M[2] * qx + M[3] * qy)], clip: p.clip || [] };
+}
+
+// the atlas shown at every pixel: the piece that owns it - its own warp, then its move undone, then its clip
+function computeLabels() {
+  const W = S.img.width, H = S.img.height, st = S.sec, G = {}, inv = {};
+  for (const k of Object.keys(st.pieces)) { inv[k] = pieceInv(k); const mk = st.markers.filter(m => String(m.k) === String(k)); G[k] = mk.length ? warpGrid(mk, W, H) : null; }
+  S.G = G;
+  const L = S.label, cut = S.cut, own = S.owner, k0 = Object.keys(inv)[0], PX = cut.PX, PY = cut.PY, CW = cut.CW, CH = cut.CH;
+  for (let i = 0; i < H; i++) for (let j = 0; j < W; j++) {
+    const p = i * W + j, k = inv[own[p]] ? own[p] : k0, g = G[k], T = inv[k]; let x = j + 0.5, y = i + 0.5;
+    if (g) { const b = warpAt(g, x, y); x += b[0]; y += b[1]; }
+    const ax = T.M[0] * x + T.M[1] * y + T.m[0], ay = T.M[2] * x + T.M[3] * y + T.m[1];
+    const aj = Math.floor(ax) + PX, ai = Math.floor(ay) + PY;
+    L[p] = (aj < 0 || ai < 0 || aj >= CW || ai >= CH || (!(S.tissue && S.tissue[p]) && clipped(T, ax, ay))) ? 0 : cut[ai * CW + aj];
+  }
+}
+function clipped(T, ax, ay) {
+  for (const q of T.clip) {
+    if (Array.isArray(q)) { if (q[0] * ax + q[1] * ay < q[2]) return true; }
+    else { if (!q.P) Object.defineProperty(q, "P", { value: cutPoly(q.poly), enumerable: false }); if (inPoly(q.P, ax, ay) === q.inside) return true; }
+  }
+  return false; }
+
+// ---------- drawing ----------
+let pending = false;
+function render() { if (!pending) { pending = true; requestAnimationFrame(draw); } }
+function draw() {
+  pending = false; if (!S.sec) return;
+  const W = S.img.width, H = S.img.height, cv = $("cv"), ctx = cv.getContext("2d");
+  computeLabels(); const L = S.label, own = S.owner;
+  const id = ctx.createImageData(W, H), d = id.data, gain = $("gain").value / 100, al = $("alpha").value / 100;
+  const outl = $("outl").checked, showP = $("showPieces").checked && Object.keys(S.sec.pieces).length > 1, onto = S.onto;
+  for (let i = 0; i < H; i++) for (let j = 0; j < W; j++) {
+    const p = i * W + j, v = Math.min(255, S.gray[p] * gain), l = L[p];
+    let r = v, g = v, b = v;
+    if (l && al > 0) { const c = onto[l].rgb; r = v * (1 - al) + c[0] * al; g = v * (1 - al) + c[1] * al; b = v * (1 - al) + c[2] * al; }
+    if (outl) { const lr = j + 1 < W ? L[p + 1] : l, ld = i + 1 < H ? L[p + W] : l;
+      if (lr !== l || ld !== l) { if (!l || !lr || !ld) { r = 63; g = 212; b = 240; } else { r = 242; g = 201; b = 76; } } }
+    if (showP) { const or = j + 1 < W ? own[p + 1] : own[p], od = i + 1 < H ? own[p + W] : own[p];
+      if (or !== own[p] || od !== own[p]) { r = 230; g = 90; b = 230; } }
+    d[4 * p] = r; d[4 * p + 1] = g; d[4 * p + 2] = b; d[4 * p + 3] = 255;
+  }
+  ctx.putImageData(id, 0, 0);
+  const z = S.zoom, rad = 5 / z;
+  for (const m of S.sec.markers) {
+    ctx.strokeStyle = "rgba(255,255,255,.7)"; ctx.lineWidth = 1 / z; ctx.beginPath(); ctx.moveTo(m.sx, m.sy); ctx.lineTo(m.dx, m.dy); ctx.stroke();
+    ctx.fillStyle = m === S.hoverMk ? "#ff6b6b" : "#ffffff"; ctx.strokeStyle = "#000"; ctx.lineWidth = 1.5 / z;
+    ctx.beginPath(); ctx.arc(m.dx, m.dy, rad, 0, 2 * Math.PI); ctx.fill(); ctx.stroke();
+  }
+  if (S.mode === "move" && S.cent[S.sel]) { const p = S.sec.pieces[S.sel], c = S.cent[S.sel];
+    ctx.strokeStyle = "#e65ae6"; ctx.lineWidth = 2 / z; ctx.beginPath(); ctx.arc(c[0] + p.tx, c[1] + p.ty, 9 / z, 0, 2 * Math.PI); ctx.stroke(); }
+  if (S.mode === "split" && S.splitPts && S.splitPts.length) { const P = S.splitPts.concat(S.splitHover ? [S.splitHover] : []);
+    ctx.strokeStyle = "#ff6b6b"; ctx.lineWidth = 2 / z; ctx.setLineDash([6 / z, 4 / z]);
+    ctx.beginPath(); ctx.moveTo(P[0][0], P[0][1]); for (const q of P.slice(1)) ctx.lineTo(q[0], q[1]); ctx.stroke();
+    if (P.length >= 2) { const E = 3 * (W + H), ext = (a, b) => { const L = Math.hypot(b[0] - a[0], b[1] - a[1]) || 1;   // where the cut runs on
+        ctx.moveTo(b[0], b[1]); ctx.lineTo(b[0] + E * (b[0] - a[0]) / L, b[1] + E * (b[1] - a[1]) / L); };
+      ctx.strokeStyle = "rgba(255,107,107,.45)"; ctx.lineWidth = 1 / z; ctx.setLineDash([2 / z, 4 / z]); ctx.beginPath();
+      ext(P[1], P[0]); ext(P[P.length - 2], P[P.length - 1]); ctx.stroke(); }
+    ctx.setLineDash([]); ctx.fillStyle = "#ff6b6b"; for (const q of S.splitPts) { ctx.beginPath(); ctx.arc(q[0], q[1], 3 / z, 0, 2 * Math.PI); ctx.fill(); } }
+  if (S.mode === "warp" && S.hoverMk) { const m = S.hoverMk; ctx.strokeStyle = "rgba(255,107,107,.8)"; ctx.lineWidth = 1 / z; ctx.setLineDash([4 / z, 4 / z]);
+    ctx.beginPath(); ctx.arc(m.dx, m.dy, markSigma(m), 0, 2 * Math.PI); ctx.stroke(); ctx.setLineDash([]); }
+  $("mkCount").textContent = `${S.sec.markers.length} point(s)`;
+}
+
+// ---------- panel ----------
+function syncPanel() {
+  const st = S.sec, p = st.pieces[S.sel];
+  $("pieceNo").textContent = Object.keys(st.pieces).length > 1 ? `${S.sel} of ${Object.keys(st.pieces).join(", ")}` : "(whole section)";
+  $("pieceHint").textContent = Object.keys(st.pieces).length > 1 ? "Click inside a piece (Move mode) to select it; its centre is ringed in pink." : "";
+  $("pTx").value = (p.tx * UM_PER_PX).toFixed(0); $("pTy").value = (p.ty * UM_PER_PX).toFixed(0);
+  $("pRot").value = p.rot.toFixed(1); $("pSx").value = (p.sx * 100).toFixed(1); $("pSy").value = (p.sy * 100).toFixed(1);
+  $("reach").value = Math.round(st.reach_mm * 10); $("reachLab").textContent = st.reach_mm.toFixed(1) + " mm";
+  for (const r of document.querySelectorAll("input[name=conf]")) r.checked = r.value === st.confidence;
+  $("qnMin").value = st.quicknii_minutes == null ? "" : st.quicknii_minutes; $("notPlaced").value = st.not_placed; $("notes").value = st.notes; $("done").checked = st.done;
+  $("timer").textContent = fmtT(st.seconds);
+}
+function fmtT(s) { s = Math.round(s); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+function snapshot() { S.undo.push(JSON.stringify({ pieces: S.sec.pieces, markers: S.sec.markers, reach_mm: S.sec.reach_mm, splits: S.sec.splits })); if (S.undo.length > 200) S.undo.shift(); S.redo = []; }
+function restore(js) { const o = JSON.parse(js); S.sec.pieces = o.pieces; S.sec.markers = o.markers; S.sec.reach_mm = o.reach_mm; S.sec.splits = o.splits || [];
+  applyPieces(); if (!S.sec.pieces[S.sel]) S.sel = +Object.keys(S.sec.pieces)[0]; syncPanel(); refreshList(); render(); persist(); }
+function cur() { return JSON.stringify({ pieces: S.sec.pieces, markers: S.sec.markers, reach_mm: S.sec.reach_mm, splits: S.sec.splits }); }
+$("undo").onclick = () => { if (S.undo.length) { S.redo.push(cur()); restore(S.undo.pop()); } };
+$("redo").onclick = () => { if (S.redo.length) { S.undo.push(cur()); restore(S.redo.pop()); } };
+function numIn(id, f) { $(id).addEventListener("change", () => { snapshot(); f(+$(id).value); syncPanel(); render(); persist(); }); }
+numIn("pTx", v => S.sec.pieces[S.sel].tx = v / UM_PER_PX); numIn("pTy", v => S.sec.pieces[S.sel].ty = v / UM_PER_PX);
+numIn("pRot", v => S.sec.pieces[S.sel].rot = v); numIn("pSx", v => S.sec.pieces[S.sel].sx = Math.max(0.2, v / 100)); numIn("pSy", v => S.sec.pieces[S.sel].sy = Math.max(0.2, v / 100));
+$("pReset").onclick = () => { snapshot(); const p = S.sec.pieces[S.sel]; Object.assign(p, p.home || { tx: 0, ty: 0, rot: 0, sx: 1, sy: 1 }); syncPanel(); render(); persist(); };
+$("spUndo").onclick = () => {                                 // the last split taken back: its second side joins the first again
+  const sp = S.sec.splits[S.sec.splits.length - 1]; if (!sp) { status("This section has no split.", "bad"); return; }
+  snapshot(); S.sec.splits.pop();
+  const par = S.sec.pieces[sp.k]; delete S.sec.pieces[sp.nk];
+  if (par) { par.clip.splice(sp.ck != null ? sp.ck : par.clip.length - 1, 1); if (!S.sec.splits.some(q => q.k === sp.k || q.nk === sp.k)) delete par.home; }
+  applyPieces(); assignMarkers(true); S.sel = sp.k; syncPanel(); refreshList(); render(); persist();
+  status(`Split taken back: piece ${sp.nk} joined piece ${sp.k} again (piece ${sp.k}'s move kept).`, "ok");
+};
+$("reach").addEventListener("input", () => { S.sec.reach_mm = $("reach").value / 10; $("reachLab").textContent = S.sec.reach_mm.toFixed(1) + " mm"; render(); persist(); });
+$("reach").addEventListener("pointerdown", snapshot);
+$("reachAll").onclick = () => { if (!S.sec.markers.length) return; snapshot(); for (const m of S.sec.markers) m.r = S.sec.reach_mm; render(); persist();
+  status(`All ${S.sec.markers.length} point(s) now have reach ${S.sec.reach_mm.toFixed(1)} mm.`, "ok"); };
+$("mkClear").onclick = () => { if (!S.sec.markers.length) return; snapshot(); S.sec.markers = []; render(); persist(); };
+for (const r of document.querySelectorAll("input[name=conf]")) r.addEventListener("change", () => { S.sec.confidence = r.value; persist(); });
+$("notPlaced").addEventListener("input", () => { S.sec.not_placed = $("notPlaced").value; persist(); });
+$("notes").addEventListener("input", () => { S.sec.notes = $("notes").value; persist(); });
+$("qnMin").addEventListener("input", () => { const v = $("qnMin").value; S.sec.quicknii_minutes = v === "" ? null : +v; persist(); });
+$("done").addEventListener("change", () => { S.sec.done = $("done").checked; if (S.sec.done) delete S.sec.recheck; refreshList(); persist(); });
+$("maker").addEventListener("change", () => {           // work done before the initials were typed goes with them
+  try { const k = stateKey(), anon = "gtTool.state.anon." + S.qnName;
+    if (!localStorage.getItem(k) && localStorage.getItem(anon)) { localStorage.setItem(k, localStorage.getItem(anon)); localStorage.removeItem(anon); } } catch (e) {}
+  const keep = S.cur; openSeries(S.qnName).then(() => openSection(Math.max(0, keep)));
+});
+$("qnSel").addEventListener("change", () => openSeries($("qnSel").value));
+$("secSel").addEventListener("change", () => openSection(+$("secSel").value));
+$("prev").onclick = () => openSection(S.cur - 1); $("next").onclick = () => openSection(S.cur + 1);
+for (const id of ["alpha", "gain", "outl", "showPieces"]) $(id).addEventListener("input", render);
+function finishSplit() { const P = S.splitPts || []; S.splitPts = null; S.splitHover = null;
+  if (P.length < 2) { status("A cut needs at least two points.", "bad"); render(); return; }
+  doSplit(P); render(); }
+function setMode(m) { S.mode = m; S.splitPts = null; S.splitHover = null; for (const [b, n] of [["mMove", "move"], ["mWarp", "warp"], ["mSplit", "split"]]) $(b).classList.toggle("on", m === n);
+  $("moveHelp").hidden = m !== "move"; $("warpHelp").hidden = m !== "warp"; $("splitHelp").hidden = m !== "split"; render(); }
+$("mMove").onclick = () => setMode("move"); $("mWarp").onclick = () => setMode("warp"); $("mSplit").onclick = () => setMode("split");
+function setZoom(z) { S.zoom = Math.min(8, Math.max(0.25, z)); const cv = $("cv"); cv.style.width = cv.width * S.zoom + "px"; $("zlab").textContent = Math.round(S.zoom * 100) + "%"; render(); }
+function fitZoom() { const v = $("view"); setZoom(Math.min((v.clientWidth - 30) / S.img.width, (v.clientHeight - 30) / S.img.height)); }
+$("zin").onclick = () => setZoom(S.zoom * 1.25); $("zout").onclick = () => setZoom(S.zoom / 1.25); $("zfit").onclick = fitZoom;
+
+// ---------- pointer ----------
+const cv = $("cv");
+function pt(ev) { const r = cv.getBoundingClientRect(); return [(ev.clientX - r.left) * cv.width / r.width, (ev.clientY - r.top) * cv.height / r.height]; }
+function nearMk(x, y) { let best = null, bd = (8 / S.zoom) ** 2; for (const m of S.sec.markers) { const d = (m.dx - x) ** 2 + (m.dy - y) ** 2; if (d < bd) { bd = d; best = m; } } return best; }
+let drag = null;
+cv.addEventListener("contextmenu", ev => ev.preventDefault());
+cv.addEventListener("pointerdown", ev => {
+  if (!S.sec) return; S.lastInput = Date.now(); const [x, y] = pt(ev);
+  if (S.mode === "split") {
+    if (ev.button !== 0) return;
+    if (!S.splitPts) S.splitPts = [];
+    const last = S.splitPts[S.splitPts.length - 1];
+    if (ev.detail >= 2 || (last && Math.hypot(x - last[0], y - last[1]) < 6 / S.zoom)) { finishSplit(); return; }   // double-click, or a click on the last point
+    S.splitPts.push([x, y]); render();
+    return;
+  }
+  if (S.mode === "warp") {
+    const m = nearMk(x, y);
+    if (ev.button === 2) { if (m) { snapshot(); S.sec.markers.splice(S.sec.markers.indexOf(m), 1); render(); persist(); } return; }
+    snapshot();
+    if (m) drag = { mk: m };
+    else { const k = ownerAt(x, y), b = warpAt(S.G && S.G[k], x, y); const nm = { k, sx: x + b[0], sy: y + b[1], dx: x, dy: y, r: S.sec.reach_mm }; S.sec.markers.push(nm); drag = { mk: nm }; }
+  } else {
+    const W = S.img.width, k = S.owner[Math.min(S.img.height - 1, Math.max(0, Math.floor(y))) * W + Math.min(W - 1, Math.max(0, Math.floor(x)))];
+    if (S.sec.pieces[k]) S.sel = k;
+    snapshot(); const p = S.sec.pieces[S.sel], c = S.cent[S.sel];
+    drag = { x, y, tx: p.tx, ty: p.ty, rot: p.rot, a0: Math.atan2(y - c[1] - p.ty, x - c[0] - p.tx), rotate: ev.shiftKey };
+    syncPanel();
+  }
+  cv.setPointerCapture(ev.pointerId); render();
+});
+cv.addEventListener("pointermove", ev => {
+  if (!S.sec) return; const [x, y] = pt(ev); S.lastInput = Date.now();
+  const W = S.img.width, H = S.img.height, j = Math.floor(x), i = Math.floor(y);
+  if (j >= 0 && i >= 0 && j < W && i < H) { const l = S.label[i * W + j], o = S.onto[l];
+    $("hover").textContent = l ? `${o.acronym} — ${o.name}` : "outside the atlas"; }
+  if (S.mode === "split" && S.splitPts && S.splitPts.length) { S.splitHover = [x, y]; render(); return; }
+  if (!drag) { if (S.mode === "warp") { const m = nearMk(x, y); if (m !== S.hoverMk) { S.hoverMk = m; render(); } } return; }
+  if (drag.mk) { drag.mk.dx = x; drag.mk.dy = y; }
+  else { const p = S.sec.pieces[S.sel], c = S.cent[S.sel];
+    if (drag.rotate) { const a = Math.atan2(y - c[1] - p.ty, x - c[0] - p.tx); p.rot = drag.rot + (a - drag.a0) * 180 / Math.PI; }
+    else { p.tx = drag.tx + (x - drag.x); p.ty = drag.ty + (y - drag.y); }
+    syncPanel(); }
+  render();
+});
+cv.addEventListener("pointerup", () => { if (drag) { drag = null; persist(); } });
+cv.addEventListener("wheel", ev => {
+  if (!S.sec || S.mode !== "move") return; ev.preventDefault(); S.lastInput = Date.now();
+  const d = (ev.deltaY || ev.deltaX) < 0 ? 1.005 : 1 / 1.005, p = S.sec.pieces[S.sel];
+  if (!S.wheelSnap || Date.now() - S.wheelSnap > 800) snapshot(); S.wheelSnap = Date.now();
+  if (!ev.altKey) p.sx *= d; if (!ev.shiftKey) p.sy *= d;
+  syncPanel(); render(); persist();
+}, { passive: false });
+document.addEventListener("keydown", ev => {
+  if (!S.sec || ev.target.matches("input[type=text],input[type=number],textarea")) return;
+  S.lastInput = Date.now();
+  if (S.mode === "split" && S.splitPts && S.splitPts.length && ["Escape", "Enter", "Backspace"].includes(ev.key)) {
+    if (ev.key === "Escape") { S.splitPts = null; S.splitHover = null; render(); }
+    else if (ev.key === "Enter") finishSplit();
+    else { S.splitPts.pop(); if (!S.splitPts.length) { S.splitPts = null; S.splitHover = null; } render(); }
+    ev.preventDefault(); }
+  else if ((ev.key === "Delete" || ev.key === "Backspace") && S.hoverMk) { snapshot(); S.sec.markers.splice(S.sec.markers.indexOf(S.hoverMk), 1); S.hoverMk = null; render(); persist(); ev.preventDefault(); }
+  else if (ev.ctrlKey && ev.key.toLowerCase() === "z") { $("undo").click(); ev.preventDefault(); }
+  else if (ev.ctrlKey && ev.key.toLowerCase() === "y") { $("redo").click(); ev.preventDefault(); }
+});
+document.addEventListener("keydown", () => S.lastInput = Date.now(), true);
+
+// time on a section: while it is open, the page in view and something done in the last 90 s
+setInterval(() => { if (S.sec && document.visibilityState === "visible" && Date.now() - S.lastInput < 90000) {
+  S.sec.seconds += 1; $("timer").textContent = fmtT(S.sec.seconds); if (S.sec.seconds % 15 === 0) persist(); } }, 1000);
+
+// ---------- results ----------
+async function finalLabels(st, sl) {                           // a section's final atlas as a PNG: index = R + 256 G
+  let img; try { img = await getImage("rgb/" + st.file); } catch (e) { img = await getImage(st.file); }
+  const W = img.width, H = img.height;
+  const save = { sec: S.sec, img: S.img, gray: S.gray, owner: S.owner, cent: S.cent, cut: S.cut, label: S.label, G: S.G };
+  S.sec = st; S.img = img;
+  normalize(st, st.file, W, H); S.owner = ownerWithSplits(await baseOwner(st.file, W, H), st.splits, W);
+  S.cut = cutAtlas(st.anchoring, W, H); S.label = new Uint16Array(W * H);
+  assignMarkers(false); computeLabels();
+  const c = new OffscreenCanvas(W, H), x = c.getContext("2d"), id = x.createImageData(W, H);
+  for (let p = 0; p < W * H; p++) { id.data[4 * p] = S.label[p] & 255; id.data[4 * p + 1] = S.label[p] >> 8; id.data[4 * p + 3] = 255; }
+  x.putImageData(id, 0, 0);
+  const blob = await c.convertToBlob({ type: "image/png" });
+  const url = await new Promise(r => { const fr = new FileReader(); fr.onload = () => r(fr.result); fr.readAsDataURL(blob); });
+  Object.assign(S, save);
+  return url;
+}
+$("save").onclick = async () => {
+  const maker = $("maker").value.trim(); if (!maker) { status("Type your name or initials first.", "bad"); $("maker").focus(); return; }
+  status("Writing the results…");
+  const out = { tool: "GT Atlas Refine", version: 3, maker, package: S.pkg ? S.pkg.id : null, quicknii: S.qnName, saved: new Date().toISOString(), um_per_px: UM_PER_PX,
+                warp: "backward displacement, Gaussian RBF (sigma = each point's reach r), on a 4-px grid, bilinear", sections: [] };
+  for (const sl of S.series) { const st = S.states[sl.filename]; const e = JSON.parse(JSON.stringify(st));
+    e.minutes = +(st.seconds / 60).toFixed(1); e.quicknii_stored = !sl.unstored; e.labels_png = await finalLabels(st, sl); e.labels_png_encoding = "atlas index = R + 256 G (gt_tool/ontology.json)"; out.sections.push(e); }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(out)], { type: "application/json" }));
+  a.download = `gt_results_${maker}_${S.qnName.replace(/^.*\//, "").replace(/\.json$/, "")}.json`; document.body.appendChild(a); a.click(); a.remove();
+  persist(); status("Saved " + a.download + " (in your Downloads folder).", "ok");
+};
+$("resume").onclick = () => $("resumeIn").click();
+$("resumeIn").addEventListener("change", async ev => {
+  const f = ev.target.files[0]; if (!f) return; const j = JSON.parse(await f.text()); let n = 0;
+  for (const e of j.sections || []) if (S.states[e.file]) { const keep = S.states[e.file].anchoring; delete e.labels_png; delete e.minutes; delete e.labels_png_encoding;
+    S.states[e.file] = Object.assign(S.states[e.file], e); S.states[e.file].anchoring = keep; n++; }
+  if (j.maker) $("maker").value = j.maker; persist(); refreshList(); await openSection(S.cur); status(`Loaded ${n} section(s) from ${f.name}.`, "ok");
+});
+
+// served over http (testing): ?qn=<path> opens without the folder picker
+(async () => { const q = new URLSearchParams(location.search).get("qn");
+  if (q && location.protocol.startsWith("http")) { try { await loadCommon([q]); } catch (e) { $("loadMsg").textContent = e.message; } } })();
+</script>
+</body>
+</html>

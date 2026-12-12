@@ -1,0 +1,376 @@
+{
+ "runs": [
+  {
+   "tag": "spd_size1_a",
+   "fields": 1,
+   "area_mm2": 8.766001845061407,
+   "total_s": 4,
+   "scan_s": 2,
+   "finish_s": 2,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size2_a",
+   "fields": 2,
+   "area_mm2": 17.024529801180606,
+   "total_s": 5,
+   "scan_s": 2,
+   "finish_s": 3,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size4_a",
+   "fields": 4,
+   "area_mm2": 32.784492599999965,
+   "total_s": 5,
+   "scan_s": 3,
+   "finish_s": 2,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size6_a",
+   "fields": 6,
+   "area_mm2": 49.28928163999993,
+   "total_s": 7,
+   "scan_s": 4,
+   "finish_s": 3,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size12_a",
+   "fields": 12,
+   "area_mm2": 96.98650415999997,
+   "total_s": 11,
+   "scan_s": 8,
+   "finish_s": 3,
+   "trusted": 1,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size20_a",
+   "fields": 20,
+   "area_mm2": 161.4865747799999,
+   "total_s": 16,
+   "scan_s": 13,
+   "finish_s": 3,
+   "trusted": 3,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size28_a",
+   "fields": 28,
+   "area_mm2": 225.5130030599999,
+   "total_s": 20,
+   "scan_s": 18,
+   "finish_s": 2,
+   "trusted": 4,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size40_a",
+   "fields": 40,
+   "area_mm2": 320.4217536,
+   "total_s": 27,
+   "scan_s": 24,
+   "finish_s": 3,
+   "trusted": 11,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size60_a",
+   "fields": 60,
+   "area_mm2": 480.8662301999999,
+   "total_s": 37,
+   "scan_s": 35,
+   "finish_s": 2,
+   "trusted": 19,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size84_a",
+   "fields": 84,
+   "area_mm2": 671.8270661799997,
+   "total_s": 50,
+   "scan_s": 48,
+   "finish_s": 2,
+   "trusted": 27,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size108_a",
+   "fields": 108,
+   "area_mm2": 790.75528494,
+   "total_s": 63,
+   "scan_s": 61,
+   "finish_s": 2,
+   "trusted": 37,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size133_a",
+   "fields": 133,
+   "area_mm2": 1061.6699370600002,
+   "total_s": 81,
+   "scan_s": 79,
+   "finish_s": 2,
+   "trusted": 40,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size144_a",
+   "fields": 144,
+   "area_mm2": 1107.4930500000005,
+   "total_s": 86,
+   "scan_s": 83,
+   "finish_s": 3,
+   "trusted": 57,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size1_b",
+   "fields": 1,
+   "area_mm2": 8.766001845061407,
+   "total_s": 4,
+   "scan_s": 2,
+   "finish_s": 2,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size2_b",
+   "fields": 2,
+   "area_mm2": 17.024529801180606,
+   "total_s": 5,
+   "scan_s": 2,
+   "finish_s": 3,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size4_b",
+   "fields": 4,
+   "area_mm2": 32.784492599999965,
+   "total_s": 5,
+   "scan_s": 3,
+   "finish_s": 2,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size6_b",
+   "fields": 6,
+   "area_mm2": 49.28928163999993,
+   "total_s": 7,
+   "scan_s": 4,
+   "finish_s": 3,
+   "trusted": 0,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size12_b",
+   "fields": 12,
+   "area_mm2": 96.98650415999997,
+   "total_s": 12,
+   "scan_s": 8,
+   "finish_s": 4,
+   "trusted": 1,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size20_b",
+   "fields": 20,
+   "area_mm2": 161.4865747799999,
+   "total_s": 16,
+   "scan_s": 13,
+   "finish_s": 3,
+   "trusted": 3,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size28_b",
+   "fields": 28,
+   "area_mm2": 225.5130030599999,
+   "total_s": 19,
+   "scan_s": 17,
+   "finish_s": 2,
+   "trusted": 6,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size40_b",
+   "fields": 40,
+   "area_mm2": 320.4217536,
+   "total_s": 29,
+   "scan_s": 26,
+   "finish_s": 3,
+   "trusted": 5,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size60_b",
+   "fields": 60,
+   "area_mm2": 480.8662301999999,
+   "total_s": 36,
+   "scan_s": 35,
+   "finish_s": 1,
+   "trusted": 20,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size84_b",
+   "fields": 84,
+   "area_mm2": 671.8270661799997,
+   "total_s": 51,
+   "scan_s": 49,
+   "finish_s": 2,
+   "trusted": 26,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size108_b",
+   "fields": 108,
+   "area_mm2": 790.75528494,
+   "total_s": 69,
+   "scan_s": 67,
+   "finish_s": 2,
+   "trusted": 38,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size133_b",
+   "fields": 133,
+   "area_mm2": 1061.6699370600002,
+   "total_s": 84,
+   "scan_s": 80,
+   "finish_s": 4,
+   "trusted": 41,
+   "laser_locks": 0
+  },
+  {
+   "tag": "spd_size144_b",
+   "fields": 144,
+   "area_mm2": 1107.4930500000005,
+   "total_s": 85,
+   "scan_s": 82,
+   "finish_s": 3,
+   "trusted": 57,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_02",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 60,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_03",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 104,
+   "scan_s": 101,
+   "finish_s": 3,
+   "trusted": 61,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_04",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 59,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_06",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 100,
+   "scan_s": 97,
+   "finish_s": 3,
+   "trusted": 63,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_07",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 62,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_08",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 101,
+   "scan_s": 98,
+   "finish_s": 3,
+   "trusted": 63,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_10",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 60,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_11",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 55,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_12",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 102,
+   "scan_s": 99,
+   "finish_s": 3,
+   "trusted": 64,
+   "laser_locks": 0
+  },
+  {
+   "tag": "fin_new_13",
+   "fields": 168,
+   "area_mm2": 1272.4500000000003,
+   "total_s": 101,
+   "scan_s": 98,
+   "finish_s": 3,
+   "trusted": 65,
+   "laser_locks": 0
+  }
+ ],
+ "fit_total_s": {
+  "intercept_s": 3.41948294271675,
+  "s_per_field": 0.5832991275513487,
+  "rms_residual_s": 1.4310255490134958,
+  "n_scans": 36
+ },
+ "fit_scan_s": {
+  "intercept_s": 0.9367025357886773,
+  "s_per_field": 0.5810656911982484,
+  "rms_residual_s": 1.2003511599636874,
+  "n_scans": 36
+ }
+}

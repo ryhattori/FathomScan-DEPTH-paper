@@ -1,0 +1,64 @@
+{
+ "seam": [
+  [
+   2,
+   3
+  ],
+  [
+   3,
+   3
+  ]
+ ],
+ "kind": "y",
+ "q_truth": 0.8139808182605607,
+ "error_um": {
+  "truth": 0.0,
+  "recalibrated lattice": 1.0619782933895983,
+  "FathomScan, online": 0.15685221823315143,
+  "stored calibration": 1.717899926025958,
+  "nominal scale": 50.28086920160587,
+  "Fiji": 0.2512410723009055,
+  "BigStitcher": 0.254150299153033,
+  "ASHLAR": 0.26284466597414147,
+  "MIST": 0.6575215806521445
+ },
+ "rule": "most typical well-textured seam",
+ "medians_over_candidates_um": {
+  "recalibrated lattice": 0.9839227040407114,
+  "FathomScan, online": 0.14067144500709453,
+  "stored calibration": 1.438800665208864,
+  "Fiji": 0.29181832894433546,
+  "BigStitcher": 0.2983593644806161,
+  "ASHLAR": 0.21029841308833358,
+  "MIST": 0.7113433899802523
+ },
+ "window_px": [
+  29,
+  184,
+  32
+ ],
+ "diff_scale": 0.5736814230680465,
+ "junction": [
+  [
+   10,
+   2
+  ],
+  [
+   11,
+   2
+  ],
+  [
+   10,
+   3
+  ],
+  [
+   11,
+   3
+  ]
+ ],
+ "flat_range": [
+  187.77716415405274,
+  6735.142346191406
+ ],
+ "flat_px": 900
+}

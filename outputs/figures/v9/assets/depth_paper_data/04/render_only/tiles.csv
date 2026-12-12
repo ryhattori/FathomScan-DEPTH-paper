@@ -1,0 +1,5 @@
+tile,source,id,plane_ap_um,ml_tilt_deg,dv_tilt_deg,in_plane_rotation_deg,pieces,damage,warp_um,shown_for
+tile02,synthetic,seed 5000002 (brain_seed 5000002),2332.0,14.9,-7.63,-17.8,whole,,0.0,render only of tile02
+tile05,synthetic,seed 5000059 (brain_seed 5000059),5058.0,0.02,9.72,-38.4,whole,,0.0,render only of tile05
+tile13,synthetic,seed 5000024 (brain_seed 5000024),7993.7,-3.82,0.58,14.7,whole,,0.0,render only of tile13
+tile18,synthetic,seed 5000035 (brain_seed 5000035),4578.9,20.0,20.39,4.8,whole,,0.0,render only of tile18
